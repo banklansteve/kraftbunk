@@ -55,7 +55,7 @@ const variants: Record<Variant, string> = {
 };
 
 const classes = computed(() => [
-    'inline-flex items-center justify-center gap-2 rounded-xl font-semibold transition duration-150 ease-out focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50',
+    'inline-flex items-center justify-center gap-2 rounded-xl font-semibold transition duration-200 ease-out hover:shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50 motion-reduce:transition-none motion-reduce:active:scale-100',
     props.block ? 'w-full' : '',
     sizes[props.size],
     variants[props.variant],

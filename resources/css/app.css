@@ -4,10 +4,38 @@
 
 @layer base {
     html {
-        @apply bg-surface-50 text-surface-900 antialiased;
+        @apply scroll-smooth bg-surface-50 text-surface-900 antialiased;
     }
 
     body {
         @apply min-h-screen;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+@layer utilities {
+    .reveal {
+        animation: rise 0.7s ease both;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        animation: none;
+    }
+}
+
+@keyframes rise {
+    from {
+        transform: translateY(8px);
+    }
+
+    to {
+        transform: none;
     }
 }
