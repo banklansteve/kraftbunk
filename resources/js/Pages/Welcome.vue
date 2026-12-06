@@ -16,106 +16,210 @@
             />
         </Head>
 
-        <header
-            class="sticky top-0 z-30 border-b border-surface-200/80 bg-surface-50/90 backdrop-blur"
-        >
+        <header class="sticky top-0 z-30 bg-canvas/85 backdrop-blur-md">
             <div
-                class="mx-auto flex h-16 w-full max-w-6xl items-center justify-between px-4 sm:px-6"
+                class="mx-auto flex h-[4.5rem] w-full max-w-6xl items-center justify-between px-5 sm:px-8 xl:max-w-7xl"
             >
                 <a
                     href="#top"
-                    class="text-lg font-semibold tracking-tight text-brand-800"
+                    class="flex items-center gap-2.5 text-xl font-bold tracking-tight text-surface-950"
                 >
+                    <LogoMark />
                     KraftBunk
                 </a>
-                <nav class="flex items-center gap-2" aria-label="Account">
-                    <Button
+                <nav
+                    class="hidden items-center gap-6 sm:flex"
+                    aria-label="Account"
+                >
+                    <Link
                         v-if="canLogin"
                         :href="route('login')"
-                        variant="ghost"
-                        size="sm"
+                        class="text-base font-medium text-surface-800 transition duration-200 hover:text-brand-700"
                     >
                         Log in
-                    </Button>
+                    </Link>
                     <Button
                         v-if="canRegister"
                         :href="route('register')"
-                        size="sm"
+                        class="px-6 shadow-md shadow-brand-700/20 hover:-translate-y-px hover:shadow-lg hover:shadow-brand-700/25"
                     >
                         Start free
                     </Button>
                 </nav>
+                <button
+                    type="button"
+                    class="-mr-2 flex h-11 w-11 items-center justify-center rounded-xl text-surface-900 transition duration-200 hover:bg-surface-100 active:scale-95 sm:hidden"
+                    aria-label="Open menu"
+                    @click="menuOpen = true"
+                >
+                    <Glyph name="menu" />
+                </button>
             </div>
         </header>
 
-        <main id="top">
-            <section
-                class="mx-auto grid max-w-6xl items-center gap-12 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-12 lg:py-24"
-            >
-                <div class="reveal lg:col-span-7">
-                    <p class="text-sm font-medium text-brand-800">
-                        For sole traders on the tools
-                    </p>
-                    <h1
-                        class="mt-4 max-w-xl text-4xl font-semibold leading-[1.08] tracking-tight text-surface-950 sm:text-5xl lg:text-6xl"
-                    >
-                        Get paid faster. Build real reputation.
-                    </h1>
-                    <p
-                        class="mt-5 max-w-lg text-lg leading-relaxed text-surface-600"
-                    >
-                        Log the job on site, send a proper invoice, and ask for
-                        a review that belongs to that job. One phone. No office
-                        admin.
-                    </p>
-                    <div
-                        class="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center"
-                    >
-                        <Button
-                            v-if="canRegister"
-                            :href="route('register')"
-                            size="lg"
-                            class="w-full sm:w-auto"
-                        >
-                            Start free
-                        </Button>
-                        <a
-                            href="#how"
-                            class="inline-flex min-h-11 items-center text-base font-semibold text-brand-800 underline decoration-brand-200 underline-offset-4 transition duration-200 hover:text-brand-700 hover:decoration-brand-500"
-                        >
-                            See how it works
-                        </a>
-                    </div>
-                </div>
-                <div
-                    class="reveal lg:col-span-5 lg:justify-self-end"
-                    style="animation-delay: 80ms"
+        <Drawer v-model:open="menuOpen" title="KraftBunk">
+            <nav class="flex flex-col gap-1" aria-label="Mobile">
+                <a
+                    v-for="item in menuLinks"
+                    :key="item.href"
+                    :href="item.href"
+                    class="flex min-h-12 items-center rounded-xl px-3 text-base font-medium text-surface-900 hover:bg-surface-50"
+                    @click="menuOpen = false"
                 >
-                    <PhoneFrame aria-hidden="true">
-                        <InvoiceScreen />
-                    </PhoneFrame>
-                </div>
-            </section>
+                    {{ item.label }}
+                </a>
+                <Link
+                    v-if="canLogin"
+                    :href="route('login')"
+                    class="flex min-h-12 items-center rounded-xl px-3 text-base font-medium text-surface-900 hover:bg-surface-50"
+                >
+                    Log in
+                </Link>
+            </nav>
+            <template #footer>
+                <Button
+                    v-if="canRegister"
+                    :href="route('register')"
+                    size="lg"
+                    block
+                >
+                    Start free
+                </Button>
+            </template>
+        </Drawer>
 
-            <section
-                aria-label="What KraftBunk is for"
-                class="border-y border-surface-200 bg-white"
-            >
-                <ul
-                    class="mx-auto grid max-w-6xl gap-4 px-4 py-6 sm:grid-cols-2 sm:px-6 lg:grid-cols-4"
+        <main id="top">
+            <div class="relative overflow-hidden bg-canvas">
+                <div
+                    class="pointer-events-none absolute -right-32 top-1/3 h-72 w-72 rounded-full bg-brand-200/50 blur-3xl lg:hidden"
+                    aria-hidden="true"
+                ></div>
+                <div
+                    class="pointer-events-none absolute -left-40 bottom-10 h-72 w-72 rounded-full bg-brand-100/60 blur-3xl lg:hidden"
+                    aria-hidden="true"
+                ></div>
+
+                <section
+                    class="relative mx-auto grid max-w-6xl items-center gap-14 px-5 pb-14 pt-6 sm:px-8 sm:pt-12 lg:grid-cols-12 lg:gap-8 lg:pb-24 lg:pt-20 xl:max-w-7xl"
                 >
-                    <li
-                        v-for="item in trust"
-                        :key="item.label"
-                        class="flex items-center gap-3 text-sm font-medium text-surface-700"
+                    <div class="reveal lg:col-span-7">
+                        <p
+                            class="hidden font-serif text-2xl italic text-brand-700 sm:block"
+                        >
+                            For sole traders on the tools
+                        </p>
+                        <h1
+                            class="text-[2.6rem] font-extrabold leading-[1.04] tracking-[-0.035em] text-surface-950 sm:mt-4 sm:text-6xl lg:whitespace-nowrap lg:text-[3.5rem] xl:text-[4.1rem]"
+                        >
+                            Get paid faster.
+                            <br />
+                            Build
+                            <span class="text-brand-600 sm:text-surface-950"
+                                >real</span
+                            >
+                            reputation.
+                        </h1>
+                        <p
+                            class="mt-5 max-w-md text-lg leading-relaxed text-surface-600 sm:text-xl"
+                        >
+                            KraftBunk helps tradespeople invoice simply, get
+                            paid faster, and earn trust with every job.
+                        </p>
+                        <div
+                            class="mt-8 flex flex-col items-stretch gap-5 sm:flex-row sm:items-center sm:gap-8"
+                        >
+                            <Button
+                                v-if="canRegister"
+                                :href="route('register')"
+                                size="lg"
+                                class="min-h-14 px-8 text-lg shadow-lg shadow-brand-700/25 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-brand-700/30 sm:w-auto"
+                            >
+                                Start free
+                                <span class="sm:hidden">
+                                    <Glyph name="arrow-right" size="sm" />
+                                </span>
+                            </Button>
+                            <a
+                                href="#how"
+                                class="group inline-flex min-h-11 items-center gap-3 self-start text-base font-medium text-surface-800 transition duration-200 hover:text-brand-700 sm:text-lg"
+                            >
+                                <span class="sm:hidden">
+                                    <Glyph name="play" />
+                                </span>
+                                See how it works
+                                <span
+                                    class="hidden transition duration-200 group-hover:translate-x-1 sm:inline"
+                                >
+                                    <Glyph name="arrow-right" size="sm" />
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div
+                        class="reveal relative lg:col-span-5"
+                        style="animation-delay: 90ms"
                     >
-                        <span class="text-brand-700">
-                            <Glyph :name="item.icon" />
-                        </span>
-                        {{ item.label }}
-                    </li>
-                </ul>
-            </section>
+                        <svg
+                            viewBox="0 0 400 420"
+                            class="pointer-events-none absolute left-1/2 top-1/2 hidden h-[118%] w-[150%] -translate-x-[42%] -translate-y-1/2 lg:block"
+                            aria-hidden="true"
+                        >
+                            <path
+                                d="M218 14c74 6 150 52 168 132 18 79-24 150-84 196-61 47-147 72-213 38C23 346-6 268 9 196 25 122 90 66 142 34c22-14 49-22 76-20z"
+                                class="fill-brand-100/70"
+                            />
+                        </svg>
+                        <div
+                            class="pointer-events-none absolute left-1/2 top-1/2 hidden h-80 w-80 -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand-200/40 blur-3xl lg:block"
+                            aria-hidden="true"
+                        ></div>
+
+                        <div class="relative lg:hidden" aria-hidden="true">
+                            <PhoneFrame size="lg" :padded="false">
+                                <HeroAppScreen />
+                            </PhoneFrame>
+                        </div>
+                        <div
+                            class="relative hidden lg:block lg:translate-x-4 lg:rotate-[7deg]"
+                            aria-hidden="true"
+                        >
+                            <PhoneFrame size="lg" :padded="false">
+                                <HeroInvoiceScreen />
+                            </PhoneFrame>
+                        </div>
+                    </div>
+                </section>
+
+                <section
+                    aria-label="Why tradespeople use KraftBunk"
+                    class="relative border-t border-surface-200/80"
+                >
+                    <ul
+                        class="mx-auto grid max-w-6xl grid-cols-1 gap-6 px-5 py-8 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:gap-0 lg:divide-x lg:divide-surface-200 xl:max-w-7xl"
+                    >
+                        <li
+                            v-for="item in trust"
+                            :key="item.title"
+                            class="flex items-center gap-4 lg:px-6 lg:first:pl-0 lg:last:pr-0"
+                        >
+                            <span class="shrink-0 text-brand-700">
+                                <Glyph :name="item.icon" size="lg" />
+                            </span>
+                            <div>
+                                <p
+                                    class="text-base font-semibold text-surface-950"
+                                >
+                                    {{ item.title }}
+                                </p>
+                                <p class="text-sm text-surface-500">
+                                    {{ item.body }}
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+            </div>
 
             <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
                 <div class="max-w-2xl">
@@ -474,30 +578,56 @@
 </template>
 
 <script setup lang="ts">
-import Glyph from '@/Components/domain/landing/Glyph.vue';
+import Glyph, { type GlyphName } from '@/Components/domain/landing/Glyph.vue';
+import HeroAppScreen from '@/Components/domain/landing/HeroAppScreen.vue';
+import HeroInvoiceScreen from '@/Components/domain/landing/HeroInvoiceScreen.vue';
 import InvoiceScreen from '@/Components/domain/landing/InvoiceScreen.vue';
 import JobScreen from '@/Components/domain/landing/JobScreen.vue';
+import LogoMark from '@/Components/domain/landing/LogoMark.vue';
 import PhoneFrame from '@/Components/domain/landing/PhoneFrame.vue';
 import ProfileScreen from '@/Components/domain/landing/ProfileScreen.vue';
 import ReviewScreen from '@/Components/domain/landing/ReviewScreen.vue';
 import Avatar from '@/Components/ui/Avatar.vue';
 import Badge from '@/Components/ui/Badge.vue';
 import Button from '@/Components/ui/Button.vue';
+import Drawer from '@/Components/ui/Drawer.vue';
 import { Head, Link } from '@inertiajs/vue3';
-import type { Component } from 'vue';
+import { ref, type Component } from 'vue';
 
 defineProps<{
     canLogin: boolean;
     canRegister: boolean;
 }>();
 
-const trust: { label: string; icon: 'plate' | 'seal' | 'signal' | 'pages' }[] =
-    [
-        { label: 'Built for UK trades', icon: 'plate' },
-        { label: 'Verified job reviews', icon: 'seal' },
-        { label: 'Works offline', icon: 'signal' },
-        { label: 'No complicated accounting', icon: 'pages' },
-    ];
+const menuOpen = ref(false);
+
+const menuLinks = [
+    { label: 'How it works', href: '#how' },
+    { label: 'Pricing', href: '#pricing' },
+];
+
+const trust: { title: string; body: string; icon: GlyphName }[] = [
+    {
+        title: 'Secure & reliable',
+        body: 'Bank details encrypted',
+        icon: 'shield',
+    },
+    {
+        title: 'Built for speed',
+        body: 'Invoice in under a minute',
+        icon: 'bolt',
+    },
+    {
+        title: 'Real reputation',
+        body: 'Reviews from real customers',
+        icon: 'spark',
+    },
+    {
+        title: 'For sole traders',
+        body: 'Simple. Practical. Yours.',
+        icon: 'leaf',
+    },
+];
 
 const pains: {
     title: string;

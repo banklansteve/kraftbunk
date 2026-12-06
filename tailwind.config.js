@@ -13,6 +13,7 @@ export default {
     theme: {
         extend: {
             colors: {
+                canvas: '#faf8f4',
                 brand: {
                     50: '#f0fdfa',
                     100: '#ccfbf1',
@@ -91,6 +92,7 @@ export default {
             },
             fontFamily: {
                 sans: ['Figtree', ...defaultTheme.fontFamily.sans],
+                serif: ['"Instrument Serif"', ...defaultTheme.fontFamily.serif],
             },
             borderRadius: {
                 lg: '0.75rem',
@@ -103,6 +105,7 @@ export default {
                     '0 1px 3px 0 rgb(15 23 42 / 0.08), 0 1px 2px -1px rgb(15 23 42 / 0.06)',
                 md: '0 8px 20px -8px rgb(15 23 42 / 0.16)',
                 lg: '0 16px 40px -12px rgb(15 23 42 / 0.22)',
+                device: '0 60px 80px -40px rgb(15 23 42 / 0.45), 0 24px 40px -24px rgb(15 23 42 / 0.35)',
             },
             spacing: {
                 'safe-b': 'env(safe-area-inset-bottom)',

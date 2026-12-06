@@ -3,11 +3,11 @@
         viewBox="0 0 32 32"
         fill="none"
         stroke="currentColor"
-        stroke-width="1.6"
+        :stroke-width="strokeWidth"
         stroke-linecap="round"
         stroke-linejoin="round"
         aria-hidden="true"
-        class="h-6 w-6"
+        :class="sizes[size]"
     >
         <template v-if="name === 'plate'">
             <path d="M7 11h18v8H7z" />
@@ -80,25 +80,190 @@
             <path d="M11 20h10" />
             <path d="M14 24h4" />
         </template>
+        <template v-else-if="name === 'shield'">
+            <path
+                d="M16 4.5l9 3.6v7.4c0 5.4-3.7 9.6-9 12-5.3-2.4-9-6.6-9-12V8.1l9-3.6z"
+            />
+            <path d="M11.8 16.3l3 3 5.6-6.2" />
+        </template>
+        <template v-else-if="name === 'bolt'">
+            <path d="M18.5 4L8.5 18h7l-2 10 10-14h-7l2-10z" />
+        </template>
+        <template v-else-if="name === 'spark'">
+            <path
+                d="M14 7.5l2.3 5.6 6 .5-4.6 3.9 1.4 5.9-5.1-3.2-5.1 3.2 1.4-5.9-4.6-3.9 6-.5z"
+            />
+            <path d="M24.5 4.5v4M22.5 6.5h4" />
+            <path d="M26 22v2.6M24.7 23.3h2.6" />
+        </template>
+        <template v-else-if="name === 'leaf'">
+            <path d="M6 24c2-10 8-16 20-17-1 12-7 18-17 19" />
+            <path d="M6 26c4-5 8-9 13-12" />
+            <path d="M12 20c-1.6-1.2-4-1.6-6-1" />
+        </template>
+        <template v-else-if="name === 'arrow-right'">
+            <path d="M7 16h17" />
+            <path d="M18 10l6 6-6 6" />
+        </template>
+        <template v-else-if="name === 'play'">
+            <circle cx="16" cy="16" r="11" />
+            <path
+                d="M13.5 11.5l7 4.5-7 4.5z"
+                fill="currentColor"
+                stroke="none"
+            />
+        </template>
+        <template v-else-if="name === 'menu'">
+            <path d="M6 10h20M6 16h20M6 22h20" />
+        </template>
+        <template v-else-if="name === 'back'">
+            <path d="M25 16H8" />
+            <path d="M14 10l-6 6 6 6" />
+        </template>
+        <template v-else-if="name === 'dots'">
+            <circle cx="8" cy="16" r="1.6" fill="currentColor" stroke="none" />
+            <circle cx="16" cy="16" r="1.6" fill="currentColor" stroke="none" />
+            <circle cx="24" cy="16" r="1.6" fill="currentColor" stroke="none" />
+        </template>
+        <template v-else-if="name === 'check'">
+            <circle cx="16" cy="16" r="11" fill="currentColor" stroke="none" />
+            <path d="M11.5 16.3l3 3 6-6.4" stroke="white" stroke-width="2.6" />
+        </template>
+        <template v-else-if="name === 'chat'">
+            <path
+                d="M16 5.5c-5.8 0-10.5 4.4-10.5 9.8 0 2 .6 3.8 1.7 5.3L6 26.5l6.1-1.6c1.2.5 2.5.7 3.9.7 5.8 0 10.5-4.4 10.5-9.8S21.8 5.5 16 5.5z"
+            />
+            <path d="M12.3 12.4c.4 3 2.9 5.8 6.2 6.6l1.4-1.6 2.3 1" />
+        </template>
+        <template v-else-if="name === 'send'">
+            <path d="M26 6L5.5 14.2l8.2 3.4 3.4 8.4L26 6z" />
+            <path d="M13.7 17.6L26 6" />
+        </template>
+        <template v-else-if="name === 'hammer'">
+            <path d="M11 8.5l5.5-3 5 5-2.5 2.5-3-1.5z" />
+            <path d="M14.5 11.5L6 21.5l3.5 3.5 10-8.5" />
+        </template>
+        <template v-else-if="name === 'info'">
+            <circle cx="16" cy="16" r="11" />
+            <path d="M16 15v6.5" />
+            <circle
+                cx="16"
+                cy="10.5"
+                r="1.2"
+                fill="currentColor"
+                stroke="none"
+            />
+        </template>
+        <template v-else-if="name === 'people'">
+            <circle cx="12" cy="11" r="3.8" fill="currentColor" stroke="none" />
+            <circle cx="21.5" cy="12" r="3" fill="currentColor" stroke="none" />
+            <path
+                d="M4.5 25c.8-4.6 3.8-7.2 7.5-7.2s6.7 2.6 7.5 7.2z"
+                fill="currentColor"
+                stroke="none"
+            />
+            <path
+                d="M19.6 18.4c.6-.2 1.2-.3 1.9-.3 3 0 5.4 2.2 6 6.9h-6.2"
+                fill="currentColor"
+                stroke="none"
+            />
+        </template>
+        <template v-else-if="name === 'chart'">
+            <path d="M6 25h21" />
+            <path d="M8 21l6-6 4 3 8-9" />
+            <path d="M21 9h5v5" />
+        </template>
+        <template v-else-if="name === 'home'">
+            <path
+                d="M5.5 15L16 6l10.5 9v11h-7v-7h-7v7h-7z"
+                fill="currentColor"
+                stroke="none"
+            />
+        </template>
+        <template v-else-if="name === 'doc'">
+            <path d="M9 5h10l5 5v17H9z" />
+            <path d="M13 16h7M13 21h7" />
+        </template>
+        <template v-else-if="name === 'case'">
+            <path d="M6 11h20v14H6z" />
+            <path d="M12 11V7h8v4" />
+            <path d="M6 17h20" />
+        </template>
+        <template v-else-if="name === 'user'">
+            <circle cx="16" cy="11" r="5" />
+            <path d="M6.5 27c1.2-5 5-7.6 9.5-7.6s8.3 2.6 9.5 7.6" />
+        </template>
+        <template v-else-if="name === 'star'">
+            <path
+                d="M16 4.5l3.4 7.4 8 .9-6 5.4 1.7 7.9-7.1-4.1-7.1 4.1 1.7-7.9-6-5.4 8-.9z"
+                fill="currentColor"
+                stroke="none"
+            />
+        </template>
     </svg>
 </template>
 
 <script setup lang="ts">
-defineProps<{
-    name:
-        | 'plate'
-        | 'seal'
-        | 'signal'
-        | 'pages'
-        | 'camera'
-        | 'invoice'
-        | 'coin'
-        | 'profile'
-        | 'qr'
-        | 'jar'
-        | 'nudge'
-        | 'sunday'
-        | 'thread'
-        | 'voice';
-}>();
+import { computed } from 'vue';
+
+export type GlyphName =
+    | 'plate'
+    | 'seal'
+    | 'signal'
+    | 'pages'
+    | 'camera'
+    | 'invoice'
+    | 'coin'
+    | 'profile'
+    | 'qr'
+    | 'jar'
+    | 'nudge'
+    | 'sunday'
+    | 'thread'
+    | 'voice'
+    | 'shield'
+    | 'bolt'
+    | 'spark'
+    | 'leaf'
+    | 'arrow-right'
+    | 'play'
+    | 'menu'
+    | 'back'
+    | 'dots'
+    | 'check'
+    | 'chat'
+    | 'send'
+    | 'hammer'
+    | 'info'
+    | 'people'
+    | 'chart'
+    | 'home'
+    | 'doc'
+    | 'case'
+    | 'user'
+    | 'star';
+
+type Size = 'xs' | 'sm' | 'md' | 'lg' | 'xl';
+
+const props = withDefaults(
+    defineProps<{
+        name: GlyphName;
+        size?: Size;
+    }>(),
+    {
+        size: 'md',
+    },
+);
+
+const sizes: Record<Size, string> = {
+    xs: 'h-3.5 w-3.5',
+    sm: 'h-4 w-4',
+    md: 'h-6 w-6',
+    lg: 'h-8 w-8',
+    xl: 'h-10 w-10',
+};
+
+const strokeWidth = computed(() =>
+    props.size === 'lg' || props.size === 'xl' ? 1.5 : 1.8,
+);
 </script>
