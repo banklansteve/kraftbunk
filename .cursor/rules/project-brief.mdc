@@ -1,0 +1,21 @@
+---
+description: KraftBunk product source of truth, stack, and build order
+alwaysApply: true
+---
+
+# KraftBunk
+
+UK tradesperson PWA. Before building, read:
+
+- `docs/PROJECT_BRIEF.md` for scope, features, compliance, and roadmap
+- `docs/PROCESS_FLOW.md` for the job, invoice, and review journeys
+- `docs/DECISIONS.md` for choices that override those documents
+
+Stack is Laravel, Vue 3 (Composition API, `<script setup>`), Tailwind CSS, and Inertia.js. Use form requests for validation. Put the template first, then the script, then style. Design mobile-first.
+
+Do not build features marked Deferred or Non-goal. Build in the Section 15 phase order, one vertical slice at a time. Store money as integer pence. Keep UK tax rates, mileage rates, and invoice rules in config files. When a requirement is ambiguous, choose the simplest option, record it in `docs/DECISIONS.md`, and continue.
+
+```php
+// Amounts are integer pence. Format only at the edge.
+$lineTotalPence = (int) round($quantity * $unitPricePence, 0, PHP_ROUND_HALF_UP);
+```

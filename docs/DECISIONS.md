@@ -1,0 +1,38 @@
+# Decisions
+
+Living log of choices that override or clarify `docs/PROJECT_BRIEF.md` and `docs/PROCESS_FLOW.md`. Newest entries first.
+
+## 2026-12-06 — Local URL
+
+**Decision:** The local site is `https://kraftbunk.dev`.
+
+**Why:** Founder request. Laragon already serves other projects on `.dev` hostnames. Browsers force HTTPS on `.dev`, so the site has a local certificate trusted on this PC, matching `naijasquare.dev`.
+
+**How:** Apache virtual hosts in Laragon point at `C:/laragon/www/KraftBunk/public`. The hosts file maps `kraftbunk.dev` to `127.0.0.1`.
+
+## 2026-12-06 — Which document wins
+
+**Decision:** `docs/PROJECT_BRIEF.md` sets phase order and what is in or out of scope. `docs/PROCESS_FLOW.md` sets the core loop and how each screen should behave. When they disagree, the brief's phase order wins.
+
+**Example:** The process flow lists expense capture and a tax pot in the first development pass. The brief places those in Phase 3. They stay in Phase 3 until the founder pulls them forward.
+
+**Core loop to optimise:** Job, then invoice, then a verified review.
+
+## 2026-12-06 — Application stack
+
+**Decision:** Laravel, Vue 3 (Composition API, `<script setup>`), Tailwind CSS, and Inertia.js.
+
+**Overrides:** Section 9.1 of the project brief, which suggested Next.js, TypeScript, and Supabase.
+
+**Why:** Founder instruction on 6 December 2026. Local development is Laragon at `C:\laragon\www\KraftBunk`. The Git remote is `https://github.com/banklansteve/kraftbunk.git`.
+
+**Consequences:**
+
+- Tenant isolation is enforced in Laravel with policies, form requests, and a global scope on `user_id`. Tests must prove one user cannot read or write another user's rows. Postgres row-level security from Section 11 does not apply while the database is MySQL or MariaDB.
+- Authentication, file storage, queues, mail, and scheduled jobs use Laravel. Public profile pages are server-rendered so they stay indexable.
+- Money stays integer pence. UK tax rates, mileage rates, invoice rules, and trade presets stay in config files, never hard-coded in logic.
+- Layout follows Laravel: `app/`, `resources/js/`, `routes/`, `database/migrations/`, plus `docs/` and versioned UK config.
+- Phase 0 in Section 15 means a Laravel app with Inertia, Vue 3, Tailwind, auth, the business profile, the money module and its tests, and a PWA manifest. Do not scaffold Next.js or Supabase.
+- Vue pages use the template, then script, then style order. Validate with form requests. Style with Tailwind. Layout is mobile-first.
+
+**Assumption:** The database is MySQL or MariaDB through Laragon. Revisit this if the app moves to Postgres.
