@@ -18,7 +18,7 @@
 
         <header class="sticky top-0 z-30 bg-canvas/85 backdrop-blur-md">
             <div
-                class="mx-auto flex h-[4.5rem] w-full max-w-6xl items-center justify-between px-5 sm:px-8 xl:max-w-7xl"
+                class="mx-auto flex h-[4.5rem] w-full items-center justify-between px-5 sm:px-8 lg:px-12 xl:px-16 2xl:px-20"
             >
                 <a
                     href="#top"
@@ -90,53 +90,44 @@
 
         <main id="top">
             <div class="relative overflow-hidden bg-canvas">
-                <div
-                    class="pointer-events-none absolute -right-32 top-1/3 h-72 w-72 rounded-full bg-brand-200/50 blur-3xl lg:hidden"
-                    aria-hidden="true"
-                ></div>
-                <div
-                    class="pointer-events-none absolute -left-40 bottom-10 h-72 w-72 rounded-full bg-brand-100/60 blur-3xl lg:hidden"
-                    aria-hidden="true"
-                ></div>
-
                 <section
-                    class="relative mx-auto grid max-w-6xl items-center gap-14 px-5 pb-14 pt-6 sm:px-8 sm:pt-12 lg:grid-cols-12 lg:gap-8 lg:pb-24 lg:pt-20 xl:max-w-7xl"
+                    class="relative mx-auto grid w-full items-center gap-14 px-5 pb-16 pt-8 sm:px-8 sm:pb-20 sm:pt-12 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-10 lg:px-12 lg:pb-24 lg:pt-16 xl:gap-16 xl:px-16 xl:pt-20 2xl:px-20"
                 >
-                    <div class="reveal lg:col-span-7">
-                        <p
-                            class="hidden font-serif text-2xl italic text-brand-700 sm:block"
-                        >
-                            For sole traders on the tools
-                        </p>
+                    <div class="reveal">
                         <h1
-                            class="text-[2.6rem] font-extrabold leading-[1.04] tracking-[-0.035em] text-surface-950 sm:mt-4 sm:text-6xl lg:whitespace-nowrap lg:text-[3.5rem] xl:text-[4.1rem]"
+                            class="text-[2.65rem] font-extrabold leading-[1.16] tracking-[-0.035em] text-surface-950 sm:text-6xl sm:leading-[1.12] lg:text-[3.4rem] xl:text-[4.15rem] xl:leading-[1.14] 2xl:text-[4.75rem]"
                         >
-                            Get paid faster.
-                            <br />
-                            Build
-                            <span class="text-brand-600 sm:text-surface-950"
-                                >real</span
-                            >
-                            reputation.
+                            <span class="block xl:whitespace-nowrap">
+                                Get paid faster.
+                            </span>
+                            <span class="block xl:whitespace-nowrap">
+                                Build
+                                <span
+                                    class="text-brand-600 lg:text-surface-950"
+                                >
+                                    real
+                                </span>
+                                reputation.
+                            </span>
                         </h1>
                         <p
-                            class="mt-5 max-w-md text-lg leading-relaxed text-surface-600 sm:text-xl"
+                            class="mt-7 max-w-xl text-lg leading-relaxed text-surface-600 sm:mt-8 sm:text-xl"
                         >
                             KraftBunk helps tradespeople invoice simply, get
                             paid faster, and earn trust with every job.
                         </p>
                         <div
-                            class="mt-8 flex flex-col items-stretch gap-5 sm:flex-row sm:items-center sm:gap-8"
+                            class="mt-9 flex flex-col items-stretch gap-5 sm:mt-11 sm:flex-row sm:items-center sm:gap-8"
                         >
                             <Button
                                 v-if="canRegister"
                                 :href="route('register')"
                                 size="lg"
-                                class="min-h-14 px-8 text-lg shadow-lg shadow-brand-700/25 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-brand-700/30 sm:w-auto"
+                                class="!min-h-[4.25rem] !px-10 !text-xl shadow-lg shadow-brand-700/25 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-brand-700/30 sm:w-auto lg:!min-h-[5.25rem] lg:!px-14 lg:!text-2xl"
                             >
                                 Start free
                                 <span class="sm:hidden">
-                                    <Glyph name="arrow-right" size="sm" />
+                                    <Glyph name="arrow-right" />
                                 </span>
                             </Button>
                             <a
@@ -157,23 +148,29 @@
                     </div>
 
                     <div
-                        class="reveal relative lg:col-span-5"
+                        class="reveal relative mx-auto w-full max-w-[22rem] lg:mx-0 lg:w-[21rem] lg:max-w-none xl:w-[23rem]"
                         style="animation-delay: 90ms"
                     >
                         <svg
-                            viewBox="0 0 400 420"
-                            class="pointer-events-none absolute left-1/2 top-1/2 hidden h-[118%] w-[150%] -translate-x-[42%] -translate-y-1/2 lg:block"
+                            viewBox="0 0 420 680"
+                            class="pointer-events-none absolute -right-[18%] -top-[8%] h-[122%] w-[128%] lg:hidden"
                             aria-hidden="true"
                         >
                             <path
-                                d="M218 14c74 6 150 52 168 132 18 79-24 150-84 196-61 47-147 72-213 38C23 346-6 268 9 196 25 122 90 66 142 34c22-14 49-22 76-20z"
-                                class="fill-brand-100/70"
+                                d="M158 36c70-28 140 6 162 68 18 52 64 62 72 122 10 72-28 98 4 164 28 58-6 108 16 164 20 52-22 118-74 146-56 30-92 82-162 84-72 2-112-42-158-82-48-42-98-60-108-124-12-70 22-102-4-168-22-56 6-116 42-158 32-38 22-86 58-118 34-30 88-70 152-98z"
+                                class="fill-brand-100"
                             />
                         </svg>
-                        <div
-                            class="pointer-events-none absolute left-1/2 top-1/2 hidden h-80 w-80 -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand-200/40 blur-3xl lg:block"
+                        <svg
+                            viewBox="0 0 640 500"
+                            class="pointer-events-none absolute -left-[62%] -top-[14%] hidden h-[132%] w-[178%] lg:block"
                             aria-hidden="true"
-                        ></div>
+                        >
+                            <path
+                                d="M386 28c74-6 150 22 188 84 28 46 62 52 74 104 16 66-6 108 8 162-14 70-78 96-140 124-66 30-110 78-186 74-78-4-124-48-170-98-50-54-96-86-96-150 0-62 22-78-4-132 20-78 92-96 150-128 48-26 104-66 176-40z"
+                                class="fill-brand-100"
+                            />
+                        </svg>
 
                         <div class="relative lg:hidden" aria-hidden="true">
                             <PhoneFrame size="lg" :padded="false">
@@ -196,7 +193,7 @@
                     class="relative border-t border-surface-200/80"
                 >
                     <ul
-                        class="mx-auto grid max-w-6xl grid-cols-1 gap-6 px-5 py-8 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:gap-0 lg:divide-x lg:divide-surface-200 xl:max-w-7xl"
+                        class="mx-auto grid w-full grid-cols-1 gap-6 px-5 py-8 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:gap-0 lg:divide-x lg:divide-surface-200 lg:px-12 xl:px-16 2xl:px-20"
                     >
                         <li
                             v-for="item in trust"
