@@ -1,0 +1,12 @@
+---
+description: Push KraftBunk work to GitHub on each day it is changed
+alwaysApply: true
+---
+
+# Daily Git push
+
+On any day this project changes, commit the work and push it to `origin` before the session ends.
+
+- Do not commit secrets such as `.env`.
+- Do not change git config.
+- If `user.name` is unset, set `GIT_AUTHOR_NAME` and `GIT_COMMITTER_NAME` to `Banklan Steve`, and both emails to `banklansteve@gmail.com`, for that commit only.

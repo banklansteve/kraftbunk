@@ -2,6 +2,14 @@
 
 Living log of choices that override or clarify `docs/PROJECT_BRIEF.md` and `docs/PROCESS_FLOW.md`. Newest entries first.
 
+## 2026-12-06 — Frontend foundation
+
+**Decision:** Laravel Breeze with the Inertia Vue stack, TypeScript, ESLint, and Prettier. Tailwind CSS 3.4, because Breeze 2.4 scaffolds that version. The UI font is Figtree.
+
+**Why:** This matches the requested Breeze stack. The Laravel 13 skeleton starts on Tailwind 4, and Breeze still installs Tailwind 3 with its own Vite and PostCSS setup. Staying on that setup keeps the generated auth screens and the new components on one stylesheet.
+
+**Colour use:** Brand teal and accent amber are the only brand colours. Buttons use `brand-700` with white text so the contrast meets WCAG AA. Amber buttons use dark text.
+
 ## 2026-12-06 — Local URL
 
 **Decision:** The local site is `https://kraftbunk.dev`.
