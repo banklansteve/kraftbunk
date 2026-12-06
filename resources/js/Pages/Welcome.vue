@@ -18,7 +18,7 @@
 
         <header class="sticky top-0 z-30 bg-canvas/85 backdrop-blur-md">
             <div
-                class="mx-auto flex h-[4.5rem] w-full items-center justify-between px-5 sm:px-8 lg:px-12 xl:px-16 2xl:px-20"
+                class="mx-auto flex h-[4.5rem] w-full items-center justify-between px-5 sm:px-8 lg:w-[80%] lg:px-0"
             >
                 <a
                     href="#top"
@@ -91,11 +91,11 @@
         <main id="top">
             <div class="relative overflow-hidden bg-canvas">
                 <section
-                    class="relative mx-auto grid w-full items-center gap-14 px-5 pb-16 pt-8 sm:px-8 sm:pb-20 sm:pt-12 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-10 lg:px-12 lg:pb-24 lg:pt-16 xl:gap-16 xl:px-16 xl:pt-20 2xl:px-20"
+                    class="relative mx-auto grid w-full items-center gap-14 px-5 pb-16 pt-8 sm:px-8 sm:pb-20 sm:pt-12 lg:w-[80%] lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-10 lg:px-0 lg:pb-24 lg:pt-16 xl:gap-16 xl:pt-20"
                 >
                     <div class="reveal">
                         <h1
-                            class="text-[2.65rem] font-extrabold leading-[1.16] tracking-[-0.035em] text-surface-950 sm:text-6xl sm:leading-[1.12] lg:text-[3.4rem] xl:text-[4.15rem] xl:leading-[1.14] 2xl:text-[4.75rem]"
+                            class="text-[2.65rem] font-extrabold leading-[1.16] tracking-[-0.035em] text-surface-950 sm:text-6xl sm:leading-[1.12] lg:text-[2.9rem] lg:leading-[1.14] xl:text-[3.65rem] 2xl:text-[4.15rem]"
                         >
                             <span class="block xl:whitespace-nowrap">
                                 Get paid faster.
@@ -152,13 +152,47 @@
                         style="animation-delay: 90ms"
                     >
                         <svg
-                            viewBox="0 0 420 680"
-                            class="pointer-events-none absolute -right-[18%] -top-[8%] h-[122%] w-[128%] lg:hidden"
+                            viewBox="0 0 240 220"
+                            class="pointer-events-none absolute -top-[24%] left-[58%] h-[50%] w-[92%] lg:hidden"
+                            aria-hidden="true"
+                        >
+                            <defs>
+                                <filter
+                                    id="mobile-glow"
+                                    x="-35%"
+                                    y="-35%"
+                                    width="170%"
+                                    height="170%"
+                                >
+                                    <feGaussianBlur stdDeviation="16" />
+                                </filter>
+                            </defs>
+                            <path
+                                filter="url(#mobile-glow)"
+                                fill="#b6eadc"
+                                d="M210 24C156 4 86 22 52 58 28 84 30 118 52 146c26 32 78 46 128 36 32-6 52-28 52-62 0-40-14-78-22-154z"
+                            />
+                        </svg>
+                        <svg
+                            viewBox="0 0 140 180"
+                            class="pointer-events-none absolute -left-[8%] top-[62%] h-[34%] w-[36%] lg:hidden"
                             aria-hidden="true"
                         >
                             <path
-                                d="M158 36c70-28 140 6 162 68 18 52 64 62 72 122 10 72-28 98 4 164 28 58-6 108 16 164 20 52-22 118-74 146-56 30-92 82-162 84-72 2-112-42-158-82-48-42-98-60-108-124-12-70 22-102-4-168-22-56 6-116 42-158 32-38 22-86 58-118 34-30 88-70 152-98z"
-                                class="fill-brand-100"
+                                filter="url(#mobile-glow)"
+                                fill="#c6f0e4"
+                                d="M24 20c28-18 62-6 74 22 10 24 4 46-8 66-14 24-6 46 12 58-30 12-66 2-84-22-18-26-8-48 4-70 8-16 6-36 2-54z"
+                            />
+                        </svg>
+                        <svg
+                            viewBox="0 0 90 80"
+                            class="pointer-events-none absolute -bottom-[6%] -right-[16%] h-[16%] w-[36%] lg:hidden"
+                            aria-hidden="true"
+                        >
+                            <path
+                                filter="url(#mobile-glow)"
+                                fill="#b7e8da"
+                                d="M12 40C20 16 46 8 66 20c16 10 22 28 12 42-10 14-34 18-52 8-16-8-22-18-14-30z"
                             />
                         </svg>
                         <svg
@@ -193,7 +227,7 @@
                     class="relative border-t border-surface-200/80"
                 >
                     <ul
-                        class="mx-auto grid w-full grid-cols-1 gap-6 px-5 py-8 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:gap-0 lg:divide-x lg:divide-surface-200 lg:px-12 xl:px-16 2xl:px-20"
+                        class="mx-auto grid w-full grid-cols-1 gap-6 px-5 py-8 sm:grid-cols-2 sm:px-8 lg:w-[80%] lg:grid-cols-4 lg:gap-0 lg:divide-x lg:divide-surface-200 lg:px-0"
                     >
                         <li
                             v-for="item in trust"
