@@ -101,14 +101,12 @@
         </Drawer>
 
         <main id="top">
-            <section
-                class="relative flex min-h-[calc(100dvh-4.5rem)] flex-col overflow-x-clip bg-white sm:min-h-[calc(100dvh-5rem)]"
-            >
+            <section class="relative overflow-x-clip bg-white">
                 <div
-                    class="mx-auto flex w-full max-w-[86rem] flex-1 flex-col px-6 pt-10 sm:px-10 sm:pt-12 lg:px-14 lg:pt-10"
+                    class="mx-auto w-full max-w-[86rem] px-6 pt-6 sm:px-10 sm:pt-8 lg:px-14 lg:pt-6"
                 >
                     <div
-                        class="grid flex-1 items-center gap-10 pb-10 sm:pb-12 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-10 lg:pb-10"
+                        class="grid items-center gap-10 pb-8 sm:pb-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-10 lg:pb-8"
                     >
                         <div class="reveal">
                             <p
@@ -183,23 +181,23 @@
                     </div>
 
                     <ul
-                        class="mb-8 mt-auto grid gap-5 rounded-2xl border border-surface-200/80 px-5 py-5 sm:mb-10 sm:grid-cols-2 sm:px-6 lg:mb-10 lg:grid-cols-4 lg:gap-0 lg:divide-x lg:divide-surface-200 lg:px-0 lg:py-5"
+                        class="mb-8 grid gap-6 rounded-2xl border border-surface-200/80 px-5 py-7 sm:mb-10 sm:grid-cols-2 sm:px-7 sm:py-8 lg:mb-8 lg:grid-cols-4 lg:gap-0 lg:divide-x lg:divide-surface-200 lg:px-0 lg:py-8"
                     >
                         <li
                             v-for="item in highlights"
                             :key="item.title"
-                            class="flex items-center gap-3.5 lg:px-8"
+                            class="flex items-center gap-4 lg:px-8"
                         >
                             <span class="shrink-0 text-brand-700">
-                                <Glyph :name="item.icon" size="lg" />
+                                <Glyph :name="item.icon" size="xl" />
                             </span>
-                            <div class="min-w-0 leading-tight">
-                                <p
-                                    class="text-sm font-semibold text-surface-950"
-                                >
+                            <div class="min-w-0 leading-snug">
+                                <p class="text-base font-bold text-surface-950">
                                     {{ item.title }}
                                 </p>
-                                <p class="mt-0.5 text-sm text-surface-500">
+                                <p
+                                    class="mt-1 text-[15px] font-medium text-surface-600"
+                                >
                                     {{ item.body }}
                                 </p>
                             </div>
@@ -652,7 +650,7 @@ const highlights: {
 }[] = [
     {
         title: 'Secure & reliable',
-        body: 'Your jobs stay private',
+        body: 'You choose what to share',
         icon: 'shield',
     },
     {
