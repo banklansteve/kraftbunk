@@ -102,32 +102,41 @@
             <path d="M12 20c-1.6-1.2-4-1.6-6-1" />
         </template>
         <template v-else-if="name === 'clock-coin'">
-            <circle cx="13.2" cy="13.2" r="8.2" />
-            <path d="M13.2 8.6v4.8l3.4 2" />
-            <circle cx="23.4" cy="23.4" r="5.8" />
-            <path d="M23.4 20.6v5.6" />
+            <circle cx="13" cy="13" r="9.5" />
+            <path d="M13 7.2v5.8l4.4 2.6" />
+            <circle cx="22.8" cy="22.8" r="7.2" fill="white" />
+            <circle cx="22.8" cy="22.8" r="7.2" />
             <path
-                d="M21.4 22.2h4c.7 0 1.3.6 1.3 1.3s-.6 1.3-1.3 1.3h-2.6c-.7 0-1.3.6-1.3 1.3s.6 1.3 1.3 1.3h4"
+                d="M22.8 18.8v8.4M20.4 20.6c.7-.8 2-.9 2.9-.4 1 .5 1.2 1.3.6 1.9-.5.5-1.4.7-2.4.9s-1.8.7-2.1 1.5c-.4.9.4 1.9 2 2.3 1.3.3 2.7 0 3.5-.7"
             />
         </template>
         <template v-else-if="name === 'doc-alert'">
-            <path d="M9 4.5h9.5L24 10v17.5H9z" />
-            <path d="M18.5 4.5V10H24" />
-            <circle cx="16.5" cy="19.5" r="5.2" />
-            <path d="M16.5 17v2.8" />
+            <path d="M6 3.5h12.5L26 11v17.5H6z" />
+            <path d="M18.5 3.5V11H26" />
+            <path d="M10.5 14.5h8M10.5 18.5h6" />
+            <circle cx="23" cy="23.5" r="7.2" fill="white" />
+            <circle cx="23" cy="23.5" r="7.2" />
+            <path d="M23 20v4.2" />
             <circle
-                cx="16.5"
-                cy="22.2"
-                r="0.7"
+                cx="23"
+                cy="26.8"
+                r="0.85"
                 fill="currentColor"
                 stroke="none"
             />
         </template>
         <template v-else-if="name === 'person-star'">
-            <circle cx="13.5" cy="11" r="4.4" />
-            <path d="M6.2 25.5c.9-4.6 4-7.2 7.3-7.2 1.6 0 3.1.6 4.3 1.6" />
             <path
-                d="M23.2 16.6l1.4 2.9 3.2.3-2.4 2.1.7 3.1-2.9-1.6-2.9 1.6.7-3.1-2.4-2.1 3.2-.3z"
+                d="M16 4.2c6.2 0 11.2 5 11.2 11.2 0 6.2-5 11.2-11.2 11.2S4.8 21.6 4.8 15.4 9.8 4.2 16 4.2z"
+            />
+            <circle cx="16" cy="12.6" r="3.4" />
+            <path d="M10.2 22.2c.8-3.4 3-5.2 5.8-5.2s5 1.8 5.8 5.2" />
+            <circle cx="23.6" cy="23.4" r="6.6" fill="white" />
+            <circle cx="23.6" cy="23.4" r="6.6" />
+            <path
+                d="M23.6 20.2l1.15 2.35 2.55.28-1.95 1.85.55 2.5-2.3-1.3-2.3 1.3.55-2.5-1.95-1.85 2.55-.28z"
+                fill="currentColor"
+                stroke="none"
             />
         </template>
         <template v-else-if="name === 'lock'">
@@ -288,7 +297,7 @@ export type GlyphName =
     | 'user'
     | 'star';
 
-type Size = 'xs' | 'sm' | 'md' | 'lg' | 'xl';
+type Size = 'xs' | 'sm' | 'md' | 'lg' | 'xl' | '2xl';
 
 const props = withDefaults(
     defineProps<{
@@ -306,9 +315,12 @@ const sizes: Record<Size, string> = {
     md: 'h-6 w-6',
     lg: 'h-8 w-8',
     xl: 'h-10 w-10',
+    '2xl': 'h-12 w-12',
 };
 
 const strokeWidth = computed(() =>
-    props.size === 'lg' || props.size === 'xl' ? 1.5 : 1.8,
+    props.size === 'lg' || props.size === 'xl' || props.size === '2xl'
+        ? 1.5
+        : 1.8,
 );
 </script>

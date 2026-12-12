@@ -20,7 +20,7 @@
             class="sticky top-0 z-30 border-b border-surface-100 bg-white/90 backdrop-blur-md"
         >
             <div
-                class="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-5 sm:h-[4.5rem] sm:px-8"
+                class="mx-auto flex h-16 w-full max-w-7xl items-center justify-between gap-4 px-6 sm:h-[4.5rem] sm:px-10"
             >
                 <a href="#top" class="flex min-w-0 items-center gap-2.5">
                     <LogoMark />
@@ -113,7 +113,7 @@
         <main id="top">
             <section class="bg-white">
                 <div
-                    class="mx-auto grid w-full max-w-6xl items-center gap-12 px-5 pb-16 pt-10 sm:px-8 sm:pb-20 sm:pt-14 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:gap-8 lg:pb-24 lg:pt-16"
+                    class="mx-auto grid w-full max-w-7xl items-center gap-14 px-6 pb-20 pt-14 sm:px-10 sm:pb-24 sm:pt-20 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-16 lg:pb-32 lg:pt-24"
                 >
                     <div class="reveal">
                         <p
@@ -122,42 +122,42 @@
                             Built for tradespeople
                         </p>
                         <h1
-                            class="mt-4 text-[2.4rem] font-extrabold leading-[1.08] tracking-[-0.04em] text-surface-950 sm:text-5xl sm:leading-[1.06] lg:text-[3.05rem] xl:text-[3.4rem]"
+                            class="mt-6 text-[2.75rem] font-extrabold leading-[1.1] tracking-[-0.04em] text-surface-950 sm:text-6xl sm:leading-[1.08] lg:text-[3.4rem] xl:text-[3.85rem]"
                         >
                             <span class="block">Job well done.</span>
-                            <span class="mt-1 block lg:whitespace-nowrap"
+                            <span class="mt-2 block lg:whitespace-nowrap"
                                 >Reputation that works.</span
                             >
                         </h1>
                         <p
-                            class="mt-6 max-w-lg text-lg leading-8 text-surface-600 sm:text-xl sm:leading-8"
+                            class="mt-8 max-w-xl text-lg leading-8 text-surface-600 sm:text-xl sm:leading-9"
                         >
                             KraftBunk helps tradespeople log work, collect
                             verified reviews, and win the next job with proof
                             that lasts.
                         </p>
                         <div
-                            class="mt-8 flex flex-nowrap items-center gap-3 sm:gap-4"
+                            class="mt-10 flex flex-nowrap items-center gap-4 sm:gap-5"
                         >
                             <Button
                                 v-if="canRegister"
                                 :href="route('register')"
                                 size="lg"
-                                class="h-11 min-h-11 shrink-0 px-4 text-sm shadow-md shadow-brand-700/20 hover:-translate-y-px sm:h-12 sm:min-h-12 sm:px-6 sm:text-base"
+                                class="h-14 min-h-14 shrink-0 px-7 text-base shadow-md shadow-brand-700/20 hover:-translate-y-px sm:px-8 sm:text-lg"
                             >
                                 Start free today
                                 <Glyph name="arrow-right" size="sm" />
                             </Button>
                             <a
                                 href="#how"
-                                class="inline-flex h-11 shrink-0 items-center gap-2 px-1 text-sm font-semibold text-surface-700 transition duration-200 hover:text-brand-700 sm:h-12 sm:gap-2.5 sm:px-2 sm:text-base"
+                                class="group inline-flex h-14 shrink-0 items-center gap-3 px-1 text-base font-semibold text-surface-700 transition duration-200 hover:text-brand-700 sm:text-lg"
                             >
-                                <span
-                                    class="flex h-8 w-8 items-center justify-center rounded-full border border-surface-200 text-brand-700"
-                                >
-                                    <Glyph name="play" size="sm" />
-                                </span>
                                 See how it works
+                                <span
+                                    class="flex h-9 w-9 items-center justify-center rounded-full border border-surface-200 text-brand-700 transition duration-200 group-hover:translate-x-1 group-hover:border-brand-300"
+                                >
+                                    <Glyph name="arrow-right" size="sm" />
+                                </span>
                             </a>
                         </div>
                     </div>
@@ -209,7 +209,7 @@
                             aria-hidden="true"
                         ></span>
                         <h2
-                            class="mt-5 text-balance text-3xl font-bold tracking-tight text-surface-950 sm:text-4xl lg:text-[2.75rem] lg:leading-[1.12]"
+                            class="mt-5 text-balance text-4xl font-bold tracking-tight text-surface-950 sm:text-5xl lg:text-[3.15rem] lg:leading-[1.12]"
                         >
                             The job is done. The
                             <span class="text-brand-600">proof</span> isn’t.
@@ -230,9 +230,9 @@
                             class="rounded-2xl border border-surface-200/80 bg-white px-7 py-8 text-center sm:text-left"
                         >
                             <span
-                                class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-brand-50 text-brand-700 sm:mx-0"
+                                class="mx-auto flex h-[4.5rem] w-[4.5rem] items-center justify-center rounded-full bg-brand-50 text-brand-700 sm:mx-0"
                             >
-                                <Glyph :name="pain.icon" size="lg" />
+                                <Glyph :name="pain.icon" size="2xl" />
                             </span>
                             <h3
                                 class="mt-6 text-lg font-semibold text-surface-950"
@@ -265,7 +265,7 @@
                             aria-hidden="true"
                         ></span>
                         <h2
-                            class="mt-5 text-balance text-3xl font-bold tracking-tight text-surface-950 sm:text-4xl lg:text-[2.75rem] lg:leading-[1.12]"
+                            class="mt-5 text-balance text-4xl font-bold tracking-tight text-surface-950 sm:text-5xl lg:text-[3.15rem] lg:leading-[1.12]"
                         >
                             From the first photo to a public verified review.
                         </h2>
@@ -325,7 +325,7 @@
                             aria-hidden="true"
                         ></span>
                         <h2
-                            class="mt-5 text-balance text-3xl font-bold tracking-tight text-surface-950 sm:text-4xl lg:text-[2.75rem] lg:leading-[1.12]"
+                            class="mt-5 text-balance text-4xl font-bold tracking-tight text-surface-950 sm:text-5xl lg:text-[3.15rem] lg:leading-[1.12]"
                         >
                             Only what you actually need.
                         </h2>
@@ -376,7 +376,7 @@
                             Public profile
                         </p>
                         <h2
-                            class="mt-4 text-balance text-3xl font-bold tracking-tight text-surface-950 sm:text-4xl lg:text-[2.7rem] lg:leading-[1.1]"
+                            class="mt-4 text-balance text-4xl font-bold tracking-tight text-surface-950 sm:text-5xl lg:text-[3.15rem] lg:leading-[1.12]"
                         >
                             A page you can hand to the next customer.
                         </h2>
@@ -524,7 +524,7 @@
             >
                 <div class="mx-auto w-full max-w-3xl text-center">
                     <h2
-                        class="text-balance text-3xl font-bold tracking-tight text-surface-950 sm:text-4xl"
+                        class="text-balance text-4xl font-bold tracking-tight text-surface-950 sm:text-5xl"
                     >
                         Start free. Pay when it earns its keep.
                     </h2>
@@ -645,14 +645,14 @@ const pains: {
     icon: GlyphName;
 }[] = [
     {
-        title: 'Invoices wait until Sunday',
-        body: 'Chasing payments and paperwork eats into your weekend. Lost time. Lost money.',
-        icon: 'clock-coin',
-    },
-    {
         title: 'A dispute is just a text thread',
         body: 'Without clear proof, small issues turn into he said, she said. Hard to defend.',
         icon: 'doc-alert',
+    },
+    {
+        title: 'Invoices wait until Sunday',
+        body: 'Chasing payments and paperwork eats into your weekend. Lost time. Lost money.',
+        icon: 'clock-coin',
     },
     {
         title: 'New work depends on your word',
