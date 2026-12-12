@@ -101,6 +101,33 @@
             <path d="M6 26c4-5 8-9 13-12" />
             <path d="M12 20c-1.6-1.2-4-1.6-6-1" />
         </template>
+        <template v-else-if="name === 'clock-coin'">
+            <circle cx="13" cy="12.5" r="7.5" />
+            <path d="M13 8v4.5l3 1.8" />
+            <circle cx="23.5" cy="23.5" r="5.5" />
+            <path d="M22.1 25.8h2.9" />
+            <path d="M22.5 25.8v-2.3c0-1 .8-1.8 1.8-1.8.5 0 1 .2 1.3.6" />
+            <path d="M21.8 24.1h2.4" />
+        </template>
+        <template v-else-if="name === 'doc-alert'">
+            <path d="M10 5h8l5 5v16H10z" />
+            <path d="M18 5v5h5" />
+            <path
+                d="M15.2 13h1.6l-.35 6h-.9z"
+                fill="currentColor"
+                stroke="none"
+            />
+            <circle cx="16" cy="22" r="1.1" fill="currentColor" stroke="none" />
+        </template>
+        <template v-else-if="name === 'person-star'">
+            <circle cx="14.5" cy="12" r="4.5" />
+            <path d="M7 24.5c.8-4.4 3.9-6.9 7.5-6.9 1.7 0 3.3.5 4.6 1.5" />
+            <path
+                d="M23 18l1.3 2.7 3 .3-2.2 2 .6 2.9-2.7-1.5-2.7 1.5.6-2.9-2.2-2 3-.3z"
+                fill="currentColor"
+                stroke="none"
+            />
+        </template>
         <template v-else-if="name === 'arrow-right'">
             <path d="M7 16h17" />
             <path d="M18 10l6 6-6 6" />
@@ -225,6 +252,9 @@ export type GlyphName =
     | 'bolt'
     | 'spark'
     | 'leaf'
+    | 'clock-coin'
+    | 'doc-alert'
+    | 'person-star'
     | 'arrow-right'
     | 'play'
     | 'menu'

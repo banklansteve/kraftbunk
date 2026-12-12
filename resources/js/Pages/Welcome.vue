@@ -247,66 +247,107 @@
                 </section>
             </div>
 
-            <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
-                <div class="max-w-2xl">
-                    <h2
-                        class="text-3xl font-semibold tracking-tight text-surface-950 sm:text-4xl"
-                    >
-                        The week gets away from you. The money follows.
-                    </h2>
-                    <p class="mt-4 text-lg leading-relaxed text-surface-600">
-                        Most of the admin happens in WhatsApp, a notes app, and
-                        a pile of receipts. KraftBunk keeps the job, the
-                        invoice, and the review in one place.
-                    </p>
-                </div>
-                <div class="mt-10 grid gap-4 md:grid-cols-3">
-                    <article
-                        v-for="pain in pains"
-                        :key="pain.title"
-                        class="rounded-xl bg-white p-6 shadow-sm ring-1 ring-surface-200"
-                    >
-                        <span class="text-brand-700">
-                            <Glyph :name="pain.icon" />
-                        </span>
-                        <h3 class="mt-4 text-lg font-semibold text-surface-950">
-                            {{ pain.title }}
-                        </h3>
+            <section class="bg-white py-20 sm:py-28">
+                <div class="mx-auto w-full max-w-6xl px-6">
+                    <div class="mx-auto max-w-2xl text-center">
                         <p
-                            class="mt-2 text-sm leading-relaxed text-surface-600"
+                            class="text-sm font-semibold uppercase tracking-[0.18em] text-brand-700"
                         >
-                            {{ pain.body }}
+                            The problem
                         </p>
-                    </article>
+                        <h2
+                            class="mt-4 text-balance text-3xl font-bold tracking-tight text-surface-950 sm:text-4xl lg:text-[2.7rem] lg:leading-[1.1]"
+                        >
+                            The job is done. The
+                            <span class="text-brand-600">proof</span> isn’t.
+                        </h2>
+                        <p
+                            class="mt-5 text-lg leading-relaxed text-surface-600"
+                        >
+                            Without clear proof, you risk disputes, delayed
+                            payments, and damage to your reputation.
+                        </p>
+                    </div>
+                    <div
+                        class="mx-auto mt-14 grid max-w-5xl gap-6 sm:grid-cols-2 lg:grid-cols-3"
+                    >
+                        <article
+                            v-for="pain in pains"
+                            :key="pain.title"
+                            class="rounded-2xl border border-surface-200/70 bg-white p-7 transition duration-200 hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-xl hover:shadow-surface-200/60"
+                        >
+                            <span
+                                class="flex h-14 w-14 items-center justify-center rounded-full bg-brand-50 text-brand-700 ring-1 ring-brand-100"
+                            >
+                                <Glyph :name="pain.icon" size="lg" />
+                            </span>
+                            <h3
+                                class="mt-6 text-xl font-semibold text-surface-950"
+                            >
+                                {{ pain.title }}
+                            </h3>
+                            <p
+                                class="mt-2 text-[15px] leading-relaxed text-surface-600"
+                            >
+                                {{ pain.body }}
+                            </p>
+                        </article>
+                    </div>
+                    <p
+                        class="mx-auto mt-14 max-w-2xl text-center text-lg leading-relaxed text-surface-600"
+                    >
+                        <span class="font-semibold text-surface-900"
+                            >KraftBunk fixes this.</span
+                        >
+                        Every finished job becomes proof you can send, show, and
+                        stand behind.
+                    </p>
                 </div>
             </section>
 
-            <section id="how" class="scroll-mt-20 bg-white py-16 sm:py-24">
-                <div class="mx-auto max-w-6xl px-4 sm:px-6">
-                    <h2
-                        class="max-w-xl text-3xl font-semibold tracking-tight text-surface-950 sm:text-4xl"
+            <section id="how" class="scroll-mt-24 bg-canvas py-20 sm:py-28">
+                <div class="mx-auto w-full max-w-6xl px-6">
+                    <div class="mx-auto max-w-2xl text-center">
+                        <p
+                            class="text-sm font-semibold uppercase tracking-[0.18em] text-brand-700"
+                        >
+                            How it works
+                        </p>
+                        <h2
+                            class="mt-4 text-balance text-3xl font-bold tracking-tight text-surface-950 sm:text-4xl lg:text-[2.7rem] lg:leading-[1.1]"
+                        >
+                            From the first photo to a public verified review.
+                        </h2>
+                        <p
+                            class="mt-5 text-lg leading-relaxed text-surface-600"
+                        >
+                            Four steps. Each one takes about a minute.
+                        </p>
+                    </div>
+                    <ol
+                        class="mx-auto mt-16 grid max-w-xs gap-14 sm:max-w-2xl sm:grid-cols-2 xl:max-w-none xl:grid-cols-4 xl:gap-8"
                     >
-                        From the first photo to a public review.
-                    </h2>
-                    <p class="mt-4 max-w-lg text-lg text-surface-600">
-                        Four steps. Each one is meant to take about a minute.
-                    </p>
-                    <ol class="mt-12 grid gap-12 sm:grid-cols-2 xl:grid-cols-4">
-                        <li v-for="step in steps" :key="step.number">
-                            <p class="text-sm font-semibold text-brand-700">
-                                {{ step.number }}
-                            </p>
+                        <li
+                            v-for="(step, index) in steps"
+                            :key="step.number"
+                            class="flex flex-col items-center text-center"
+                        >
+                            <span
+                                class="flex h-10 w-10 items-center justify-center rounded-full border border-brand-200 bg-brand-50 text-sm font-bold text-brand-700"
+                            >
+                                {{ index + 1 }}
+                            </span>
                             <h3
-                                class="mt-2 text-lg font-semibold text-surface-950"
+                                class="mt-4 text-base font-semibold text-surface-950"
                             >
                                 {{ step.title }}
                             </h3>
                             <p
-                                class="mt-2 text-sm leading-relaxed text-surface-600"
+                                class="mt-1.5 max-w-[17rem] text-sm leading-relaxed text-surface-500"
                             >
                                 {{ step.body }}
                             </p>
-                            <div class="mt-6" aria-hidden="true">
+                            <div class="mt-7" aria-hidden="true">
                                 <PhoneFrame>
                                     <component :is="step.screen" />
                                 </PhoneFrame>
@@ -316,242 +357,247 @@
                 </div>
             </section>
 
-            <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
-                <h2
-                    class="max-w-xl text-3xl font-semibold tracking-tight text-surface-950 sm:text-4xl"
-                >
-                    The useful parts. Nothing extra.
-                </h2>
-                <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                    <article
-                        v-for="benefit in benefits"
-                        :key="benefit.title"
-                        class="rounded-xl bg-white p-6 shadow-sm ring-1 ring-surface-200 transition duration-200 hover:shadow-md"
-                    >
-                        <span class="text-brand-700">
-                            <Glyph :name="benefit.icon" />
-                        </span>
-                        <h3 class="mt-4 text-lg font-semibold text-surface-950">
-                            {{ benefit.title }}
-                        </h3>
+            <section id="features" class="scroll-mt-24 bg-white py-20 sm:py-28">
+                <div class="mx-auto w-full max-w-6xl px-6">
+                    <div class="mx-auto max-w-2xl text-center">
                         <p
-                            class="mt-2 text-sm leading-relaxed text-surface-600"
+                            class="text-sm font-semibold uppercase tracking-[0.18em] text-brand-700"
                         >
-                            {{ benefit.body }}
+                            Features
                         </p>
-                    </article>
+                        <h2
+                            class="mt-4 text-balance text-3xl font-bold tracking-tight text-surface-950 sm:text-4xl lg:text-[2.7rem] lg:leading-[1.1]"
+                        >
+                            Only what you actually need.
+                        </h2>
+                        <p
+                            class="mt-5 text-lg leading-relaxed text-surface-600"
+                        >
+                            The parts that help you look professional and get
+                            paid — nothing you will never open.
+                        </p>
+                    </div>
+                    <div
+                        class="mx-auto mt-14 grid max-w-5xl gap-5 sm:grid-cols-2 lg:grid-cols-3"
+                    >
+                        <article
+                            v-for="benefit in benefits"
+                            :key="benefit.title"
+                            class="group rounded-2xl border border-surface-200/70 bg-white p-7 transition duration-200 hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-xl hover:shadow-surface-200/60"
+                        >
+                            <span
+                                class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100 transition duration-200 group-hover:bg-brand-700 group-hover:text-white group-hover:ring-brand-700"
+                            >
+                                <Glyph :name="benefit.icon" />
+                            </span>
+                            <h3
+                                class="mt-5 text-lg font-semibold text-surface-950"
+                            >
+                                {{ benefit.title }}
+                            </h3>
+                            <p
+                                class="mt-2 text-[15px] leading-relaxed text-surface-600"
+                            >
+                                {{ benefit.body }}
+                            </p>
+                        </article>
+                    </div>
                 </div>
             </section>
 
-            <section class="bg-white py-16 sm:py-24">
+            <section class="bg-canvas py-20 sm:py-28">
                 <div
-                    class="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2"
+                    class="mx-auto grid w-full max-w-6xl items-center gap-12 px-6 lg:grid-cols-2 lg:gap-16"
                 >
-                    <div>
+                    <div
+                        class="mx-auto max-w-xl text-center lg:mx-0 lg:text-left"
+                    >
+                        <p
+                            class="text-sm font-semibold uppercase tracking-[0.18em] text-brand-700"
+                        >
+                            Public profile
+                        </p>
                         <h2
-                            class="text-3xl font-semibold tracking-tight text-surface-950 sm:text-4xl"
+                            class="mt-4 text-balance text-3xl font-bold tracking-tight text-surface-950 sm:text-4xl lg:text-[2.7rem] lg:leading-[1.1]"
                         >
                             A page you can hand to the next customer.
                         </h2>
                         <p
-                            class="mt-4 text-lg leading-relaxed text-surface-600"
+                            class="mt-5 text-lg leading-relaxed text-surface-600"
                         >
-                            Your public profile shows reviews from logged jobs,
-                            the photos you choose, and a verified job mark. You
-                            cannot edit or delete a review.
+                            It shows verified reviews from real jobs, the photos
+                            you choose, and a verified mark. You cannot edit or
+                            delete a review — which is exactly why it is worth
+                            trusting.
                         </p>
-                        <ul class="mt-6 space-y-3 text-sm text-surface-700">
-                            <li>
-                                First name and initial only. No site addresses.
+                        <ul
+                            class="mx-auto mt-7 max-w-md space-y-3.5 text-left text-[15px] text-surface-700 lg:mx-0"
+                        >
+                            <li
+                                v-for="point in profilePoints"
+                                :key="point"
+                                class="flex items-start gap-3"
+                            >
+                                <span class="mt-0.5 shrink-0 text-brand-600">
+                                    <Glyph name="check" size="sm" />
+                                </span>
+                                {{ point }}
                             </li>
-                            <li>
-                                A QR code for the van, a card, or an invoice.
-                            </li>
-                            <li>Hidden until you decide to publish it.</li>
                         </ul>
-                        <div class="mt-8">
+                        <div class="mt-9">
                             <Button
                                 v-if="canRegister"
                                 :href="route('register')"
                                 size="lg"
+                                class="shadow-md shadow-brand-700/20 hover:-translate-y-px hover:shadow-lg hover:shadow-brand-700/25"
                             >
                                 Start free
                             </Button>
                         </div>
                     </div>
+
                     <article
-                        class="rounded-xl bg-surface-50 p-4 shadow-md ring-1 ring-surface-200 sm:p-6"
+                        class="mx-auto w-full max-w-md overflow-hidden rounded-3xl border border-surface-200/70 bg-white shadow-xl shadow-surface-200/60"
                     >
                         <div
-                            class="rounded-xl bg-white p-5 shadow-sm ring-1 ring-surface-200"
+                            class="flex items-center gap-4 border-b border-surface-100 p-5 sm:p-6"
                         >
-                            <div class="flex items-start justify-between gap-4">
-                                <div class="flex items-center gap-3">
-                                    <Avatar name="Dave Hart" size="lg" />
-                                    <div>
-                                        <h3
-                                            class="text-lg font-semibold text-surface-950"
-                                        >
-                                            Hart Electrical
-                                        </h3>
-                                        <p class="text-sm text-surface-500">
-                                            Electrician · Leeds
-                                        </p>
-                                    </div>
+                            <Avatar name="Hart Electrical" size="lg" />
+                            <div class="min-w-0 flex-1">
+                                <div class="flex items-center gap-1.5">
+                                    <h3
+                                        class="truncate text-base font-semibold text-surface-950"
+                                    >
+                                        Hart Electrical
+                                    </h3>
+                                    <span class="shrink-0 text-brand-600">
+                                        <Glyph name="check" size="sm" />
+                                    </span>
                                 </div>
-                                <Badge variant="brand">Verified job</Badge>
-                            </div>
-                            <p class="mt-5 text-sm text-surface-700">
-                                4.9 from 38 paid jobs
-                            </p>
-                            <div class="mt-5 grid grid-cols-2 gap-3">
-                                <figure
-                                    class="overflow-hidden rounded-xl bg-surface-100"
-                                >
-                                    <div class="h-28 bg-surface-200"></div>
-                                    <figcaption
-                                        class="px-3 py-2 text-xs font-medium text-surface-600"
-                                    >
-                                        Before
-                                    </figcaption>
-                                </figure>
-                                <figure
-                                    class="overflow-hidden rounded-xl bg-brand-50"
-                                >
-                                    <div class="h-28 bg-brand-100"></div>
-                                    <figcaption
-                                        class="px-3 py-2 text-xs font-medium text-brand-800"
-                                    >
-                                        After
-                                    </figcaption>
-                                </figure>
-                            </div>
-                            <blockquote
-                                class="mt-5 border-t border-surface-200 pt-5"
-                            >
-                                <p
-                                    class="text-base leading-relaxed text-surface-800"
-                                >
-                                    “Turned up when he said, and the certificate
-                                    was on the invoice.”
+                                <p class="text-sm text-surface-500">
+                                    Electrician · Leeds
                                 </p>
-                                <footer class="mt-2 text-sm text-surface-500">
-                                    Helen W. · December 2026
-                                </footer>
-                            </blockquote>
+                            </div>
+                            <Badge variant="brand">Verified</Badge>
                         </div>
+                        <div
+                            class="grid grid-cols-3 divide-x divide-surface-100 border-b border-surface-100 text-center"
+                        >
+                            <div class="px-3 py-4">
+                                <p class="text-lg font-bold text-surface-950">
+                                    38
+                                </p>
+                                <p class="text-xs text-surface-500">
+                                    Jobs done
+                                </p>
+                            </div>
+                            <div class="px-3 py-4">
+                                <p
+                                    class="flex items-center justify-center gap-1 text-lg font-bold text-surface-950"
+                                >
+                                    4.9
+                                    <span class="text-accent-500">
+                                        <Glyph name="star" size="sm" />
+                                    </span>
+                                </p>
+                                <p class="text-xs text-surface-500">Rating</p>
+                            </div>
+                            <div class="px-3 py-4">
+                                <p class="text-lg font-bold text-surface-950">
+                                    96%
+                                </p>
+                                <p class="text-xs text-surface-500">Responds</p>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-3 p-5 sm:p-6">
+                            <figure
+                                class="overflow-hidden rounded-2xl ring-1 ring-surface-200/70"
+                            >
+                                <div
+                                    class="h-28 bg-gradient-to-br from-surface-200 to-surface-300"
+                                ></div>
+                                <figcaption
+                                    class="bg-white px-3 py-2 text-xs font-medium text-surface-500"
+                                >
+                                    Before
+                                </figcaption>
+                            </figure>
+                            <figure
+                                class="overflow-hidden rounded-2xl ring-1 ring-brand-100"
+                            >
+                                <div
+                                    class="h-28 bg-gradient-to-br from-brand-100 to-brand-200"
+                                ></div>
+                                <figcaption
+                                    class="bg-white px-3 py-2 text-xs font-medium text-brand-800"
+                                >
+                                    After
+                                </figcaption>
+                            </figure>
+                        </div>
+                        <blockquote
+                            class="border-t border-surface-100 p-5 sm:p-6"
+                        >
+                            <div class="flex gap-0.5 text-accent-500">
+                                <Glyph
+                                    v-for="n in 5"
+                                    :key="n"
+                                    name="star"
+                                    size="sm"
+                                />
+                            </div>
+                            <p
+                                class="mt-3 text-[15px] leading-relaxed text-surface-800"
+                            >
+                                “Turned up when he said, left it spotless, and
+                                the certificate was on the invoice.”
+                            </p>
+                            <footer class="mt-3 text-sm text-surface-500">
+                                Helen W. · Verified job · Dec 2026
+                            </footer>
+                        </blockquote>
                     </article>
                 </div>
             </section>
 
             <section
                 id="pricing"
-                class="mx-auto max-w-6xl scroll-mt-20 px-4 py-16 sm:px-6 sm:py-24"
+                class="scroll-mt-24 bg-white px-6 pb-20 sm:pb-28"
             >
-                <h2
-                    class="text-3xl font-semibold tracking-tight text-surface-950 sm:text-4xl"
-                >
-                    Start free. Pay when it earns its keep.
-                </h2>
-                <p class="mt-4 max-w-lg text-lg text-surface-600">
-                    No card to begin. Move to Pro when the free limits get in
-                    the way.
-                </p>
-                <div class="mt-10 grid gap-4 lg:grid-cols-2">
-                    <article
-                        class="rounded-xl bg-white p-6 shadow-sm ring-1 ring-surface-200 sm:p-8"
-                    >
-                        <h3 class="text-lg font-semibold text-surface-950">
-                            Free
-                        </h3>
-                        <p
-                            class="mt-3 text-4xl font-semibold tracking-tight text-surface-950"
-                        >
-                            £0
-                        </p>
-                        <ul class="mt-6 space-y-3 text-sm text-surface-700">
-                            <li>5 invoices a month</li>
-                            <li>10 active jobs</li>
-                            <li>A basic public profile</li>
-                        </ul>
-                        <div class="mt-8">
-                            <Button
-                                v-if="canRegister"
-                                :href="route('register')"
-                                variant="outline"
-                                block
-                            >
-                                Start free
-                            </Button>
-                        </div>
-                    </article>
-                    <article
-                        class="rounded-xl bg-white p-6 shadow-md ring-2 ring-brand-700 sm:p-8"
-                    >
-                        <div class="flex items-center justify-between gap-3">
-                            <h3 class="text-lg font-semibold text-surface-950">
-                                Pro
-                            </h3>
-                            <Badge variant="brand">For daily use</Badge>
-                        </div>
-                        <p
-                            class="mt-3 text-4xl font-semibold tracking-tight text-surface-950"
-                        >
-                            £7
-                            <span class="text-base font-medium text-surface-500"
-                                >/ month</span
-                            >
-                        </p>
-                        <p class="mt-1 text-sm text-surface-500">
-                            or £70 for the year
-                        </p>
-                        <ul class="mt-6 space-y-3 text-sm text-surface-700">
-                            <li>Unlimited jobs and invoices</li>
-                            <li>
-                                Payment reminders you send from your own phone
-                            </li>
-                            <li>
-                                Verified review requests and a public profile
-                            </li>
-                            <li>Tax pot, expenses, and exports</li>
-                        </ul>
-                        <div class="mt-8">
-                            <Button
-                                v-if="canRegister"
-                                :href="route('register')"
-                                block
-                            >
-                                Start free
-                            </Button>
-                        </div>
-                    </article>
-                </div>
-            </section>
-
-            <section class="px-4 pb-16 sm:px-6 sm:pb-24">
                 <div
-                    class="mx-auto max-w-6xl rounded-xl bg-brand-800 px-6 py-14 text-center sm:px-12"
+                    class="mx-auto w-full max-w-5xl overflow-hidden rounded-[2rem] border border-brand-100 bg-gradient-to-b from-brand-50 to-canvas px-6 py-16 text-center sm:px-12 sm:py-20"
                 >
-                    <h2
-                        class="text-3xl font-semibold tracking-tight text-white sm:text-4xl"
+                    <p
+                        class="text-sm font-semibold uppercase tracking-[0.18em] text-brand-700"
                     >
-                        The next invoice can leave the van today.
+                        Get started
+                    </p>
+                    <h2
+                        class="mx-auto mt-4 max-w-2xl text-balance text-3xl font-bold tracking-tight text-surface-950 sm:text-4xl lg:text-[2.7rem] lg:leading-[1.1]"
+                    >
+                        Start free. Pay when it earns its keep.
                     </h2>
                     <p
-                        class="mx-auto mt-4 max-w-lg text-base leading-relaxed text-brand-100"
+                        class="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-surface-600"
                     >
-                        No card required · Cancel anytime · Works on any phone
+                        No card to begin. Move to Pro when the free limits get
+                        in the way — about £7 a month, or £70 for the year.
                     </p>
-                    <div class="mt-8 flex justify-center">
+                    <div class="mt-10 flex justify-center">
                         <Button
                             v-if="canRegister"
                             :href="route('register')"
-                            variant="secondary"
                             size="lg"
+                            class="!min-h-[4.25rem] !px-12 !text-xl shadow-lg shadow-brand-700/25 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-brand-700/30"
                         >
-                            Start free
+                            Start free today
+                            <Glyph name="arrow-right" size="sm" />
                         </Button>
                     </div>
+                    <p class="mt-6 text-sm text-surface-500">
+                        No credit card required · Cancel anytime · Works on any
+                        phone
+                    </p>
                 </div>
             </section>
         </main>
@@ -579,6 +625,11 @@
                         href="#how"
                         class="transition duration-200 hover:text-brand-800"
                         >How it works</a
+                    >
+                    <a
+                        href="#features"
+                        class="transition duration-200 hover:text-brand-800"
+                        >Features</a
                     >
                     <a
                         href="#pricing"
@@ -629,7 +680,14 @@ const menuOpen = ref(false);
 
 const menuLinks = [
     { label: 'How it works', href: '#how' },
+    { label: 'Features', href: '#features' },
     { label: 'Pricing', href: '#pricing' },
+];
+
+const profilePoints = [
+    'First name and initial only. No site addresses.',
+    'A QR code for the van, a card, or the bottom of an invoice.',
+    'Hidden until you decide to publish it.',
 ];
 
 const trust: { title: string; body: string; icon: GlyphName }[] = [
@@ -658,22 +716,22 @@ const trust: { title: string; body: string; icon: GlyphName }[] = [
 const pains: {
     title: string;
     body: string;
-    icon: 'sunday' | 'thread' | 'voice';
+    icon: GlyphName;
 }[] = [
     {
         title: 'Invoices wait until Sunday',
-        body: 'The job is finished. The asking for money is not. Payment slips a week.',
-        icon: 'sunday',
+        body: 'The job is finished; the asking for money is not. Payment slips a week, or three.',
+        icon: 'clock-coin',
     },
     {
         title: 'A dispute is just a text thread',
-        body: 'Without photos and times, you are arguing from memory.',
-        icon: 'thread',
+        body: 'Without photos and timestamps, you are defending a finished job from memory.',
+        icon: 'doc-alert',
     },
     {
         title: 'New work depends on your word',
-        body: 'Word of mouth is real. It is hard to show to someone who has never met you.',
-        icon: 'voice',
+        body: 'Word of mouth is real, but it is hard to show to someone who has never met you.',
+        icon: 'person-star',
     },
 ];
 
@@ -686,25 +744,25 @@ const steps: {
     {
         number: '01',
         title: 'Log the job',
-        body: 'Add the customer, the address, and before photos while you are there.',
+        body: 'Add the customer, the address, and before photos while you are on site.',
         screen: JobScreen,
     },
     {
         number: '02',
         title: 'Send the invoice',
-        body: 'A clear total, your bank details, and a link you can share on WhatsApp.',
+        body: 'A clear total with your bank details, shared straight to WhatsApp.',
         screen: InvoiceScreen,
     },
     {
         number: '03',
-        title: 'Get paid, then ask',
-        body: 'Mark it paid and send one review link tied to that job.',
+        title: 'Request the review',
+        body: 'One review link, tied to that job. Only paid customers can leave it.',
         screen: ReviewScreen,
     },
     {
         number: '04',
-        title: 'Show the record',
-        body: 'The review appears on your profile with a verified job mark.',
+        title: 'Verified profile',
+        body: 'The review lands on your public profile with a verified job mark.',
         screen: ProfileScreen,
     },
 ];
@@ -712,36 +770,36 @@ const steps: {
 const benefits: {
     title: string;
     body: string;
-    icon: 'invoice' | 'seal' | 'signal' | 'qr' | 'jar' | 'nudge';
+    icon: GlyphName;
 }[] = [
     {
         title: 'Professional invoices',
-        body: 'Sequential numbers, your details, and a total that adds up to the penny.',
+        body: 'Sequential numbers, your details, totals that add up to the penny.',
         icon: 'invoice',
     },
     {
         title: 'Verified reviews',
-        body: 'One review per finished job. You cannot edit it or hide the awkward ones.',
+        body: 'One review per finished job. No editing it, no hiding the awkward ones.',
         icon: 'seal',
     },
     {
-        title: 'Works on poor signal',
-        body: 'Start the job in the van. It uploads when the phone finds a connection.',
+        title: 'Works offline',
+        body: 'Start the job in the van. It syncs the moment the signal returns.',
         icon: 'signal',
     },
     {
-        title: 'Public profile and QR',
-        body: 'A page and a code for the van, a card, or the bottom of an invoice.',
+        title: 'Public profile & QR',
+        body: 'A shareable page and a code for the van, a card, or an invoice.',
         icon: 'qr',
     },
     {
-        title: 'Tax pot and expenses',
-        body: 'A running estimate of what to set aside, plus the receipts behind it.',
+        title: 'Tax pot & expenses',
+        body: 'A running estimate of what to set aside, with the receipts behind it.',
         icon: 'jar',
     },
     {
         title: 'Payment reminders',
-        body: 'Friendly, plain, or firm. You send them from your own number.',
+        body: 'Friendly, plain, or firm — sent from your own number.',
         icon: 'nudge',
     },
 ];
