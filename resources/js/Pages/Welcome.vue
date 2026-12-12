@@ -208,49 +208,45 @@
 
             <section class="bg-white py-20 sm:py-28">
                 <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
-                    <div class="mx-auto max-w-3xl text-center">
-                        <p
-                            class="text-xs font-semibold uppercase tracking-[0.22em] text-brand-700"
-                        >
-                            The problem
-                        </p>
-                        <span
-                            class="mx-auto mt-3 block h-0.5 w-10 rounded-full bg-brand-600"
-                            aria-hidden="true"
-                        ></span>
-                        <h2
-                            class="mt-5 text-balance text-[2.5rem] font-bold tracking-tight text-surface-950 sm:text-[3.15rem] lg:text-[3.5rem] lg:leading-[1.12]"
-                        >
-                            The job is done. The
-                            <span class="text-brand-600">proof</span> isn’t.
-                        </h2>
-                        <p
-                            class="mt-5 text-lg leading-relaxed text-surface-600"
-                        >
-                            Without clear proof, you risk disputes, delayed
-                            payments, and damage to your reputation.
-                        </p>
-                    </div>
-                    <div
-                        class="mx-auto mt-14 grid max-w-6xl gap-6 sm:grid-cols-2 lg:grid-cols-3"
+                    <p
+                        class="text-xs font-semibold uppercase tracking-[0.22em] text-brand-600"
                     >
+                        The problem
+                    </p>
+                    <span
+                        class="mt-2.5 block h-0.5 w-10 rounded-full bg-brand-600"
+                        aria-hidden="true"
+                    ></span>
+                    <h2
+                        class="mt-5 max-w-4xl text-balance text-[2.5rem] font-bold tracking-tight text-surface-950 sm:text-[3.15rem] lg:text-[3.5rem] lg:leading-[1.12]"
+                    >
+                        The job is done. The
+                        <span class="text-brand-600">proof</span> isn’t.
+                    </h2>
+                    <p
+                        class="mt-4 max-w-2xl text-lg leading-relaxed text-surface-500"
+                    >
+                        Without clear proof, you risk disputes, delayed
+                        payments, and damage to your reputation.
+                    </p>
+                    <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                         <article
                             v-for="pain in pains"
                             :key="pain.title"
-                            class="rounded-2xl border border-surface-200 bg-white px-8 py-10 text-center sm:px-9 sm:py-11 sm:text-left"
+                            class="rounded-2xl border border-surface-200 bg-white px-6 py-7 sm:px-7 sm:py-8"
                         >
                             <span
-                                class="mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-brand-50 text-brand-700 sm:mx-0"
+                                class="flex h-[4.5rem] w-[4.5rem] items-center justify-center rounded-full bg-brand-50 text-brand-700"
                             >
-                                <Glyph :name="pain.icon" size="3xl" />
+                                <ProblemIcon :name="pain.icon" />
                             </span>
                             <h3
-                                class="mt-7 text-xl font-bold tracking-tight text-surface-950"
+                                class="mt-5 text-lg font-bold tracking-tight text-surface-950"
                             >
                                 {{ pain.title }}
                             </h3>
                             <p
-                                class="mt-3 text-base font-medium leading-relaxed text-surface-700"
+                                class="mt-2 text-[15px] leading-relaxed text-surface-500"
                             >
                                 {{ pain.body }}
                             </p>
@@ -620,6 +616,9 @@ import InvoiceScreen from '@/Components/domain/landing/InvoiceScreen.vue';
 import JobScreen from '@/Components/domain/landing/JobScreen.vue';
 import LogoMark from '@/Components/domain/landing/LogoMark.vue';
 import PhoneFrame from '@/Components/domain/landing/PhoneFrame.vue';
+import ProblemIcon, {
+    type ProblemIconName,
+} from '@/Components/domain/landing/ProblemIcon.vue';
 import ProfileScreen from '@/Components/domain/landing/ProfileScreen.vue';
 import ReviewScreen from '@/Components/domain/landing/ReviewScreen.vue';
 import Avatar from '@/Components/ui/Avatar.vue';
@@ -679,21 +678,21 @@ const profilePoints = [
 const pains: {
     title: string;
     body: string;
-    icon: GlyphName;
+    icon: ProblemIconName;
 }[] = [
     {
-        title: 'A dispute is just a text thread',
-        body: 'Without clear proof, small issues turn into he said, she said. Hard to defend.',
+        title: 'Disputes & Doubt',
+        body: 'Without proof, clients question the work and payments get held up.',
         icon: 'doc-alert',
     },
     {
-        title: 'Invoices wait until Sunday',
-        body: 'Chasing payments and paperwork eats into your weekend. Lost time. Lost money.',
+        title: 'Delayed Payments',
+        body: 'Back-and-forth eats time and keeps your cash flow stuck.',
         icon: 'clock-coin',
     },
     {
-        title: 'New work depends on your word',
-        body: 'You are only as good as your last conversation or referral. Great work should speak for itself.',
+        title: 'Reputation Risk',
+        body: 'No visible proof means no trust signal—and missed future work.',
         icon: 'person-star',
     },
 ];
