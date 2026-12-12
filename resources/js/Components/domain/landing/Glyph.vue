@@ -102,40 +102,55 @@
             <path d="M12 20c-1.6-1.2-4-1.6-6-1" />
         </template>
         <template v-else-if="name === 'clock-coin'">
-            <circle cx="13" cy="13" r="9.6" />
-            <path d="M13 7.4v5.6l4.5-2.6" />
-            <circle cx="23" cy="23.2" r="7.35" fill="white" />
-            <circle cx="23" cy="23.2" r="7.35" />
-            <path d="M23 18.6v9.2" />
-            <path
-                d="M25.85 20.55c-.5-1.05-1.55-1.7-2.85-1.7-1.7 0-2.9.95-2.9 2.2 0 1.2.9 1.8 2.75 2.25 2.05.5 3.05 1.2 3.05 2.55 0 1.5-1.4 2.4-3.15 2.4-1.5 0-2.7-.7-3.2-1.9"
-            />
+            <g transform="translate(0.6 0.4) scale(1.08)">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 6v6l4 2" />
+            </g>
+            <circle cx="23.5" cy="23.6" r="7.6" class="fill-brand-50" />
+            <circle cx="23.5" cy="23.6" r="7.6" />
+            <g
+                transform="translate(23.5 23.6) scale(0.46) translate(-12 -12)"
+                stroke-width="5.2"
+            >
+                <path d="M12 3v18" />
+                <path d="M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H7" />
+            </g>
         </template>
         <template v-else-if="name === 'doc-alert'">
-            <path d="M6.2 3.4h12.2L25.8 11v17.6H6.2z" />
-            <path d="M18.4 3.4V11h7.4" />
-            <path d="M10.4 14.6h8.2M10.4 18.8h6.2" />
-            <circle cx="23.2" cy="23.6" r="7.35" fill="white" />
-            <circle cx="23.2" cy="23.6" r="7.35" />
-            <path d="M23.2 19.8v4.5" />
+            <g transform="translate(0.7 0.35) scale(1.08)">
+                <path
+                    d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"
+                />
+                <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+                <path d="M8 13h8" />
+                <path d="M8 17h6" />
+            </g>
+            <circle cx="23.55" cy="23.7" r="7.6" class="fill-brand-50" />
+            <circle cx="23.55" cy="23.7" r="7.6" />
+            <path d="M23.55 19.35v5.55" stroke-width="2.6" />
             <circle
-                cx="23.2"
-                cy="27"
-                r="0.95"
+                cx="23.55"
+                cy="27.35"
+                r="1.15"
                 fill="currentColor"
                 stroke="none"
             />
         </template>
         <template v-else-if="name === 'person-star'">
+            <g transform="translate(0.55 0.35) scale(1.05)">
+                <path
+                    d="M12 2.45Q16.15 1.98 18.75 5.25Q22.02 7.85 21.55 12Q22.02 16.15 18.75 18.75Q16.15 22.02 12 21.55Q7.85 22.02 5.25 18.75Q1.98 16.15 2.45 12Q1.98 7.85 5.25 5.25Q7.85 1.98 12 2.45Z"
+                    stroke-width="2.2"
+                />
+                <circle cx="12" cy="10.05" r="2.85" />
+                <path
+                    d="M7.15 17.9c.8-2.95 2.65-4.4 4.85-4.4s4.05 1.45 4.85 4.4"
+                />
+            </g>
+            <circle cx="23.45" cy="23.5" r="7.55" class="fill-brand-50" />
+            <circle cx="23.45" cy="23.5" r="7.55" />
             <path
-                d="M14 2.9Q17.12 1.46 19.1 4.27Q22.52 4.58 22.83 8Q25.64 9.98 24.2 13.1Q25.64 16.22 22.83 18.2Q22.52 21.62 19.1 21.93Q17.12 24.74 14 23.3Q10.88 24.74 8.9 21.93Q5.48 21.62 5.17 18.2Q2.36 16.22 3.8 13.1Q2.36 9.98 5.17 8Q5.48 4.58 8.9 4.27Q10.88 1.46 14 2.9Z"
-            />
-            <circle cx="14" cy="10.4" r="3.15" />
-            <path d="M8.9 19.6c.7-3.15 2.7-4.85 5.1-4.85s4.4 1.7 5.1 4.85" />
-            <circle cx="23.3" cy="23.3" r="7.15" fill="white" />
-            <circle cx="23.3" cy="23.3" r="7.15" />
-            <path
-                d="M23.3 19.85l1.3 2.6 2.85.32-2.15 2.05.6 2.8-2.6-1.45-2.6 1.45.6-2.8-2.15-2.05 2.85-.32z"
+                d="M23.45 19.15l1.55 3.1 3.4.4-2.55 2.45.7 3.35-3.1-1.7-3.1 1.7.7-3.35-2.55-2.45 3.4-.4z"
                 fill="currentColor"
                 stroke="none"
             />
@@ -306,7 +321,7 @@ export type GlyphName =
     | 'user'
     | 'star';
 
-type Size = 'xs' | 'sm' | 'md' | 'lg' | 'xl' | '2xl';
+type Size = 'xs' | 'sm' | 'md' | 'lg' | 'xl' | '2xl' | '3xl';
 
 const props = withDefaults(
     defineProps<{
@@ -325,11 +340,18 @@ const sizes: Record<Size, string> = {
     lg: 'h-8 w-8',
     xl: 'h-10 w-10',
     '2xl': 'h-12 w-12',
+    '3xl': 'h-16 w-16',
 };
 
-const strokeWidth = computed(() =>
-    props.size === 'lg' || props.size === 'xl' || props.size === '2xl'
-        ? 1.5
-        : 1.8,
-);
+const strokeWidth = computed(() => {
+    if (props.size === '3xl') {
+        return 2.35;
+    }
+
+    if (props.size === 'xl' || props.size === '2xl') {
+        return 1.8;
+    }
+
+    return 1.8;
+});
 </script>

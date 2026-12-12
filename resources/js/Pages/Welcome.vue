@@ -232,25 +232,25 @@
                         </p>
                     </div>
                     <div
-                        class="mx-auto mt-14 grid max-w-5xl gap-5 sm:grid-cols-2 lg:grid-cols-3"
+                        class="mx-auto mt-14 grid max-w-6xl gap-6 sm:grid-cols-2 lg:grid-cols-3"
                     >
                         <article
                             v-for="pain in pains"
                             :key="pain.title"
-                            class="rounded-2xl border border-surface-200/80 bg-white px-7 py-8 text-center sm:text-left"
+                            class="rounded-2xl border border-surface-200 bg-white px-8 py-10 text-center sm:px-9 sm:py-11 sm:text-left"
                         >
                             <span
-                                class="mx-auto flex h-[4.5rem] w-[4.5rem] items-center justify-center rounded-full bg-brand-50 text-brand-700 sm:mx-0"
+                                class="mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-brand-50 text-brand-700 sm:mx-0"
                             >
-                                <Glyph :name="pain.icon" size="2xl" />
+                                <Glyph :name="pain.icon" size="3xl" />
                             </span>
                             <h3
-                                class="mt-6 text-lg font-semibold text-surface-950"
+                                class="mt-7 text-xl font-bold tracking-tight text-surface-950"
                             >
                                 {{ pain.title }}
                             </h3>
                             <p
-                                class="mt-2 text-[15px] leading-relaxed text-surface-600"
+                                class="mt-3 text-base font-medium leading-relaxed text-surface-700"
                             >
                                 {{ pain.body }}
                             </p>
