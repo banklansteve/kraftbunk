@@ -237,20 +237,20 @@
                         <article
                             v-for="pain in pains"
                             :key="pain.title"
-                            class="rounded-2xl border border-surface-200 bg-white px-6 py-7 text-center sm:px-7 sm:py-8"
+                            class="rounded-2xl border border-surface-200 bg-white px-6 py-7 text-left sm:px-7 sm:py-8"
                         >
                             <span
-                                class="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-brand-50 text-brand-700"
+                                class="flex h-24 w-24 items-center justify-center rounded-full bg-brand-50 text-brand-700"
                             >
                                 <ProblemIcon :name="pain.icon" />
                             </span>
                             <h3
-                                class="mt-5 text-lg font-bold tracking-tight text-surface-950"
+                                class="mt-5 text-xl font-bold tracking-tight text-surface-950"
                             >
                                 {{ pain.title }}
                             </h3>
                             <p
-                                class="mt-2 text-[15px] leading-relaxed text-surface-500"
+                                class="mt-2 text-base leading-relaxed text-surface-500"
                             >
                                 {{ pain.body }}
                             </p>
