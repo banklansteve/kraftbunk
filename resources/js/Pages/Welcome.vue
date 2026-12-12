@@ -88,7 +88,7 @@
         <main id="top">
             <div class="relative overflow-hidden bg-canvas">
                 <section
-                    class="relative mx-auto grid w-full items-center gap-16 px-5 pb-16 pt-10 sm:px-8 sm:pb-20 sm:pt-14 lg:w-[80%] lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center lg:gap-12 lg:px-0 lg:pb-28 lg:pt-20 xl:w-[72%] xl:gap-16 xl:pt-24"
+                    class="relative mx-auto grid w-full items-center gap-16 px-5 pb-16 pt-10 sm:px-8 sm:pb-20 sm:pt-14 lg:w-[80%] lg:grid-cols-[minmax(0,1fr)_21rem] lg:items-center lg:gap-6 lg:px-0 lg:pb-28 lg:pt-20 xl:w-[72%] xl:grid-cols-[minmax(0,1fr)_23rem] xl:gap-10 xl:pt-24"
                 >
                     <div class="reveal">
                         <h1
