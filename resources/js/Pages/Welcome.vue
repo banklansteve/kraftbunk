@@ -208,35 +208,39 @@
 
             <section class="bg-white py-20 sm:py-28">
                 <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
-                    <p
-                        class="text-xs font-semibold uppercase tracking-[0.22em] text-brand-600"
+                    <div class="mx-auto max-w-3xl text-center">
+                        <p
+                            class="text-xs font-semibold uppercase tracking-[0.22em] text-brand-600"
+                        >
+                            The problem
+                        </p>
+                        <span
+                            class="mx-auto mt-2.5 block h-0.5 w-10 rounded-full bg-brand-600"
+                            aria-hidden="true"
+                        ></span>
+                        <h2
+                            class="mt-5 text-balance text-[2.5rem] font-bold tracking-tight text-surface-950 sm:text-[3.15rem] lg:text-[3.5rem] lg:leading-[1.12]"
+                        >
+                            The job is done. The
+                            <span class="text-brand-600">proof</span> isn’t.
+                        </h2>
+                        <p
+                            class="mt-4 text-lg leading-relaxed text-surface-500"
+                        >
+                            Without clear proof, you risk disputes, delayed
+                            payments, and damage to your reputation.
+                        </p>
+                    </div>
+                    <div
+                        class="mx-auto mt-10 grid max-w-5xl gap-4 sm:grid-cols-2 lg:grid-cols-3"
                     >
-                        The problem
-                    </p>
-                    <span
-                        class="mt-2.5 block h-0.5 w-10 rounded-full bg-brand-600"
-                        aria-hidden="true"
-                    ></span>
-                    <h2
-                        class="mt-5 max-w-4xl text-balance text-[2.5rem] font-bold tracking-tight text-surface-950 sm:text-[3.15rem] lg:text-[3.5rem] lg:leading-[1.12]"
-                    >
-                        The job is done. The
-                        <span class="text-brand-600">proof</span> isn’t.
-                    </h2>
-                    <p
-                        class="mt-4 max-w-2xl text-lg leading-relaxed text-surface-500"
-                    >
-                        Without clear proof, you risk disputes, delayed
-                        payments, and damage to your reputation.
-                    </p>
-                    <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                         <article
                             v-for="pain in pains"
                             :key="pain.title"
-                            class="rounded-2xl border border-surface-200 bg-white px-6 py-7 sm:px-7 sm:py-8"
+                            class="rounded-2xl border border-surface-200 bg-white px-6 py-7 text-center sm:px-7 sm:py-8"
                         >
                             <span
-                                class="flex h-[4.5rem] w-[4.5rem] items-center justify-center rounded-full bg-brand-50 text-brand-700"
+                                class="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-brand-50 text-brand-700"
                             >
                                 <ProblemIcon :name="pain.icon" />
                             </span>
