@@ -22,7 +22,7 @@
             <div class="overflow-hidden rounded-xl bg-brand-50">
                 <div class="h-16 bg-brand-100"></div>
                 <p class="px-2 py-1 text-[10px] font-medium text-brand-800">
-                    Before
+                    After
                 </p>
             </div>
         </div>

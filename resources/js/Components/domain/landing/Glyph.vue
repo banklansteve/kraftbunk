@@ -102,31 +102,45 @@
             <path d="M12 20c-1.6-1.2-4-1.6-6-1" />
         </template>
         <template v-else-if="name === 'clock-coin'">
-            <circle cx="13" cy="12.5" r="7.5" />
-            <path d="M13 8v4.5l3 1.8" />
-            <circle cx="23.5" cy="23.5" r="5.5" />
-            <path d="M22.1 25.8h2.9" />
-            <path d="M22.5 25.8v-2.3c0-1 .8-1.8 1.8-1.8.5 0 1 .2 1.3.6" />
-            <path d="M21.8 24.1h2.4" />
+            <circle cx="13.2" cy="13.2" r="8.2" />
+            <path d="M13.2 8.6v4.8l3.4 2" />
+            <circle cx="23.4" cy="23.4" r="5.8" />
+            <path d="M23.4 20.6v5.6" />
+            <path
+                d="M21.4 22.2h4c.7 0 1.3.6 1.3 1.3s-.6 1.3-1.3 1.3h-2.6c-.7 0-1.3.6-1.3 1.3s.6 1.3 1.3 1.3h4"
+            />
         </template>
         <template v-else-if="name === 'doc-alert'">
-            <path d="M10 5h8l5 5v16H10z" />
-            <path d="M18 5v5h5" />
-            <path
-                d="M15.2 13h1.6l-.35 6h-.9z"
+            <path d="M9 4.5h9.5L24 10v17.5H9z" />
+            <path d="M18.5 4.5V10H24" />
+            <circle cx="16.5" cy="19.5" r="5.2" />
+            <path d="M16.5 17v2.8" />
+            <circle
+                cx="16.5"
+                cy="22.2"
+                r="0.7"
                 fill="currentColor"
                 stroke="none"
             />
-            <circle cx="16" cy="22" r="1.1" fill="currentColor" stroke="none" />
         </template>
         <template v-else-if="name === 'person-star'">
-            <circle cx="14.5" cy="12" r="4.5" />
-            <path d="M7 24.5c.8-4.4 3.9-6.9 7.5-6.9 1.7 0 3.3.5 4.6 1.5" />
+            <circle cx="13.5" cy="11" r="4.4" />
+            <path d="M6.2 25.5c.9-4.6 4-7.2 7.3-7.2 1.6 0 3.1.6 4.3 1.6" />
             <path
-                d="M23 18l1.3 2.7 3 .3-2.2 2 .6 2.9-2.7-1.5-2.7 1.5.6-2.9-2.2-2 3-.3z"
+                d="M23.2 16.6l1.4 2.9 3.2.3-2.4 2.1.7 3.1-2.9-1.6-2.9 1.6.7-3.1-2.4-2.1 3.2-.3z"
+            />
+        </template>
+        <template v-else-if="name === 'lock'">
+            <rect x="8" y="14" width="16" height="13" rx="2.5" />
+            <path d="M11.5 14V10.5a4.5 4.5 0 0 1 9 0V14" />
+            <circle
+                cx="16"
+                cy="20.5"
+                r="1.4"
                 fill="currentColor"
                 stroke="none"
             />
+            <path d="M16 21.8v2.4" />
         </template>
         <template v-else-if="name === 'arrow-right'">
             <path d="M7 16h17" />
@@ -255,6 +269,7 @@ export type GlyphName =
     | 'clock-coin'
     | 'doc-alert'
     | 'person-star'
+    | 'lock'
     | 'arrow-right'
     | 'play'
     | 'menu'
