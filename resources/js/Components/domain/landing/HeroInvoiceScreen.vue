@@ -1,5 +1,5 @@
 <template>
-    <div class="px-5 pb-6 pt-1 text-left">
+    <div class="flex flex-1 flex-col px-5 pb-6 pt-1 text-left">
         <div class="flex items-center justify-between py-2 text-surface-900">
             <Glyph name="back" size="sm" />
             <p class="text-[15px] font-semibold">Invoice</p>
@@ -58,11 +58,13 @@
             <span>£486.00</span>
         </div>
 
-        <div
-            class="mt-4 flex items-center justify-center gap-2 rounded-2xl bg-brand-700 py-3.5 text-[13px] font-semibold text-white"
-        >
-            <Glyph name="whatsapp" size="sm" />
-            Share on WhatsApp
+        <div class="mt-auto pt-4">
+            <div
+                class="flex items-center justify-center gap-2 rounded-2xl bg-brand-700 py-3.5 text-[13px] font-semibold text-white"
+            >
+                <Glyph name="whatsapp" size="sm" />
+                Share on WhatsApp
+            </div>
         </div>
     </div>
 </template>

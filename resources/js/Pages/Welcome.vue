@@ -20,7 +20,7 @@
             class="sticky top-0 z-30 border-b border-surface-100 bg-white/90 backdrop-blur-md"
         >
             <div
-                class="mx-auto flex h-20 w-full max-w-[86rem] items-center justify-between gap-4 px-6 sm:h-24 sm:px-10 lg:px-14"
+                class="mx-auto flex h-[4.5rem] w-full max-w-[86rem] items-center justify-between gap-4 px-6 sm:h-20 sm:px-10 lg:px-14"
             >
                 <a href="#top" class="flex items-center" aria-label="KraftBunk">
                     <LogoMark />
@@ -60,7 +60,7 @@
                 </nav>
                 <button
                     type="button"
-                    class="-mr-2 flex h-12 w-12 items-center justify-center rounded-xl text-surface-900 transition duration-200 hover:bg-surface-50 active:scale-95 sm:hidden"
+                    class="-mr-2 flex h-11 w-11 items-center justify-center rounded-xl text-surface-900 transition duration-200 hover:bg-surface-50 active:scale-95 sm:hidden"
                     aria-label="Open menu"
                     @click="menuOpen = true"
                 >
@@ -103,7 +103,7 @@
         <main id="top">
             <section class="relative overflow-x-clip bg-white">
                 <div
-                    class="mx-auto grid min-h-[calc(100dvh-5rem)] w-full max-w-[86rem] items-center gap-14 px-6 py-12 sm:min-h-[calc(100dvh-6rem)] sm:px-10 sm:py-16 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-10 lg:px-14 lg:py-8"
+                    class="mx-auto grid w-full max-w-[86rem] items-start gap-10 px-6 pb-14 pt-6 sm:px-10 sm:pb-16 sm:pt-8 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-8 lg:px-14 lg:pb-14 lg:pt-5"
                 >
                     <div class="reveal">
                         <p
@@ -112,7 +112,7 @@
                             Built for tradespeople
                         </p>
                         <h1
-                            class="mt-8 text-[2.85rem] font-extrabold leading-[1.12] tracking-[-0.035em] text-surface-950 sm:text-[3.35rem] sm:leading-[1.1] lg:text-[3.55rem]"
+                            class="mt-5 text-[2.85rem] font-extrabold leading-[1.12] tracking-[-0.035em] text-surface-950 sm:text-[3.35rem] sm:leading-[1.1] lg:text-[3.55rem]"
                         >
                             <span class="block">Job well done.</span>
                             <span class="mt-2.5 block"
@@ -120,14 +120,14 @@
                             >
                         </h1>
                         <p
-                            class="mt-8 max-w-xl text-lg leading-8 text-surface-600 sm:mt-10 sm:text-xl sm:leading-9"
+                            class="mt-6 max-w-xl text-lg leading-8 text-surface-600 sm:mt-7 sm:text-xl sm:leading-9"
                         >
                             KraftBunk helps tradespeople log work, collect
                             verified reviews, and win the next job with proof
                             that lasts.
                         </p>
                         <div
-                            class="mt-12 flex flex-wrap items-center gap-4 sm:mt-14 sm:flex-nowrap sm:gap-6"
+                            class="mt-8 flex flex-wrap items-center gap-4 sm:mt-10 sm:flex-nowrap sm:gap-6"
                         >
                             <Button
                                 v-if="canRegister"
@@ -153,7 +153,7 @@
                     </div>
 
                     <div
-                        class="reveal relative mx-auto w-full max-w-[28rem] lg:max-w-none"
+                        class="reveal relative mx-auto w-full max-w-[32rem] lg:max-w-none"
                         style="animation-delay: 90ms"
                     >
                         <svg
@@ -235,7 +235,7 @@
 
             <section
                 id="how"
-                class="scroll-mt-28 border-t border-surface-100 bg-white py-20 sm:scroll-mt-32 sm:py-28"
+                class="scroll-mt-24 border-t border-surface-100 bg-white py-20 sm:scroll-mt-28 sm:py-28"
             >
                 <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
                     <div class="mx-auto max-w-3xl text-center">
@@ -295,7 +295,7 @@
 
             <section
                 id="features"
-                class="scroll-mt-28 border-t border-surface-100 bg-white py-20 sm:scroll-mt-32 sm:py-28"
+                class="scroll-mt-24 border-t border-surface-100 bg-white py-20 sm:scroll-mt-28 sm:py-28"
             >
                 <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
                     <div class="mx-auto max-w-3xl text-center">
@@ -346,7 +346,7 @@
 
             <section
                 id="profile"
-                class="scroll-mt-28 border-t border-surface-100 bg-white py-20 sm:scroll-mt-32 sm:py-28"
+                class="scroll-mt-24 border-t border-surface-100 bg-white py-20 sm:scroll-mt-28 sm:py-28"
             >
                 <div
                     class="mx-auto grid w-full max-w-6xl items-center gap-12 px-6 lg:grid-cols-2 lg:gap-16"
@@ -504,7 +504,7 @@
 
             <section
                 id="pricing"
-                class="scroll-mt-28 bg-brand-50 px-5 py-16 sm:scroll-mt-32 sm:px-8 sm:py-20"
+                class="scroll-mt-24 bg-brand-50 px-5 py-16 sm:scroll-mt-28 sm:px-8 sm:py-20"
             >
                 <div class="mx-auto w-full max-w-3xl text-center">
                     <h2
