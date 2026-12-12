@@ -20,23 +20,13 @@
             class="sticky top-0 z-30 border-b border-surface-100 bg-white/90 backdrop-blur-md"
         >
             <div
-                class="mx-auto flex h-16 w-full max-w-[86rem] items-center justify-between gap-4 px-6 sm:h-[4.5rem] sm:px-10 lg:px-14"
+                class="mx-auto flex h-20 w-full max-w-[86rem] items-center justify-between gap-4 px-6 sm:h-24 sm:px-10 lg:px-14"
             >
-                <a href="#top" class="flex min-w-0 items-center gap-2.5">
+                <a href="#top" class="flex items-center" aria-label="KraftBunk">
                     <LogoMark />
-                    <span class="leading-tight">
-                        <span
-                            class="block text-lg font-bold tracking-tight text-surface-950"
-                            >KraftBunk</span
-                        >
-                        <span
-                            class="hidden text-[10px] font-semibold uppercase tracking-[0.16em] text-surface-400 sm:block"
-                            >Tradesperson app</span
-                        >
-                    </span>
                 </a>
                 <nav
-                    class="hidden items-center gap-7 text-sm font-medium text-surface-600 lg:flex"
+                    class="hidden items-center gap-8 text-base font-medium text-surface-600 lg:flex xl:gap-10 xl:text-lg"
                     aria-label="Page"
                 >
                     <a
@@ -49,32 +39,32 @@
                     </a>
                 </nav>
                 <nav
-                    class="hidden items-center gap-5 sm:flex"
+                    class="hidden items-center gap-6 sm:flex"
                     aria-label="Account"
                 >
                     <Link
                         v-if="canLogin"
                         :href="route('login')"
-                        class="text-sm font-medium text-surface-700 transition duration-200 hover:text-brand-700"
+                        class="text-base font-medium text-surface-700 transition duration-200 hover:text-brand-700 xl:text-lg"
                     >
                         Log in
                     </Link>
                     <Button
                         v-if="canRegister"
                         :href="route('register')"
-                        size="sm"
-                        class="px-5"
+                        size="md"
+                        class="min-h-11 px-6 text-base lg:min-h-12 lg:px-7 lg:text-lg"
                     >
                         Start free
                     </Button>
                 </nav>
                 <button
                     type="button"
-                    class="-mr-2 flex h-11 w-11 items-center justify-center rounded-xl text-surface-900 transition duration-200 hover:bg-surface-50 active:scale-95 sm:hidden"
+                    class="-mr-2 flex h-12 w-12 items-center justify-center rounded-xl text-surface-900 transition duration-200 hover:bg-surface-50 active:scale-95 sm:hidden"
                     aria-label="Open menu"
                     @click="menuOpen = true"
                 >
-                    <Glyph name="menu" />
+                    <Glyph name="menu" size="lg" />
                 </button>
             </div>
         </header>
@@ -111,9 +101,9 @@
         </Drawer>
 
         <main id="top">
-            <section class="bg-white">
+            <section class="relative overflow-x-clip bg-white">
                 <div
-                    class="mx-auto grid w-full max-w-[86rem] items-center gap-16 px-6 pb-24 pt-16 sm:px-10 sm:pb-28 sm:pt-24 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,0.9fr)] lg:gap-20 lg:px-14 lg:pb-36 lg:pt-28"
+                    class="mx-auto grid min-h-[calc(100dvh-5rem)] w-full max-w-[86rem] items-center gap-14 px-6 py-12 sm:min-h-[calc(100dvh-6rem)] sm:px-10 sm:py-16 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-10 lg:px-14 lg:py-8"
                 >
                     <div class="reveal">
                         <p
@@ -137,7 +127,7 @@
                             that lasts.
                         </p>
                         <div
-                            class="mt-12 flex flex-nowrap items-center gap-5 sm:mt-14 sm:gap-6"
+                            class="mt-12 flex flex-wrap items-center gap-4 sm:mt-14 sm:flex-nowrap sm:gap-6"
                         >
                             <Button
                                 v-if="canRegister"
@@ -163,32 +153,26 @@
                     </div>
 
                     <div
-                        class="reveal relative mx-auto w-full max-w-[22rem] lg:mx-0 lg:max-w-none"
+                        class="reveal relative mx-auto w-full max-w-[28rem] lg:max-w-none"
                         style="animation-delay: 90ms"
                     >
-                        <div class="relative mx-auto w-fit">
-                            <PhoneFrame size="lg" :padded="false">
+                        <svg
+                            class="pointer-events-none absolute -left-[22%] top-[-4%] h-[118%] w-[150%] -rotate-[12deg] text-[#c5e4da] sm:-left-[14%] lg:-left-[28%] lg:h-[126%] lg:w-[160%]"
+                            viewBox="0 0 500 500"
+                            fill="none"
+                            aria-hidden="true"
+                        >
+                            <path
+                                fill="currentColor"
+                                d="M92 186C58 102 158 28 262 46c98 17 198 86 204 186 7 112-92 214-208 228C142 474 28 396 36 286c6-62 78-62 56-100z"
+                            />
+                        </svg>
+                        <div
+                            class="relative mx-auto w-fit origin-center [transform:perspective(1400px)_rotateY(-10deg)_rotateZ(8deg)] sm:[transform:perspective(1600px)_rotateY(-16deg)_rotateZ(8deg)]"
+                        >
+                            <PhoneFrame size="hero" :padded="false">
                                 <HeroInvoiceScreen />
                             </PhoneFrame>
-                            <div
-                                class="absolute -left-3 top-5 z-10 flex items-center gap-2.5 rounded-2xl border border-surface-200 bg-white px-3 py-2.5 shadow-lg shadow-surface-200/70 sm:-left-16 sm:top-10 sm:px-4"
-                            >
-                                <span
-                                    class="flex h-9 w-9 items-center justify-center rounded-full bg-brand-50 text-brand-700"
-                                >
-                                    <Glyph name="shield" />
-                                </span>
-                                <div class="leading-tight">
-                                    <p
-                                        class="text-sm font-semibold text-surface-950"
-                                    >
-                                        Job verified
-                                    </p>
-                                    <p class="text-xs text-surface-500">
-                                        12 Dec 2026 · 09:15
-                                    </p>
-                                </div>
-                            </div>
                         </div>
                     </div>
                 </div>
@@ -251,7 +235,7 @@
 
             <section
                 id="how"
-                class="scroll-mt-24 border-t border-surface-100 bg-white py-20 sm:py-28"
+                class="scroll-mt-28 border-t border-surface-100 bg-white py-20 sm:scroll-mt-32 sm:py-28"
             >
                 <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
                     <div class="mx-auto max-w-3xl text-center">
@@ -311,7 +295,7 @@
 
             <section
                 id="features"
-                class="scroll-mt-24 border-t border-surface-100 bg-white py-20 sm:py-28"
+                class="scroll-mt-28 border-t border-surface-100 bg-white py-20 sm:scroll-mt-32 sm:py-28"
             >
                 <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
                     <div class="mx-auto max-w-3xl text-center">
@@ -362,7 +346,7 @@
 
             <section
                 id="profile"
-                class="scroll-mt-24 border-t border-surface-100 bg-white py-20 sm:py-28"
+                class="scroll-mt-28 border-t border-surface-100 bg-white py-20 sm:scroll-mt-32 sm:py-28"
             >
                 <div
                     class="mx-auto grid w-full max-w-6xl items-center gap-12 px-6 lg:grid-cols-2 lg:gap-16"
@@ -520,7 +504,7 @@
 
             <section
                 id="pricing"
-                class="scroll-mt-24 bg-brand-50 px-5 py-16 sm:px-8 sm:py-20"
+                class="scroll-mt-28 bg-brand-50 px-5 py-16 sm:scroll-mt-32 sm:px-8 sm:py-20"
             >
                 <div class="mx-auto w-full max-w-3xl text-center">
                     <h2

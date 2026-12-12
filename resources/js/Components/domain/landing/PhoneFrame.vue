@@ -13,9 +13,18 @@
             aria-hidden="true"
         ></span>
         <div
-            class="rounded-[2.75rem] bg-gradient-to-b from-surface-200 via-surface-400 to-surface-300 p-[3px] shadow-device"
+            class="rounded-[2.85rem] p-[3px] shadow-device"
+            style="
+                background: linear-gradient(
+                    145deg,
+                    #f4f4f5 0%,
+                    #a1a1aa 38%,
+                    #e4e4e7 52%,
+                    #71717a 100%
+                );
+            "
         >
-            <div class="rounded-[2.6rem] bg-surface-950 p-[9px]">
+            <div class="rounded-[2.7rem] bg-surface-950 p-[10px]">
                 <div
                     class="relative flex flex-col overflow-hidden rounded-[2.1rem] bg-white"
                 >
@@ -122,7 +131,7 @@
 </template>
 
 <script setup lang="ts">
-type Size = 'md' | 'lg';
+type Size = 'md' | 'lg' | 'hero';
 
 withDefaults(
     defineProps<{
@@ -138,5 +147,6 @@ withDefaults(
 const widths: Record<Size, string> = {
     md: 'w-[15.5rem]',
     lg: 'w-[16.5rem] sm:w-[18.5rem]',
+    hero: 'w-[18.5rem] sm:w-[20.5rem] lg:w-[22.25rem]',
 };
 </script>
