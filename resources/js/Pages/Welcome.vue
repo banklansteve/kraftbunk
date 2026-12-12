@@ -103,84 +103,110 @@
         <main id="top">
             <section class="relative overflow-x-clip bg-white">
                 <div
-                    class="mx-auto grid w-full max-w-[86rem] items-start gap-10 px-6 pb-14 pt-6 sm:px-10 sm:pb-16 sm:pt-8 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-8 lg:px-14 lg:pb-14 lg:pt-5"
+                    class="mx-auto w-full max-w-[86rem] px-6 pt-6 sm:px-10 sm:pt-8 lg:px-14 lg:pt-6"
                 >
-                    <div class="reveal">
-                        <p
-                            class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-700"
-                        >
-                            Built for tradespeople
-                        </p>
-                        <h1
-                            class="mt-5 text-[2.85rem] font-extrabold leading-[1.12] tracking-[-0.035em] text-surface-950 sm:text-[3.35rem] sm:leading-[1.1] lg:text-[3.55rem]"
-                        >
-                            <span class="block">Job well done.</span>
-                            <span class="mt-2.5 block"
-                                >Reputation that works.</span
+                    <div
+                        class="grid items-center gap-10 pb-8 sm:pb-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-10 lg:pb-8"
+                    >
+                        <div class="reveal">
+                            <p
+                                class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-700"
                             >
-                        </h1>
-                        <p
-                            class="mt-6 max-w-xl text-lg leading-8 text-surface-600 sm:mt-7 sm:text-xl sm:leading-9"
-                        >
-                            KraftBunk helps tradespeople log work, collect
-                            verified reviews, and win the next job with proof
-                            that lasts.
-                        </p>
-                        <div
-                            class="mt-8 flex flex-wrap items-center gap-4 sm:mt-10 sm:flex-nowrap sm:gap-6"
-                        >
-                            <Button
-                                v-if="canRegister"
-                                :href="route('register')"
-                                size="lg"
-                                class="h-[3.75rem] min-h-[3.75rem] shrink-0 px-8 text-lg shadow-md shadow-brand-700/20 hover:-translate-y-px sm:px-9"
+                                Built for tradespeople
+                            </p>
+                            <h1
+                                class="mt-5 text-[2.85rem] font-extrabold leading-[1.12] tracking-[-0.035em] text-surface-950 sm:text-[3.35rem] sm:leading-[1.1] lg:text-[3.55rem]"
                             >
-                                Start free today
-                                <Glyph name="arrow-right" size="sm" />
-                            </Button>
-                            <a
-                                href="#how"
-                                class="group inline-flex h-[3.75rem] shrink-0 items-center gap-3.5 px-1 text-lg font-semibold text-surface-700 transition duration-200 hover:text-brand-700"
-                            >
-                                See how it works
-                                <span
-                                    class="flex h-10 w-10 items-center justify-center rounded-full border border-surface-200 text-brand-700 transition duration-200 ease-out group-hover:translate-x-1.5 group-hover:border-brand-300 group-hover:bg-brand-50 motion-reduce:group-hover:translate-x-0"
+                                <span class="block">Job well done.</span>
+                                <span class="mt-2.5 block"
+                                    >Reputation that works.</span
                                 >
+                            </h1>
+                            <p
+                                class="mt-6 max-w-xl text-lg leading-8 text-surface-600 sm:mt-7 sm:text-xl sm:leading-9"
+                            >
+                                KraftBunk helps tradespeople log work, collect
+                                verified reviews, and win the next job with
+                                proof that lasts.
+                            </p>
+                            <div
+                                class="mt-8 flex flex-wrap items-center gap-4 sm:mt-10 sm:flex-nowrap sm:gap-6"
+                            >
+                                <Button
+                                    v-if="canRegister"
+                                    :href="route('register')"
+                                    size="lg"
+                                    class="h-[3.75rem] min-h-[3.75rem] shrink-0 px-8 text-lg shadow-md shadow-brand-700/20 hover:-translate-y-px sm:px-9 lg:h-16 lg:min-h-16 lg:px-10 lg:text-xl"
+                                >
+                                    Start free today
                                     <Glyph name="arrow-right" size="sm" />
-                                </span>
-                            </a>
+                                </Button>
+                                <a
+                                    href="#how"
+                                    class="group inline-flex h-[3.75rem] shrink-0 items-center gap-3.5 px-1 text-lg font-semibold text-surface-700 transition duration-200 hover:text-brand-700 lg:h-16 lg:text-xl"
+                                >
+                                    See how it works
+                                    <span
+                                        class="flex h-10 w-10 items-center justify-center rounded-full border border-surface-200 text-brand-700 transition duration-200 ease-out group-hover:translate-x-1.5 group-hover:border-brand-300 group-hover:bg-brand-50 motion-reduce:group-hover:translate-x-0 lg:h-11 lg:w-11"
+                                    >
+                                        <Glyph name="arrow-right" size="sm" />
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div
+                            class="reveal relative mx-auto w-full max-w-[24rem] lg:max-w-none"
+                            style="animation-delay: 90ms"
+                        >
+                            <svg
+                                class="pointer-events-none absolute -left-[14%] top-[2%] h-[96%] w-[128%] -rotate-[12deg] text-[#c5e4da] sm:-left-[10%] lg:-left-[18%] lg:h-[100%] lg:w-[136%]"
+                                viewBox="0 0 500 500"
+                                fill="none"
+                                aria-hidden="true"
+                            >
+                                <path
+                                    fill="currentColor"
+                                    d="M92 186C58 102 158 28 262 46c98 17 198 86 204 186 7 112-92 214-208 228C142 474 28 396 36 286c6-62 78-62 56-100z"
+                                />
+                            </svg>
+                            <div
+                                class="relative mx-auto w-fit origin-center [transform:perspective(1400px)_rotateY(-10deg)_rotateZ(8deg)] sm:[transform:perspective(1600px)_rotateY(-16deg)_rotateZ(8deg)]"
+                            >
+                                <PhoneFrame size="hero" :padded="false">
+                                    <HeroInvoiceScreen />
+                                </PhoneFrame>
+                            </div>
                         </div>
                     </div>
 
-                    <div
-                        class="reveal relative mx-auto w-full max-w-[32rem] lg:max-w-none"
-                        style="animation-delay: 90ms"
+                    <ul
+                        class="mb-8 grid gap-5 rounded-2xl border border-surface-200/80 px-5 py-5 sm:mb-10 sm:grid-cols-2 sm:px-6 lg:mb-8 lg:grid-cols-4 lg:gap-0 lg:divide-x lg:divide-surface-200 lg:px-0 lg:py-5"
                     >
-                        <svg
-                            class="pointer-events-none absolute -left-[22%] top-[-4%] h-[118%] w-[150%] -rotate-[12deg] text-[#c5e4da] sm:-left-[14%] lg:-left-[28%] lg:h-[126%] lg:w-[160%]"
-                            viewBox="0 0 500 500"
-                            fill="none"
-                            aria-hidden="true"
+                        <li
+                            v-for="item in highlights"
+                            :key="item.title"
+                            class="flex items-center gap-3.5 lg:px-8"
                         >
-                            <path
-                                fill="currentColor"
-                                d="M92 186C58 102 158 28 262 46c98 17 198 86 204 186 7 112-92 214-208 228C142 474 28 396 36 286c6-62 78-62 56-100z"
-                            />
-                        </svg>
-                        <div
-                            class="relative mx-auto w-fit origin-center [transform:perspective(1400px)_rotateY(-10deg)_rotateZ(8deg)] sm:[transform:perspective(1600px)_rotateY(-16deg)_rotateZ(8deg)]"
-                        >
-                            <PhoneFrame size="hero" :padded="false">
-                                <HeroInvoiceScreen />
-                            </PhoneFrame>
-                        </div>
-                    </div>
+                            <span class="shrink-0 text-brand-700">
+                                <Glyph :name="item.icon" size="lg" />
+                            </span>
+                            <div class="min-w-0 leading-tight">
+                                <p
+                                    class="text-sm font-semibold text-surface-950"
+                                >
+                                    {{ item.title }}
+                                </p>
+                                <p class="mt-0.5 text-sm text-surface-500">
+                                    {{ item.body }}
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
                 </div>
             </section>
 
-            <section
-                class="border-t border-surface-100 bg-white py-20 sm:py-28"
-            >
+            <section class="bg-white py-20 sm:py-28">
                 <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
                     <div class="mx-auto max-w-3xl text-center">
                         <p
@@ -235,7 +261,7 @@
 
             <section
                 id="how"
-                class="scroll-mt-24 border-t border-surface-100 bg-white py-20 sm:scroll-mt-28 sm:py-28"
+                class="scroll-mt-24 bg-white py-20 sm:scroll-mt-28 sm:py-28"
             >
                 <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
                     <div class="mx-auto max-w-3xl text-center">
@@ -295,7 +321,7 @@
 
             <section
                 id="features"
-                class="scroll-mt-24 border-t border-surface-100 bg-white py-20 sm:scroll-mt-28 sm:py-28"
+                class="scroll-mt-24 bg-white py-20 sm:scroll-mt-28 sm:py-28"
             >
                 <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
                     <div class="mx-auto max-w-3xl text-center">
@@ -346,7 +372,7 @@
 
             <section
                 id="profile"
-                class="scroll-mt-24 border-t border-surface-100 bg-white py-20 sm:scroll-mt-28 sm:py-28"
+                class="scroll-mt-24 bg-white py-20 sm:scroll-mt-28 sm:py-28"
             >
                 <div
                     class="mx-auto grid w-full max-w-6xl items-center gap-12 px-6 lg:grid-cols-2 lg:gap-16"
@@ -615,6 +641,33 @@ const menuLinks = [
     { label: 'Features', href: '#features' },
     { label: 'Public profiles', href: '#profile' },
     { label: 'Pricing', href: '#pricing' },
+];
+
+const highlights: {
+    title: string;
+    body: string;
+    icon: GlyphName;
+}[] = [
+    {
+        title: 'Secure & reliable',
+        body: 'Your jobs stay private',
+        icon: 'shield',
+    },
+    {
+        title: 'Built for speed',
+        body: 'Invoice in seconds',
+        icon: 'bolt',
+    },
+    {
+        title: 'Real reputation',
+        body: 'Reviews from real jobs',
+        icon: 'spark',
+    },
+    {
+        title: 'For tradespeople',
+        body: 'Simple. Powerful. Yours.',
+        icon: 'leaf',
+    },
 ];
 
 const profilePoints = [

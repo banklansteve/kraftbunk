@@ -27,11 +27,6 @@
             <div class="rounded-[2.7rem] bg-surface-950 p-[10px]">
                 <div
                     class="relative flex flex-col overflow-hidden rounded-[2.1rem] bg-white"
-                    :class="
-                        size === 'hero'
-                            ? 'min-h-[34rem] sm:min-h-[37.5rem] lg:min-h-[40.5rem]'
-                            : ''
-                    "
                 >
                     <div
                         class="absolute left-1/2 top-2 h-[1.4rem] w-[5.5rem] -translate-x-1/2 rounded-full bg-surface-950"
@@ -155,6 +150,6 @@ withDefaults(
 const widths: Record<Size, string> = {
     md: 'w-[15.5rem]',
     lg: 'w-[16.5rem] sm:w-[18.5rem]',
-    hero: 'w-[20.5rem] sm:w-[22.5rem] lg:w-[24.5rem]',
+    hero: 'w-[17.5rem] sm:w-[19rem] lg:w-[20.5rem]',
 };
 </script>
