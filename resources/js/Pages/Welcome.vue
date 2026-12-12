@@ -1,24 +1,21 @@
 <template>
     <div class="min-h-screen bg-surface-50 text-surface-900">
         <Head>
-            <title>Get paid faster</title>
+            <title>Turn every job into proof</title>
             <meta
                 name="description"
-                content="KraftBunk helps UK tradespeople log jobs, send invoices, and collect reviews tied to real work. Free to start. Works on any phone."
+                content="Log the work on site, send the invoice, and collect a review that belongs to that job. KraftBunk keeps the photos, the payment, and the review together."
             />
-            <meta
-                property="og:title"
-                content="Get paid faster. Build real reputation."
-            />
+            <meta property="og:title" content="Turn every job into proof." />
             <meta
                 property="og:description"
-                content="Log the job, send the invoice, and collect a review that is tied to that work."
+                content="Log the work on site, send the invoice, and collect a review that belongs to that job."
             />
         </Head>
 
         <header class="sticky top-0 z-30 bg-canvas/85 backdrop-blur-md">
             <div
-                class="mx-auto flex h-[4.5rem] w-full items-center justify-between px-5 sm:px-8 lg:w-[80%] lg:px-0"
+                class="mx-auto flex h-[4.5rem] w-full items-center justify-between px-5 sm:px-8 lg:w-[80%] lg:px-0 xl:w-[72%]"
             >
                 <a
                     href="#top"
@@ -91,33 +88,31 @@
         <main id="top">
             <div class="relative overflow-hidden bg-canvas">
                 <section
-                    class="relative mx-auto grid w-full items-center gap-14 px-5 pb-16 pt-8 sm:px-8 sm:pb-20 sm:pt-12 lg:w-[80%] lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-10 lg:px-0 lg:pb-24 lg:pt-16 xl:gap-16 xl:pt-20"
+                    class="relative mx-auto grid w-full items-center gap-16 px-5 pb-16 pt-10 sm:px-8 sm:pb-20 sm:pt-14 lg:w-[80%] lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center lg:gap-12 lg:px-0 lg:pb-28 lg:pt-20 xl:w-[72%] xl:gap-16 xl:pt-24"
                 >
                     <div class="reveal">
                         <h1
-                            class="text-[2.65rem] font-extrabold leading-[1.16] tracking-[-0.035em] text-surface-950 sm:text-6xl sm:leading-[1.12] lg:text-[2.9rem] lg:leading-[1.14] xl:text-[3.65rem] 2xl:text-[4.15rem]"
+                            class="text-[2.7rem] font-extrabold leading-[1.08] tracking-[-0.04em] text-surface-950 sm:text-6xl sm:leading-[1.06] lg:text-[3.15rem] xl:text-[3.85rem] xl:leading-[1.04] 2xl:text-[4.35rem]"
                         >
-                            <span class="block xl:whitespace-nowrap">
-                                Get paid faster.
-                            </span>
-                            <span class="block xl:whitespace-nowrap">
-                                Build
+                            <span class="block">Turn every job</span>
+                            <span class="mt-1 block sm:mt-2">
+                                into
                                 <span
-                                    class="text-brand-600 lg:text-surface-950"
+                                    class="font-serif text-[1.08em] font-normal italic leading-none tracking-normal text-brand-700"
                                 >
-                                    real
+                                    proof.
                                 </span>
-                                reputation.
                             </span>
                         </h1>
                         <p
-                            class="mt-7 max-w-xl text-lg leading-relaxed text-surface-600 sm:mt-8 sm:text-xl"
+                            class="mt-8 max-w-md text-lg leading-8 text-surface-600 sm:mt-9 sm:max-w-lg sm:text-xl sm:leading-9"
                         >
-                            KraftBunk helps tradespeople invoice simply, get
-                            paid faster, and earn trust with every job.
+                            Log the work on site, send the invoice, and collect
+                            a review that belongs to that job. The photos, the
+                            payment, and the review stay together.
                         </p>
                         <div
-                            class="mt-9 flex flex-col items-stretch gap-5 sm:mt-11 sm:flex-row sm:items-center sm:gap-8"
+                            class="mt-10 flex flex-col items-stretch gap-5 sm:mt-12 sm:flex-row sm:items-center sm:gap-8"
                         >
                             <Button
                                 v-if="canRegister"
@@ -227,7 +222,7 @@
                     class="relative border-t border-surface-200/80"
                 >
                     <ul
-                        class="mx-auto grid w-full grid-cols-1 gap-6 px-5 py-8 sm:grid-cols-2 sm:px-8 lg:w-[80%] lg:grid-cols-4 lg:gap-0 lg:divide-x lg:divide-surface-200 lg:px-0"
+                        class="mx-auto grid w-full grid-cols-1 gap-6 px-5 py-8 sm:grid-cols-2 sm:px-8 lg:w-[80%] lg:grid-cols-4 lg:gap-0 lg:divide-x lg:divide-surface-200 lg:px-0 xl:w-[72%]"
                     >
                         <li
                             v-for="item in trust"
