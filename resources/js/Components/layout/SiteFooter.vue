@@ -1,10 +1,10 @@
 <template>
     <footer class="bg-canvas">
         <div
-            class="mx-auto w-full max-w-[86rem] px-6 pb-8 pt-12 sm:px-10 sm:pt-16 lg:px-14"
+            class="mx-auto w-full max-w-[86rem] px-6 pb-10 pt-14 sm:px-10 sm:pb-12 sm:pt-20 lg:px-14"
         >
             <div
-                class="flex flex-col gap-12 lg:flex-row lg:items-start lg:justify-between lg:gap-10"
+                class="flex flex-col gap-14 lg:flex-row lg:items-start lg:justify-between lg:gap-20"
             >
                 <div class="max-w-xs">
                     <Link
@@ -16,26 +16,28 @@
                             >KraftBunk</span
                         >
                     </Link>
-                    <p class="mt-4 text-[15px] text-surface-500">
+                    <p
+                        class="mt-4 text-[15px] leading-relaxed text-surface-500"
+                    >
                         Built for tradespeople.
                     </p>
                 </div>
 
                 <nav
-                    class="grid grid-cols-3 gap-6 sm:gap-12 lg:gap-16"
+                    class="grid grid-cols-2 gap-x-12 gap-y-10 sm:grid-cols-3 sm:gap-x-16 md:gap-x-20 lg:gap-x-24 xl:gap-x-28"
                     aria-label="Footer"
                 >
                     <div v-for="group in groups" :key="group.title">
                         <p
-                            class="text-[11px] font-semibold uppercase tracking-[0.16em] text-brand-800"
+                            class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-800"
                         >
                             {{ group.title }}
                         </p>
-                        <ul class="mt-4 space-y-2.5">
+                        <ul class="mt-5 space-y-3">
                             <li v-for="item in group.links" :key="item.label">
                                 <Link
                                     :href="item.href"
-                                    class="text-[15px] text-surface-700 transition duration-200 hover:text-brand-800"
+                                    class="inline-flex min-h-10 items-center text-[15px] text-surface-600 transition duration-200 hover:text-brand-800"
                                 >
                                     {{ item.label }}
                                 </Link>
@@ -45,12 +47,12 @@
                 </nav>
 
                 <div
-                    class="flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:justify-end lg:shrink-0"
+                    class="flex items-center gap-5 sm:justify-end lg:shrink-0 lg:pt-1"
                 >
                     <Link
                         v-if="canLogin"
                         :href="route('login')"
-                        class="inline-flex min-h-11 items-center justify-center px-2 text-base font-medium text-surface-700 transition duration-200 hover:text-brand-800"
+                        class="inline-flex min-h-11 items-center text-base font-medium text-surface-700 transition duration-200 hover:text-brand-800"
                     >
                         Log in
                     </Link>
@@ -66,7 +68,7 @@
             </div>
 
             <p
-                class="mt-12 border-t border-surface-200/80 pt-6 text-center text-sm text-surface-400"
+                class="mt-14 border-t border-surface-200/70 pt-7 text-center text-sm text-surface-400"
             >
                 © {{ year }} KraftBunk. All rights reserved.
             </p>
