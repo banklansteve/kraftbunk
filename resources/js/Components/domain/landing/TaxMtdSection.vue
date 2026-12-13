@@ -122,9 +122,8 @@
                             class="max-w-sm text-xs leading-relaxed text-brand-100/60 sm:text-[13px]"
                         >
                             KraftBunk keeps a running estimate and MTD-ready
-                            records for you or your accountant. It is not
-                            HMRC-recognised submission software, and the tax pot
-                            is an estimate — not tax, legal or accounting
+                            records for you. Please note that the tax pot is
+                            just an estimate — not tax, legal or accounting
                             advice.
                         </p>
                     </div>
