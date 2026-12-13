@@ -515,28 +515,95 @@
 
             <section
                 id="pricing"
-                class="scroll-mt-24 bg-brand-50 px-5 py-16 sm:scroll-mt-28 sm:px-8 sm:py-20"
+                class="relative scroll-mt-24 overflow-hidden bg-[#eef7f3] py-20 sm:scroll-mt-28 sm:py-24 lg:py-28"
             >
-                <div class="mx-auto w-full max-w-3xl text-center">
+                <svg
+                    class="pointer-events-none absolute -right-[18%] -top-[28%] h-[70%] w-[48%] rotate-[18deg] text-[#c5e4da]"
+                    viewBox="0 0 500 500"
+                    fill="none"
+                    aria-hidden="true"
+                >
+                    <path
+                        fill="currentColor"
+                        d="M92 186C58 102 158 28 262 46c98 17 198 86 204 186 7 112-92 214-208 228C142 474 28 396 36 286c6-62 78-62 56-100z"
+                    />
+                </svg>
+                <svg
+                    class="pointer-events-none absolute -bottom-[32%] -right-[8%] h-[72%] w-[62%] rotate-[8deg] text-[#d4eee6]"
+                    viewBox="0 0 500 500"
+                    fill="none"
+                    aria-hidden="true"
+                >
+                    <path
+                        fill="currentColor"
+                        d="M92 186C58 102 158 28 262 46c98 17 198 86 204 186 7 112-92 214-208 228C142 474 28 396 36 286c6-62 78-62 56-100z"
+                    />
+                </svg>
+                <div
+                    class="relative z-10 mx-auto max-w-4xl px-5 text-center sm:px-8"
+                >
+                    <p
+                        class="flex items-center justify-center gap-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-brand-700 sm:gap-3 sm:text-xs sm:tracking-[0.22em]"
+                    >
+                        <span
+                            class="hidden h-px w-14 bg-brand-600/80 sm:block"
+                            aria-hidden="true"
+                        ></span>
+                        <span
+                            class="hidden h-1 w-1 rotate-45 bg-brand-600 sm:block"
+                            aria-hidden="true"
+                        ></span>
+                        <span class="text-center">
+                            Ready to build something that lasts?
+                        </span>
+                        <span
+                            class="hidden h-1 w-1 rotate-45 bg-brand-600 sm:block"
+                            aria-hidden="true"
+                        ></span>
+                        <span
+                            class="hidden h-px w-14 bg-brand-600/80 sm:block"
+                            aria-hidden="true"
+                        ></span>
+                    </p>
                     <h2
-                        class="text-balance text-[2.5rem] font-bold tracking-tight text-surface-950 sm:text-[3.15rem] lg:text-[3.5rem] lg:leading-[1.12]"
+                        class="mt-5 text-balance text-[2.15rem] font-bold leading-[1.12] tracking-tight text-surface-950 sm:mt-6 sm:text-[3.15rem] lg:text-[3.5rem] lg:leading-[1.1]"
                     >
                         Start free. Pay when it earns its keep.
                     </h2>
-                    <p class="mt-3 text-base text-surface-600">
-                        No credit card required. Cancel anytime.
+                    <p
+                        class="mx-auto mt-4 max-w-xl text-[15px] leading-relaxed text-surface-500 sm:mt-5 sm:text-lg"
+                    >
+                        KraftBunk helps you build, launch, and grow—without the
+                        upfront cost.
                     </p>
-                    <div class="mt-8 flex justify-center">
+                    <div class="mt-8 flex justify-center sm:mt-10">
                         <Button
                             v-if="canRegister"
                             :href="route('register')"
                             size="lg"
-                            class="h-[3.75rem] min-h-[3.75rem] px-9 text-lg shadow-md shadow-brand-700/20"
+                            class="relative h-14 min-h-14 w-full max-w-sm overflow-hidden rounded-full bg-gradient-to-b from-brand-500 to-brand-700 px-10 text-lg font-semibold text-white shadow-[0_16px_32px_-10px_rgba(15,118,110,0.5)] ring-1 ring-white/25 hover:from-brand-400 hover:to-brand-800 hover:shadow-[0_18px_36px_-10px_rgba(15,118,110,0.55)] sm:h-16 sm:min-h-16 sm:w-auto sm:max-w-none sm:px-14 sm:text-xl"
                         >
-                            Start free today
-                            <Glyph name="arrow-right" size="sm" />
+                            <span
+                                class="pointer-events-none absolute inset-x-4 top-1 h-1/2 rounded-full bg-gradient-to-b from-white/30 to-transparent"
+                                aria-hidden="true"
+                            ></span>
+                            <span class="relative">Start free</span>
+                            <Glyph
+                                name="arrow-right"
+                                size="sm"
+                                class="relative"
+                            />
                         </Button>
                     </div>
+                    <p
+                        class="mt-5 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-xs text-surface-500 sm:mt-6 sm:text-sm"
+                    >
+                        <span>No card required</span>
+                        <span aria-hidden="true">·</span>
+                        <span>Cancel anytime</span>
+                        <span aria-hidden="true">·</span>
+                        <span>Works on any phone</span>
+                    </p>
                 </div>
             </section>
         </main>
