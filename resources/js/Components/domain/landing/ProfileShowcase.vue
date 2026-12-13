@@ -1,6 +1,6 @@
 <template>
     <article
-        class="w-full rounded-[1.75rem] bg-white p-5 shadow-[0_24px_60px_-28px_rgba(15,23,42,0.35)] sm:p-7 lg:p-8"
+        class="w-full rounded-[1.75rem] bg-white p-6 shadow-[0_8px_20px_-10px_rgba(15,23,42,0.08),0_28px_64px_-22px_rgba(15,23,42,0.28),0_18px_40px_-24px_rgba(13,148,136,0.12)] ring-1 ring-slate-900/[0.04] sm:p-8 lg:p-10"
     >
         <div class="flex items-center gap-3">
             <LogoMark size="sm" />

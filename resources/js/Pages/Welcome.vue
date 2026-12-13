@@ -420,11 +420,11 @@
 
             <section
                 id="profile"
-                class="scroll-mt-24 bg-canvas py-16 sm:scroll-mt-28 sm:py-24 lg:py-28"
+                class="scroll-mt-24 bg-[#f8fffd] py-16 sm:scroll-mt-28 sm:py-24 lg:py-28"
             >
                 <div class="mx-auto w-full max-w-[86rem] px-4 sm:px-6 lg:px-10">
                     <div
-                        class="relative rounded-[1.75rem] bg-white px-5 py-8 sm:rounded-[2rem] sm:px-8 sm:py-10 lg:px-12 lg:py-14"
+                        class="relative px-1 py-4 sm:px-2 sm:py-6 lg:px-4 lg:py-8"
                     >
                         <div
                             class="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.08fr)] lg:gap-14 xl:gap-16"
