@@ -15,6 +15,8 @@ Route::get('/about', fn () => Inertia::render('About'))->name('about');
 Route::get('/contact', fn () => Inertia::render('Contact'))->name('contact');
 Route::get('/privacy', fn () => Inertia::render('Legal/Privacy'))->name('privacy');
 Route::get('/terms', fn () => Inertia::render('Legal/Terms'))->name('terms');
+Route::get('/review-policy', fn () => Inertia::render('Legal/ReviewPolicy'))->name('review-policy');
+Route::get('/dpa', fn () => Inertia::render('Legal/Dpa'))->name('dpa');
 
 Route::get('/design-system', function () {
     return Inertia::render('DesignSystem');

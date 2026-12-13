@@ -2,6 +2,12 @@
 
 Living log of choices that override or clarify `docs/PROJECT_BRIEF.md` and `docs/PROCESS_FLOW.md`. Newest entries first.
 
+## 2026-12-13 — Trust & data hosting copy
+
+**Decision:** The landing Trust & data section says records sit in UK or EU data centres, matching the brief’s intent. Hosting region is not locked yet. Confirm before launch. Do not add ICO, ISO, or other certification badges until they are true.
+
+**Why:** The section needs honest UK data-protection copy now. The brief still lists hosting as a London or EU region when chosen.
+
 ## 2026-12-13 — Public footer pages
 
 **Decision:** The shared `SiteFooter` links to short About, Contact, Privacy, and Terms pages. Those pages are stubs, not full legal documents.

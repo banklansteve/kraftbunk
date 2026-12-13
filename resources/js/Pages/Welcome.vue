@@ -522,6 +522,8 @@
                 </div>
             </section>
 
+            <TrustDataSection />
+
             <FaqSection />
 
             <section
@@ -637,6 +639,7 @@ import ProfileShowcase from '@/Components/domain/landing/ProfileShowcase.vue';
 import ReviewScreen from '@/Components/domain/landing/ReviewScreen.vue';
 import TaxMtdSection from '@/Components/domain/landing/TaxMtdSection.vue';
 import TradeStrip from '@/Components/domain/landing/TradeStrip.vue';
+import TrustDataSection from '@/Components/domain/landing/TrustDataSection.vue';
 import SiteFooter from '@/Components/layout/SiteFooter.vue';
 import Button from '@/Components/ui/Button.vue';
 import Drawer from '@/Components/ui/Drawer.vue';

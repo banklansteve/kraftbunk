@@ -14,5 +14,7 @@ class PublicPagesTest extends TestCase
         $this->get(route('contact'))->assertOk();
         $this->get(route('privacy'))->assertOk();
         $this->get(route('terms'))->assertOk();
+        $this->get(route('review-policy'))->assertOk();
+        $this->get(route('dpa'))->assertOk();
     }
 }
