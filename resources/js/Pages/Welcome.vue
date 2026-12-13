@@ -206,6 +206,8 @@
                 </div>
             </section>
 
+            <TradeStrip />
+
             <section class="bg-white py-20 sm:py-28">
                 <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
                     <div class="mx-auto max-w-3xl text-center">
@@ -628,6 +630,7 @@ import ProfileIcon, {
 import ProfileScreen from '@/Components/domain/landing/ProfileScreen.vue';
 import ProfileShowcase from '@/Components/domain/landing/ProfileShowcase.vue';
 import ReviewScreen from '@/Components/domain/landing/ReviewScreen.vue';
+import TradeStrip from '@/Components/domain/landing/TradeStrip.vue';
 import SiteFooter from '@/Components/layout/SiteFooter.vue';
 import Button from '@/Components/ui/Button.vue';
 import Drawer from '@/Components/ui/Drawer.vue';
