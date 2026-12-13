@@ -1,6 +1,6 @@
 <template>
     <section class="bg-white py-16 sm:py-20 lg:py-24">
-        <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
+        <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 lg:max-w-7xl">
             <h2
                 class="text-center text-[2.15rem] font-bold tracking-tight text-surface-950 sm:text-[2.75rem] lg:text-[3rem]"
             >
@@ -12,18 +12,18 @@
             ></span>
 
             <ul
-                class="mt-10 grid grid-cols-2 justify-items-center gap-x-2 gap-y-2.5 sm:mt-12 sm:flex sm:flex-wrap sm:justify-center sm:gap-3"
+                class="mt-10 grid grid-cols-2 justify-items-center gap-x-2 gap-y-2.5 sm:mt-12 sm:flex sm:flex-wrap sm:justify-center sm:gap-3 lg:gap-5 xl:gap-6"
                 aria-label="Trades KraftBunk is built for"
             >
                 <li v-for="trade in trades" :key="trade.label">
                     <span
-                        class="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2.5 text-[13px] font-medium tracking-tight text-surface-800 shadow-[0_1px_2px_rgba(15,23,42,0.04)] ring-1 ring-slate-900/[0.05] sm:gap-2.5 sm:px-5 sm:py-3 sm:text-sm"
+                        class="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2.5 text-[13px] font-medium tracking-tight text-surface-800 shadow-[0_1px_2px_rgba(15,23,42,0.04)] ring-1 ring-slate-900/[0.05] sm:gap-2.5 sm:px-5 sm:py-3 sm:text-sm lg:gap-3 lg:px-6 lg:py-3.5 lg:text-[15px]"
                     >
                         <svg
                             viewBox="0 0 256 256"
                             fill="currentColor"
                             aria-hidden="true"
-                            class="h-4 w-4 shrink-0 text-brand-700 sm:h-[1.125rem] sm:w-[1.125rem]"
+                            class="h-4 w-4 shrink-0 text-brand-700 sm:h-[1.125rem] sm:w-[1.125rem] lg:h-5 lg:w-5"
                         >
                             <path :d="trade.path" />
                         </svg>
