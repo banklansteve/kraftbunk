@@ -30,6 +30,13 @@
                         {{ trade.label }}
                     </span>
                 </li>
+                <li class="col-span-2 sm:col-span-1">
+                    <span
+                        class="inline-flex items-center rounded-full bg-white px-4 py-2.5 text-[13px] font-medium tracking-tight text-surface-600 shadow-[0_1px_2px_rgba(15,23,42,0.04)] ring-1 ring-slate-900/[0.05] sm:px-5 sm:py-3 sm:text-sm lg:px-6 lg:py-3.5 lg:text-[15px]"
+                    >
+                        + more
+                    </span>
+                </li>
             </ul>
         </div>
     </section>
