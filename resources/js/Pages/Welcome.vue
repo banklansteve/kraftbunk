@@ -420,94 +420,97 @@
 
             <section
                 id="profile"
-                class="scroll-mt-24 bg-[#f8fffd] py-16 sm:scroll-mt-28 sm:py-24 lg:py-28"
+                class="relative scroll-mt-24 overflow-hidden bg-[#e0efe8] py-16 sm:scroll-mt-28 sm:py-24 lg:py-28"
             >
-                <div class="mx-auto w-full max-w-[86rem] px-4 sm:px-6 lg:px-10">
+                <svg
+                    class="pointer-events-none absolute -left-[18%] top-[6%] h-[58%] w-[30%] -rotate-[16deg] text-[#c5e4da]"
+                    viewBox="0 0 500 500"
+                    fill="none"
+                    aria-hidden="true"
+                >
+                    <path
+                        fill="currentColor"
+                        d="M92 186C58 102 158 28 262 46c98 17 198 86 204 186 7 112-92 214-208 228C142 474 28 396 36 286c6-62 78-62 56-100z"
+                    />
+                </svg>
+                <svg
+                    class="pointer-events-none absolute -bottom-[16%] -right-[16%] h-[60%] w-[32%] rotate-[28deg] text-[#c5e4da]"
+                    viewBox="0 0 500 500"
+                    fill="none"
+                    aria-hidden="true"
+                >
+                    <path
+                        fill="currentColor"
+                        d="M92 186C58 102 158 28 262 46c98 17 198 86 204 186 7 112-92 214-208 228C142 474 28 396 36 286c6-62 78-62 56-100z"
+                    />
+                </svg>
+                <div
+                    class="relative z-10 mx-auto w-full max-w-[86rem] px-4 sm:px-6 lg:px-10"
+                >
                     <div
-                        class="relative px-1 py-4 sm:px-2 sm:py-6 lg:px-4 lg:py-8"
+                        class="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.08fr)] lg:gap-14 xl:gap-16"
                     >
-                        <div
-                            class="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.08fr)] lg:gap-14 xl:gap-16"
-                        >
-                            <div class="text-left">
-                                <p
-                                    class="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.22em] text-brand-700"
+                        <div class="text-left">
+                            <p
+                                class="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.22em] text-brand-700"
+                            >
+                                Public profile
+                                <span
+                                    class="h-px w-10 rounded-full bg-brand-600"
+                                    aria-hidden="true"
+                                ></span>
+                            </p>
+                            <h2
+                                class="mt-4 text-balance text-[2.15rem] font-bold leading-[1.12] tracking-tight text-surface-950 sm:text-[3.15rem] lg:text-[3.35rem] lg:leading-[1.1]"
+                            >
+                                A page you can hand to the next customer.
+                            </h2>
+                            <p
+                                class="mt-5 max-w-lg text-[15px] leading-relaxed text-surface-600 sm:text-lg sm:leading-8"
+                            >
+                                Your KraftBunk public profile showcases your
+                                work, reputation, and reliability—so new
+                                customers know exactly who they’re hiring.
+                            </p>
+                            <ul class="mt-8 space-y-5">
+                                <li
+                                    v-for="point in profileHighlights"
+                                    :key="point.title"
+                                    class="flex items-start gap-3.5"
                                 >
-                                    Public profile
                                     <span
-                                        class="h-px w-10 rounded-full bg-brand-600"
-                                        aria-hidden="true"
-                                    ></span>
-                                </p>
-                                <h2
-                                    class="mt-4 text-balance text-[2.15rem] font-bold leading-[1.12] tracking-tight text-surface-950 sm:text-[3.15rem] lg:text-[3.35rem] lg:leading-[1.1]"
-                                >
-                                    A page you can hand to the next customer.
-                                </h2>
-                                <p
-                                    class="mt-5 max-w-lg text-[15px] leading-relaxed text-surface-600 sm:text-lg sm:leading-8"
-                                >
-                                    Your KraftBunk public profile showcases your
-                                    work, reputation, and reliability—so new
-                                    customers know exactly who they’re hiring.
-                                </p>
-                                <ul class="mt-8 space-y-5">
-                                    <li
-                                        v-for="point in profileHighlights"
-                                        :key="point.title"
-                                        class="flex items-start gap-3.5"
+                                        class="mt-0.5 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-brand-200 text-brand-700"
                                     >
-                                        <span
-                                            class="mt-0.5 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-brand-200 text-brand-700"
+                                        <ProfileIcon :name="point.icon" />
+                                    </span>
+                                    <div class="min-w-0 pt-0.5">
+                                        <p
+                                            class="text-base font-bold text-surface-950"
                                         >
-                                            <ProfileIcon :name="point.icon" />
-                                        </span>
-                                        <div class="min-w-0 pt-0.5">
-                                            <p
-                                                class="text-base font-bold text-surface-950"
-                                            >
-                                                {{ point.title }}
-                                            </p>
-                                            <p
-                                                class="mt-0.5 text-sm leading-relaxed text-surface-500 sm:text-[15px]"
-                                            >
-                                                {{ point.body }}
-                                            </p>
-                                        </div>
-                                    </li>
-                                </ul>
-                                <div class="mt-8 sm:mt-10">
-                                    <Button
-                                        v-if="canRegister"
-                                        :href="route('register')"
-                                        size="lg"
-                                        class="min-h-12 w-full rounded-full px-8 shadow-md shadow-brand-700/20 sm:w-auto"
-                                    >
-                                        Start free
-                                    </Button>
-                                </div>
-                            </div>
-
-                            <div class="relative">
-                                <ProfileShowcase />
+                                            {{ point.title }}
+                                        </p>
+                                        <p
+                                            class="mt-0.5 text-sm leading-relaxed text-surface-500 sm:text-[15px]"
+                                        >
+                                            {{ point.body }}
+                                        </p>
+                                    </div>
+                                </li>
+                            </ul>
+                            <div class="mt-8 sm:mt-10">
+                                <Button
+                                    v-if="canRegister"
+                                    :href="route('register')"
+                                    size="lg"
+                                    class="min-h-12 w-full rounded-full px-8 shadow-md shadow-brand-700/20 sm:w-auto"
+                                >
+                                    Start free
+                                </Button>
                             </div>
                         </div>
 
-                        <div
-                            class="mt-6 flex justify-end gap-2 sm:absolute sm:bottom-6 sm:right-6 sm:mt-0"
-                        >
-                            <span
-                                class="flex h-10 w-10 items-center justify-center rounded-full border border-surface-200 bg-white text-surface-400"
-                                aria-hidden="true"
-                            >
-                                <ProfileIcon name="bookmark" />
-                            </span>
-                            <span
-                                class="flex h-10 w-10 items-center justify-center rounded-full border border-surface-200 bg-white text-surface-400"
-                                aria-hidden="true"
-                            >
-                                <ProfileIcon name="share" />
-                            </span>
+                        <div class="relative">
+                            <ProfileShowcase />
                         </div>
                     </div>
                 </div>
