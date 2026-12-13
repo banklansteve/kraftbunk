@@ -7,7 +7,7 @@
 </template>
 
 <script setup lang="ts">
-type Size = 'sm' | 'md';
+type Size = 'sm' | 'md' | 'lg';
 
 withDefaults(
     defineProps<{
@@ -21,5 +21,6 @@ withDefaults(
 const sizes: Record<Size, string> = {
     sm: 'h-10 w-10',
     md: 'h-11 w-11 sm:h-12 sm:w-12',
+    lg: 'h-12 w-12 sm:h-14 sm:w-14',
 };
 </script>

@@ -2,6 +2,12 @@
 
 Living log of choices that override or clarify `docs/PROJECT_BRIEF.md` and `docs/PROCESS_FLOW.md`. Newest entries first.
 
+## 2026-12-13 — Public footer pages
+
+**Decision:** The shared `SiteFooter` links to short About, Contact, Privacy, and Terms pages. Those pages are stubs, not full legal documents.
+
+**Why:** The landing footer in the mock needs those destinations. Full privacy and terms copy waits until paid billing. Product links point at home-page anchors so they still work from guest pages.
+
 ## 2026-12-06 — Frontend foundation
 
 **Decision:** Laravel Breeze with the Inertia Vue stack, TypeScript, ESLint, and Prettier. Tailwind CSS 3.4, because Breeze 2.4 scaffolds that version. The UI font is Figtree.

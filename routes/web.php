@@ -11,6 +11,11 @@ Route::get('/', function () {
     ]);
 })->name('home');
 
+Route::get('/about', fn () => Inertia::render('About'))->name('about');
+Route::get('/contact', fn () => Inertia::render('Contact'))->name('contact');
+Route::get('/privacy', fn () => Inertia::render('Legal/Privacy'))->name('privacy');
+Route::get('/terms', fn () => Inertia::render('Legal/Terms'))->name('terms');
+
 Route::get('/design-system', function () {
     return Inertia::render('DesignSystem');
 })->name('design-system');

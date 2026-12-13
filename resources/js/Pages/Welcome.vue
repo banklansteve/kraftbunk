@@ -577,23 +577,14 @@
                         upfront cost.
                     </p>
                     <div class="mt-8 flex justify-center sm:mt-10">
-                        <Button
+                        <Link
                             v-if="canRegister"
                             :href="route('register')"
-                            size="lg"
-                            class="relative h-14 min-h-14 w-full max-w-sm overflow-hidden rounded-full bg-gradient-to-b from-brand-500 to-brand-700 px-10 text-lg font-semibold text-white shadow-[0_16px_32px_-10px_rgba(15,118,110,0.5)] ring-1 ring-white/25 hover:from-brand-400 hover:to-brand-800 hover:shadow-[0_18px_36px_-10px_rgba(15,118,110,0.55)] sm:h-16 sm:min-h-16 sm:w-auto sm:max-w-none sm:px-14 sm:text-xl"
+                            class="inline-flex h-[4.25rem] min-h-[4.25rem] w-full max-w-md items-center justify-center gap-3 rounded-full bg-brand-700 px-12 text-xl font-semibold text-white shadow-md shadow-brand-700/20 transition duration-200 hover:bg-brand-800 hover:shadow-lg hover:shadow-brand-700/25 active:scale-[0.98] sm:h-[4.75rem] sm:min-h-[4.75rem] sm:w-auto sm:min-w-[24rem] sm:px-20 sm:text-2xl"
                         >
-                            <span
-                                class="pointer-events-none absolute inset-x-4 top-1 h-1/2 rounded-full bg-gradient-to-b from-white/30 to-transparent"
-                                aria-hidden="true"
-                            ></span>
-                            <span class="relative">Start free</span>
-                            <Glyph
-                                name="arrow-right"
-                                size="sm"
-                                class="relative"
-                            />
-                        </Button>
+                            Start free
+                            <Glyph name="arrow-right" size="sm" />
+                        </Link>
                     </div>
                     <p
                         class="mt-5 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-xs text-surface-500 sm:mt-6 sm:text-sm"
@@ -608,60 +599,7 @@
             </section>
         </main>
 
-        <footer class="border-t border-surface-200 bg-white">
-            <div
-                class="mx-auto flex max-w-6xl flex-col gap-8 px-4 py-10 sm:px-6 md:flex-row md:items-end md:justify-between"
-            >
-                <div>
-                    <p class="text-lg font-semibold text-brand-800">
-                        KraftBunk
-                    </p>
-                    <p
-                        class="mt-2 max-w-sm text-sm leading-relaxed text-surface-600"
-                    >
-                        Everything a one-person trade needs between the job and
-                        the tax return.
-                    </p>
-                </div>
-                <nav
-                    class="flex flex-wrap gap-x-6 gap-y-3 text-sm font-medium text-surface-700"
-                    aria-label="Footer"
-                >
-                    <a
-                        href="#how"
-                        class="transition duration-200 hover:text-brand-800"
-                        >How it works</a
-                    >
-                    <a
-                        href="#features"
-                        class="transition duration-200 hover:text-brand-800"
-                        >Features</a
-                    >
-                    <a
-                        href="#profile"
-                        class="transition duration-200 hover:text-brand-800"
-                        >Public profiles</a
-                    >
-                    <a
-                        href="#pricing"
-                        class="transition duration-200 hover:text-brand-800"
-                        >Pricing</a
-                    >
-                    <Link
-                        v-if="canLogin"
-                        :href="route('login')"
-                        class="transition duration-200 hover:text-brand-800"
-                        >Log in</Link
-                    >
-                    <Link
-                        v-if="canRegister"
-                        :href="route('register')"
-                        class="transition duration-200 hover:text-brand-800"
-                        >Start free</Link
-                    >
-                </nav>
-            </div>
-        </footer>
+        <SiteFooter />
     </div>
 </template>
 
@@ -684,6 +622,7 @@ import ProfileIcon, {
 import ProfileScreen from '@/Components/domain/landing/ProfileScreen.vue';
 import ProfileShowcase from '@/Components/domain/landing/ProfileShowcase.vue';
 import ReviewScreen from '@/Components/domain/landing/ReviewScreen.vue';
+import SiteFooter from '@/Components/layout/SiteFooter.vue';
 import Button from '@/Components/ui/Button.vue';
 import Drawer from '@/Components/ui/Drawer.vue';
 import { Head, Link } from '@inertiajs/vue3';
