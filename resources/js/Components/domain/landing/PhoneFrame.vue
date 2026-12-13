@@ -156,6 +156,6 @@ const widths: Record<Size, string> = {
     md: 'w-[15.5rem]',
     lg: 'w-[16.5rem] sm:w-[18.5rem]',
     hero: 'w-[17.5rem] sm:w-[19rem] lg:w-[20.5rem]',
-    flow: 'w-[20rem] md:w-[16.5rem] xl:w-[14.5rem]',
+    flow: 'w-[20rem] md:w-[16.5rem] xl:w-[15.5rem]',
 };
 </script>

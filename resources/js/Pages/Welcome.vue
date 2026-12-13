@@ -281,40 +281,40 @@
                         </h2>
                     </div>
                     <ol
-                        class="mt-14 flex flex-col items-center gap-10 md:grid md:grid-cols-2 md:gap-x-14 md:gap-y-14 xl:flex xl:flex-row xl:items-start xl:justify-center xl:gap-2"
+                        class="mt-14 flex flex-col items-center gap-10 md:grid md:grid-cols-2 md:gap-x-14 md:gap-y-14 xl:flex xl:w-full xl:flex-row xl:items-start xl:justify-between xl:gap-8"
                     >
                         <li
                             v-for="(step, index) in steps"
                             :key="step.number"
-                            class="relative flex flex-col items-center text-center xl:flex-row xl:items-start xl:gap-2"
+                            class="relative flex flex-col items-center text-center xl:flex-1 xl:flex-row xl:items-start xl:justify-center xl:gap-5"
                         >
                             <div class="flex flex-col items-center">
                                 <div
-                                    class="flex items-center gap-2 text-sm font-semibold text-surface-900"
+                                    class="flex items-center gap-2.5 text-lg font-bold tracking-tight text-surface-950 sm:text-xl"
                                 >
                                     <span
-                                        class="flex h-7 w-7 items-center justify-center rounded-full bg-brand-700 text-xs font-bold text-white"
+                                        class="flex h-8 w-8 items-center justify-center rounded-full bg-brand-700 text-sm font-bold text-white"
                                     >
                                         {{ index + 1 }}
                                     </span>
                                     {{ step.title }}
                                 </div>
                                 <div
-                                    class="mt-5 h-[26rem] w-[20rem] overflow-hidden md:h-[22.5rem] md:w-[16.5rem] xl:h-[20rem] xl:w-[14.5rem]"
+                                    class="mt-5 h-[26rem] w-[20rem] overflow-hidden md:h-[22.5rem] md:w-[16.5rem] xl:h-[21rem] xl:w-[15.5rem]"
                                 >
                                     <PhoneFrame size="flow">
                                         <component :is="step.screen" />
                                     </PhoneFrame>
                                 </div>
                                 <p
-                                    class="mt-4 max-w-[20rem] text-sm leading-relaxed text-surface-500 md:max-w-[16.5rem] xl:max-w-[14.5rem]"
+                                    class="mt-4 max-w-[20rem] text-sm leading-relaxed text-surface-500 md:max-w-[16.5rem] xl:max-w-[15.5rem]"
                                 >
                                     {{ step.body }}
                                 </p>
                             </div>
                             <span
                                 v-if="index < steps.length - 1"
-                                class="hidden pt-[9.5rem] text-surface-300 xl:block"
+                                class="hidden self-center text-surface-300 xl:block"
                                 aria-hidden="true"
                             >
                                 <Glyph name="chevron-right" size="lg" />
@@ -345,9 +345,33 @@
 
             <section
                 id="features"
-                class="scroll-mt-24 bg-white py-20 sm:scroll-mt-28 sm:py-28"
+                class="relative scroll-mt-24 overflow-hidden bg-[#f3f8f5] py-20 sm:scroll-mt-28 sm:py-28"
             >
-                <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
+                <svg
+                    class="pointer-events-none absolute -left-[18%] top-[6%] h-[58%] w-[30%] -rotate-[16deg] text-[#c5e4da]"
+                    viewBox="0 0 500 500"
+                    fill="none"
+                    aria-hidden="true"
+                >
+                    <path
+                        fill="currentColor"
+                        d="M92 186C58 102 158 28 262 46c98 17 198 86 204 186 7 112-92 214-208 228C142 474 28 396 36 286c6-62 78-62 56-100z"
+                    />
+                </svg>
+                <svg
+                    class="pointer-events-none absolute -bottom-[16%] -right-[16%] h-[60%] w-[32%] rotate-[28deg] text-[#c5e4da]"
+                    viewBox="0 0 500 500"
+                    fill="none"
+                    aria-hidden="true"
+                >
+                    <path
+                        fill="currentColor"
+                        d="M92 186C58 102 158 28 262 46c98 17 198 86 204 186 7 112-92 214-208 228C142 474 28 396 36 286c6-62 78-62 56-100z"
+                    />
+                </svg>
+                <div
+                    class="relative z-10 mx-auto w-full max-w-6xl px-5 sm:px-8"
+                >
                     <div class="mx-auto max-w-3xl text-center">
                         <p
                             class="text-xs font-semibold uppercase tracking-[0.22em] text-brand-700"
@@ -365,26 +389,26 @@
                         </h2>
                     </div>
                     <div
-                        class="mx-auto mt-14 grid max-w-4xl gap-4 sm:grid-cols-2"
+                        class="mx-auto mt-14 grid max-w-5xl gap-4 sm:grid-cols-2"
                     >
                         <article
                             v-for="benefit in benefits"
                             :key="benefit.title"
-                            class="flex items-start gap-4 rounded-2xl border border-surface-200/80 bg-white p-5"
+                            class="flex items-start gap-5 rounded-2xl border border-white bg-white p-6 sm:p-7"
                         >
                             <span
-                                class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-brand-50 text-brand-700"
+                                class="flex h-[4.75rem] w-[4.75rem] shrink-0 items-center justify-center rounded-full bg-brand-50 text-brand-700"
                             >
-                                <Glyph :name="benefit.icon" />
+                                <FeatureIcon :name="benefit.icon" />
                             </span>
                             <div>
                                 <h3
-                                    class="text-base font-semibold text-surface-950"
+                                    class="text-lg font-bold tracking-tight text-surface-950"
                                 >
                                     {{ benefit.title }}
                                 </h3>
                                 <p
-                                    class="mt-1 text-sm leading-relaxed text-surface-600"
+                                    class="mt-1.5 text-[15px] leading-relaxed text-surface-600"
                                 >
                                     {{ benefit.body }}
                                 </p>
@@ -638,6 +662,9 @@
 </template>
 
 <script setup lang="ts">
+import FeatureIcon, {
+    type FeatureIconName,
+} from '@/Components/domain/landing/FeatureIcon.vue';
 import Glyph, { type GlyphName } from '@/Components/domain/landing/Glyph.vue';
 import HeroInvoiceScreen from '@/Components/domain/landing/HeroInvoiceScreen.vue';
 import InvoiceScreen from '@/Components/domain/landing/InvoiceScreen.vue';
@@ -760,7 +787,7 @@ const steps: {
 const benefits: {
     title: string;
     body: string;
-    icon: GlyphName;
+    icon: FeatureIconName;
 }[] = [
     {
         title: 'Job logging',
@@ -770,7 +797,7 @@ const benefits: {
     {
         title: 'Invoicing',
         body: 'Simple invoices. Send, track, get paid.',
-        icon: 'invoice',
+        icon: 'file-text',
     },
     {
         title: 'Public profile',
@@ -785,12 +812,12 @@ const benefits: {
     {
         title: 'Tax pot & expenses',
         body: 'A running estimate of what to set aside, with the receipts behind it.',
-        icon: 'jar',
+        icon: 'wallet',
     },
     {
         title: 'Payment reminders',
         body: 'Friendly, plain, or firm — sent from your own number.',
-        icon: 'nudge',
+        icon: 'bell',
     },
 ];
 </script>
