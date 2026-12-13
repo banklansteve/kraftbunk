@@ -420,159 +420,96 @@
 
             <section
                 id="profile"
-                class="scroll-mt-24 bg-white py-20 sm:scroll-mt-28 sm:py-28"
+                class="scroll-mt-24 bg-canvas py-16 sm:scroll-mt-28 sm:py-24 lg:py-28"
             >
-                <div
-                    class="mx-auto grid w-full max-w-6xl items-center gap-12 px-6 lg:grid-cols-2 lg:gap-16"
-                >
+                <div class="mx-auto w-full max-w-[86rem] px-4 sm:px-6 lg:px-10">
                     <div
-                        class="mx-auto max-w-xl text-center lg:mx-0 lg:text-left"
+                        class="relative rounded-[1.75rem] bg-white px-5 py-8 sm:rounded-[2rem] sm:px-8 sm:py-10 lg:px-12 lg:py-14"
                     >
-                        <p
-                            class="text-sm font-semibold uppercase tracking-[0.18em] text-brand-700"
+                        <div
+                            class="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.08fr)] lg:gap-14 xl:gap-16"
                         >
-                            Public profile
-                        </p>
-                        <h2
-                            class="mt-4 text-balance text-[2.5rem] font-bold tracking-tight text-surface-950 sm:text-[3.15rem] lg:text-[3.5rem] lg:leading-[1.12]"
+                            <div class="text-left">
+                                <p
+                                    class="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.22em] text-brand-700"
+                                >
+                                    Public profile
+                                    <span
+                                        class="h-px w-10 rounded-full bg-brand-600"
+                                        aria-hidden="true"
+                                    ></span>
+                                </p>
+                                <h2
+                                    class="mt-4 text-balance text-[2.15rem] font-bold leading-[1.12] tracking-tight text-surface-950 sm:text-[3.15rem] lg:text-[3.35rem] lg:leading-[1.1]"
+                                >
+                                    A page you can hand to the next customer.
+                                </h2>
+                                <p
+                                    class="mt-5 max-w-lg text-[15px] leading-relaxed text-surface-600 sm:text-lg sm:leading-8"
+                                >
+                                    Your KraftBunk public profile showcases your
+                                    work, reputation, and reliability—so new
+                                    customers know exactly who they’re hiring.
+                                </p>
+                                <ul class="mt-8 space-y-5">
+                                    <li
+                                        v-for="point in profileHighlights"
+                                        :key="point.title"
+                                        class="flex items-start gap-3.5"
+                                    >
+                                        <span
+                                            class="mt-0.5 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-brand-200 text-brand-700"
+                                        >
+                                            <ProfileIcon :name="point.icon" />
+                                        </span>
+                                        <div class="min-w-0 pt-0.5">
+                                            <p
+                                                class="text-base font-bold text-surface-950"
+                                            >
+                                                {{ point.title }}
+                                            </p>
+                                            <p
+                                                class="mt-0.5 text-sm leading-relaxed text-surface-500 sm:text-[15px]"
+                                            >
+                                                {{ point.body }}
+                                            </p>
+                                        </div>
+                                    </li>
+                                </ul>
+                                <div class="mt-8 sm:mt-10">
+                                    <Button
+                                        v-if="canRegister"
+                                        :href="route('register')"
+                                        size="lg"
+                                        class="min-h-12 w-full rounded-full px-8 shadow-md shadow-brand-700/20 sm:w-auto"
+                                    >
+                                        Start free
+                                    </Button>
+                                </div>
+                            </div>
+
+                            <div class="relative">
+                                <ProfileShowcase />
+                            </div>
+                        </div>
+
+                        <div
+                            class="mt-6 flex justify-end gap-2 sm:absolute sm:bottom-6 sm:right-6 sm:mt-0"
                         >
-                            A page you can hand to the next customer.
-                        </h2>
-                        <p
-                            class="mt-5 text-lg leading-relaxed text-surface-600"
-                        >
-                            It shows verified reviews from real jobs, the photos
-                            you choose, and a verified mark. You cannot edit or
-                            delete a review — which is exactly why it is worth
-                            trusting.
-                        </p>
-                        <ul
-                            class="mx-auto mt-7 max-w-md space-y-3.5 text-left text-[15px] text-surface-700 lg:mx-0"
-                        >
-                            <li
-                                v-for="point in profilePoints"
-                                :key="point"
-                                class="flex items-start gap-3"
+                            <span
+                                class="flex h-10 w-10 items-center justify-center rounded-full border border-surface-200 bg-white text-surface-400"
+                                aria-hidden="true"
                             >
-                                <span class="mt-0.5 shrink-0 text-brand-600">
-                                    <Glyph name="check" size="sm" />
-                                </span>
-                                {{ point }}
-                            </li>
-                        </ul>
-                        <div class="mt-9">
-                            <Button
-                                v-if="canRegister"
-                                :href="route('register')"
-                                size="lg"
-                                class="shadow-md shadow-brand-700/20 hover:-translate-y-px hover:shadow-lg hover:shadow-brand-700/25"
+                                <ProfileIcon name="bookmark" />
+                            </span>
+                            <span
+                                class="flex h-10 w-10 items-center justify-center rounded-full border border-surface-200 bg-white text-surface-400"
+                                aria-hidden="true"
                             >
-                                Start free
-                            </Button>
+                                <ProfileIcon name="share" />
+                            </span>
                         </div>
                     </div>
-
-                    <article
-                        class="mx-auto w-full max-w-md overflow-hidden rounded-3xl border border-surface-200/70 bg-white shadow-xl shadow-surface-200/60"
-                    >
-                        <div
-                            class="flex items-center gap-4 border-b border-surface-100 p-5 sm:p-6"
-                        >
-                            <Avatar name="Hart Electrical" size="lg" />
-                            <div class="min-w-0 flex-1">
-                                <div class="flex items-center gap-1.5">
-                                    <h3
-                                        class="truncate text-base font-semibold text-surface-950"
-                                    >
-                                        Hart Electrical
-                                    </h3>
-                                    <span class="shrink-0 text-brand-600">
-                                        <Glyph name="check" size="sm" />
-                                    </span>
-                                </div>
-                                <p class="text-sm text-surface-500">
-                                    Electrician · Leeds
-                                </p>
-                            </div>
-                            <Badge variant="brand">Verified</Badge>
-                        </div>
-                        <div
-                            class="grid grid-cols-3 divide-x divide-surface-100 border-b border-surface-100 text-center"
-                        >
-                            <div class="px-3 py-4">
-                                <p class="text-lg font-bold text-surface-950">
-                                    38
-                                </p>
-                                <p class="text-xs text-surface-500">
-                                    Jobs done
-                                </p>
-                            </div>
-                            <div class="px-3 py-4">
-                                <p
-                                    class="flex items-center justify-center gap-1 text-lg font-bold text-surface-950"
-                                >
-                                    4.9
-                                    <span class="text-accent-500">
-                                        <Glyph name="star" size="sm" />
-                                    </span>
-                                </p>
-                                <p class="text-xs text-surface-500">Rating</p>
-                            </div>
-                            <div class="px-3 py-4">
-                                <p class="text-lg font-bold text-surface-950">
-                                    96%
-                                </p>
-                                <p class="text-xs text-surface-500">Responds</p>
-                            </div>
-                        </div>
-                        <div class="grid grid-cols-2 gap-3 p-5 sm:p-6">
-                            <figure
-                                class="overflow-hidden rounded-2xl ring-1 ring-surface-200/70"
-                            >
-                                <div
-                                    class="h-28 bg-gradient-to-br from-surface-200 to-surface-300"
-                                ></div>
-                                <figcaption
-                                    class="bg-white px-3 py-2 text-xs font-medium text-surface-500"
-                                >
-                                    Before
-                                </figcaption>
-                            </figure>
-                            <figure
-                                class="overflow-hidden rounded-2xl ring-1 ring-brand-100"
-                            >
-                                <div
-                                    class="h-28 bg-gradient-to-br from-brand-100 to-brand-200"
-                                ></div>
-                                <figcaption
-                                    class="bg-white px-3 py-2 text-xs font-medium text-brand-800"
-                                >
-                                    After
-                                </figcaption>
-                            </figure>
-                        </div>
-                        <blockquote
-                            class="border-t border-surface-100 p-5 sm:p-6"
-                        >
-                            <div class="flex gap-0.5 text-accent-500">
-                                <Glyph
-                                    v-for="n in 5"
-                                    :key="n"
-                                    name="star"
-                                    size="sm"
-                                />
-                            </div>
-                            <p
-                                class="mt-3 text-[15px] leading-relaxed text-surface-800"
-                            >
-                                “Turned up when he said, left it spotless, and
-                                the certificate was on the invoice.”
-                            </p>
-                            <footer class="mt-3 text-sm text-surface-500">
-                                Helen W. · Verified job · Dec 2026
-                            </footer>
-                        </blockquote>
-                    </article>
                 </div>
             </section>
 
@@ -674,10 +611,12 @@ import PhoneFrame from '@/Components/domain/landing/PhoneFrame.vue';
 import ProblemIcon, {
     type ProblemIconName,
 } from '@/Components/domain/landing/ProblemIcon.vue';
+import ProfileIcon, {
+    type ProfileIconName,
+} from '@/Components/domain/landing/ProfileIcon.vue';
 import ProfileScreen from '@/Components/domain/landing/ProfileScreen.vue';
+import ProfileShowcase from '@/Components/domain/landing/ProfileShowcase.vue';
 import ReviewScreen from '@/Components/domain/landing/ReviewScreen.vue';
-import Avatar from '@/Components/ui/Avatar.vue';
-import Badge from '@/Components/ui/Badge.vue';
 import Button from '@/Components/ui/Button.vue';
 import Drawer from '@/Components/ui/Drawer.vue';
 import { Head, Link } from '@inertiajs/vue3';
@@ -724,10 +663,26 @@ const highlights: {
     },
 ];
 
-const profilePoints = [
-    'First name and initial only. No site addresses.',
-    'A QR code for the van, a card, or the bottom of an invoice.',
-    'Hidden until you decide to publish it.',
+const profileHighlights: {
+    title: string;
+    body: string;
+    icon: ProfileIconName;
+}[] = [
+    {
+        title: 'Build instant trust',
+        body: 'Verified work, real reviews, and a professional first impression.',
+        icon: 'shield-check',
+    },
+    {
+        title: 'Win more jobs',
+        body: 'Share your profile with confidence and stand out from the competition.',
+        icon: 'user',
+    },
+    {
+        title: 'All your proof. One link.',
+        body: 'Photos, reviews, and response stats—everything in one place.',
+        icon: 'file',
+    },
 ];
 
 const pains: {
