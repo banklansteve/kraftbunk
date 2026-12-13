@@ -14,13 +14,21 @@
         </div>
         <div class="grid grid-cols-2 gap-2">
             <div class="overflow-hidden rounded-xl bg-surface-200">
-                <div class="h-16 bg-surface-300"></div>
+                <img
+                    src="/images/landing/job-before.jpg"
+                    alt=""
+                    class="h-24 w-full object-cover"
+                />
                 <p class="px-2 py-1 text-[10px] font-medium text-surface-700">
                     Before
                 </p>
             </div>
             <div class="overflow-hidden rounded-xl bg-brand-50">
-                <div class="h-16 bg-brand-100"></div>
+                <img
+                    src="/images/landing/job-after.jpg"
+                    alt=""
+                    class="h-24 w-full object-cover"
+                />
                 <p class="px-2 py-1 text-[10px] font-medium text-brand-800">
                     After
                 </p>

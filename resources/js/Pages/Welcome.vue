@@ -232,7 +232,7 @@
                         </p>
                     </div>
                     <div
-                        class="mx-auto mt-10 grid max-w-5xl gap-4 sm:grid-cols-2 lg:grid-cols-3"
+                        class="mx-auto mt-10 grid max-w-5xl grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3"
                     >
                         <article
                             v-for="pain in pains"
@@ -263,7 +263,7 @@
                 id="how"
                 class="scroll-mt-24 bg-white py-20 sm:scroll-mt-28 sm:py-28"
             >
-                <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
+                <div class="mx-auto w-full max-w-[86rem] px-5 sm:px-8">
                     <div class="mx-auto max-w-3xl text-center">
                         <p
                             class="text-xs font-semibold uppercase tracking-[0.22em] text-brand-700"
@@ -281,39 +281,63 @@
                         </h2>
                     </div>
                     <ol
-                        class="mt-16 grid gap-12 sm:grid-cols-2 xl:grid-cols-4 xl:gap-10"
+                        class="mt-14 flex flex-col items-center gap-10 md:grid md:grid-cols-2 md:gap-x-14 md:gap-y-14 xl:flex xl:flex-row xl:items-start xl:justify-center xl:gap-2"
                     >
                         <li
                             v-for="(step, index) in steps"
                             :key="step.number"
-                            class="relative flex flex-col items-center text-center"
+                            class="relative flex flex-col items-center text-center xl:flex-row xl:items-start xl:gap-2"
                         >
-                            <div
-                                class="flex items-center gap-2 text-sm font-semibold text-surface-900"
-                            >
-                                <span
-                                    class="flex h-7 w-7 items-center justify-center rounded-full bg-brand-700 text-xs font-bold text-white"
+                            <div class="flex flex-col items-center">
+                                <div
+                                    class="flex items-center gap-2 text-sm font-semibold text-surface-900"
                                 >
-                                    {{ index + 1 }}
-                                </span>
-                                {{ step.title }}
-                            </div>
-                            <p
-                                class="mt-2 max-w-[16rem] text-sm leading-relaxed text-surface-500"
-                            >
-                                {{ step.body }}
-                            </p>
-                            <div class="relative mt-6" aria-hidden="true">
-                                <PhoneFrame>
-                                    <component :is="step.screen" />
-                                </PhoneFrame>
-                                <span
-                                    v-if="index < steps.length - 1"
-                                    class="absolute -right-7 top-1/2 hidden -translate-y-1/2 text-brand-500 xl:block"
+                                    <span
+                                        class="flex h-7 w-7 items-center justify-center rounded-full bg-brand-700 text-xs font-bold text-white"
+                                    >
+                                        {{ index + 1 }}
+                                    </span>
+                                    {{ step.title }}
+                                </div>
+                                <div
+                                    class="mt-5 h-[20rem] w-[14rem] overflow-hidden"
                                 >
-                                    <Glyph name="arrow-right" />
-                                </span>
+                                    <PhoneFrame size="flow">
+                                        <component :is="step.screen" />
+                                    </PhoneFrame>
+                                </div>
+                                <p
+                                    class="mt-4 max-w-[14rem] text-sm leading-relaxed text-surface-500"
+                                >
+                                    {{ step.body }}
+                                </p>
                             </div>
+                            <span
+                                v-if="index < steps.length - 1"
+                                class="hidden pt-[9.5rem] text-surface-300 xl:block"
+                                aria-hidden="true"
+                            >
+                                <Glyph name="chevron-right" size="lg" />
+                            </span>
+                            <span
+                                v-if="
+                                    index < steps.length - 1 && index % 2 === 0
+                                "
+                                class="pointer-events-none absolute right-0 top-[9.75rem] hidden -translate-y-1/2 translate-x-1/2 text-surface-300 md:block xl:hidden"
+                                aria-hidden="true"
+                            >
+                                <Glyph name="chevron-right" size="lg" />
+                            </span>
+                            <span
+                                v-if="index < steps.length - 1"
+                                class="mt-1 text-surface-300 xl:hidden"
+                                :class="index % 2 === 0 ? 'md:hidden' : ''"
+                                aria-hidden="true"
+                            >
+                                <span class="inline-block rotate-90">
+                                    <Glyph name="chevron-right" size="lg" />
+                                </span>
+                            </span>
                         </li>
                     </ol>
                 </div>

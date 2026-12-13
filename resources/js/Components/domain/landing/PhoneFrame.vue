@@ -123,7 +123,10 @@
                     </div>
                     <div
                         class="flex flex-1 flex-col"
-                        :class="padded ? 'px-4 pb-5 pt-1' : ''"
+                        :class="[
+                            padded ? 'px-4 pb-5 pt-1' : '',
+                            size === 'flow' ? 'min-h-[28rem]' : '',
+                        ]"
                     >
                         <slot />
                     </div>
@@ -134,7 +137,7 @@
 </template>
 
 <script setup lang="ts">
-type Size = 'md' | 'lg' | 'hero';
+type Size = 'md' | 'lg' | 'hero' | 'flow';
 
 withDefaults(
     defineProps<{
@@ -151,5 +154,6 @@ const widths: Record<Size, string> = {
     md: 'w-[15.5rem]',
     lg: 'w-[16.5rem] sm:w-[18.5rem]',
     hero: 'w-[17.5rem] sm:w-[19rem] lg:w-[20.5rem]',
+    flow: 'w-[14rem]',
 };
 </script>

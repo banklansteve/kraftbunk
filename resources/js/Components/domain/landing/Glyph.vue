@@ -171,6 +171,9 @@
             <path d="M7 16h17" />
             <path d="M18 10l6 6-6 6" />
         </template>
+        <template v-else-if="name === 'chevron-right'">
+            <path d="M12 8l8 8-8 8" />
+        </template>
         <template v-else-if="name === 'play'">
             <circle cx="16" cy="16" r="11" />
             <path
@@ -303,6 +306,7 @@ export type GlyphName =
     | 'person-star'
     | 'lock'
     | 'arrow-right'
+    | 'chevron-right'
     | 'play'
     | 'menu'
     | 'back'
