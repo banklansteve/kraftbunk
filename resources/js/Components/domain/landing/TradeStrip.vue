@@ -1,15 +1,9 @@
 <template>
     <section class="bg-white py-16 sm:py-20 lg:py-24">
         <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 lg:max-w-7xl">
-            <h2
-                class="text-center text-[2.15rem] font-bold tracking-tight text-surface-950 sm:text-[2.75rem] lg:text-[3rem]"
-            >
+            <SectionHeading eyebrow="Trades">
                 Built for every trade
-            </h2>
-            <span
-                class="mx-auto mt-3 block h-0.5 w-12 rounded-full bg-brand-600"
-                aria-hidden="true"
-            ></span>
+            </SectionHeading>
 
             <ul
                 class="mt-10 grid grid-cols-2 justify-items-center gap-x-2 gap-y-2.5 sm:mt-12 sm:flex sm:flex-wrap sm:justify-center sm:gap-3 lg:gap-5 xl:gap-6"
@@ -43,6 +37,8 @@
 </template>
 
 <script setup lang="ts">
+import SectionHeading from '@/Components/domain/landing/SectionHeading.vue';
+
 const trades: { label: string; path: string }[] = [
     {
         label: 'Electricians',

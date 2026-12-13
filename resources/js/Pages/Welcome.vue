@@ -210,29 +210,14 @@
 
             <section class="bg-white py-20 sm:py-28">
                 <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
-                    <div class="mx-auto max-w-3xl text-center">
-                        <p
-                            class="text-xs font-semibold uppercase tracking-[0.22em] text-brand-600"
-                        >
-                            The problem
-                        </p>
-                        <span
-                            class="mx-auto mt-2.5 block h-0.5 w-10 rounded-full bg-brand-600"
-                            aria-hidden="true"
-                        ></span>
-                        <h2
-                            class="mt-5 text-balance text-[2.5rem] font-bold tracking-tight text-surface-950 sm:text-[3.15rem] lg:text-[3.5rem] lg:leading-[1.12]"
-                        >
-                            The job is done. The
-                            <span class="text-brand-600">proof</span> isn’t.
-                        </h2>
-                        <p
-                            class="mt-4 text-lg leading-relaxed text-surface-500"
-                        >
+                    <SectionHeading eyebrow="The problem">
+                        The job is done. The
+                        <span class="text-brand-600">proof</span> isn’t.
+                        <template #lede>
                             Without clear proof, you risk disputes, delayed
                             payments, and damage to your reputation.
-                        </p>
-                    </div>
+                        </template>
+                    </SectionHeading>
                     <div
                         class="mx-auto mt-10 grid max-w-5xl grid-cols-2 gap-3 lg:grid-cols-3 lg:gap-4"
                     >
@@ -266,22 +251,9 @@
                 class="scroll-mt-24 bg-white py-20 sm:scroll-mt-28 sm:py-28"
             >
                 <div class="mx-auto w-full max-w-[86rem] px-5 sm:px-8">
-                    <div class="mx-auto max-w-3xl text-center">
-                        <p
-                            class="text-xs font-semibold uppercase tracking-[0.22em] text-brand-700"
-                        >
-                            How KraftBunk works
-                        </p>
-                        <span
-                            class="mx-auto mt-3 block h-0.5 w-10 rounded-full bg-brand-600"
-                            aria-hidden="true"
-                        ></span>
-                        <h2
-                            class="mt-5 text-balance text-[2.5rem] font-bold tracking-tight text-surface-950 sm:text-[3.15rem] lg:text-[3.5rem] lg:leading-[1.12]"
-                        >
-                            From the first photo to a public verified review.
-                        </h2>
-                    </div>
+                    <SectionHeading eyebrow="How KraftBunk works">
+                        From the first photo to a public verified review.
+                    </SectionHeading>
                     <ol
                         class="mt-14 flex flex-col items-center gap-10 md:grid md:grid-cols-2 md:gap-x-14 md:gap-y-14 xl:flex xl:w-full xl:flex-row xl:items-start xl:justify-between xl:gap-8"
                     >
@@ -376,22 +348,9 @@
                 <div
                     class="relative z-10 mx-auto w-full max-w-6xl px-5 sm:px-8"
                 >
-                    <div class="mx-auto max-w-3xl text-center">
-                        <p
-                            class="text-xs font-semibold uppercase tracking-[0.22em] text-brand-700"
-                        >
-                            Features
-                        </p>
-                        <span
-                            class="mx-auto mt-3 block h-0.5 w-10 rounded-full bg-brand-600"
-                            aria-hidden="true"
-                        ></span>
-                        <h2
-                            class="mt-5 text-balance text-[2.5rem] font-bold tracking-tight text-surface-950 sm:text-[3.15rem] lg:text-[3.5rem] lg:leading-[1.12]"
-                        >
-                            Only what you actually need.
-                        </h2>
-                    </div>
+                    <SectionHeading eyebrow="Features">
+                        Only what you actually need.
+                    </SectionHeading>
                     <div
                         class="mx-auto mt-14 grid max-w-5xl gap-4 sm:grid-cols-2"
                     >
@@ -453,32 +412,19 @@
                 <div
                     class="relative z-10 mx-auto w-full max-w-[86rem] px-4 sm:px-6 lg:px-10"
                 >
+                    <SectionHeading eyebrow="Public profile">
+                        A page you can hand to the next customer.
+                        <template #lede>
+                            Your KraftBunk public profile showcases your work,
+                            reputation, and reliability—so new customers know
+                            exactly who they’re hiring.
+                        </template>
+                    </SectionHeading>
                     <div
-                        class="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.08fr)] lg:gap-14 xl:gap-16"
+                        class="mt-10 grid items-center gap-10 sm:mt-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.08fr)] lg:gap-14 xl:gap-16"
                     >
-                        <div class="text-left">
-                            <p
-                                class="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.22em] text-brand-700"
-                            >
-                                Public profile
-                                <span
-                                    class="h-px w-10 rounded-full bg-brand-600"
-                                    aria-hidden="true"
-                                ></span>
-                            </p>
-                            <h2
-                                class="mt-4 text-balance text-[2.15rem] font-bold leading-[1.12] tracking-tight text-surface-950 sm:text-[3.15rem] lg:text-[3.35rem] lg:leading-[1.1]"
-                            >
-                                A page you can hand to the next customer.
-                            </h2>
-                            <p
-                                class="mt-5 max-w-lg text-[15px] leading-relaxed text-surface-600 sm:text-lg sm:leading-8"
-                            >
-                                Your KraftBunk public profile showcases your
-                                work, reputation, and reliability—so new
-                                customers know exactly who they’re hiring.
-                            </p>
-                            <ul class="mt-8 space-y-5">
+                        <div>
+                            <ul class="space-y-5">
                                 <li
                                     v-for="point in profileHighlights"
                                     :key="point.title"
@@ -555,40 +501,15 @@
                 <div
                     class="relative z-10 mx-auto max-w-4xl px-5 text-center sm:px-8"
                 >
-                    <p
-                        class="flex items-center justify-center gap-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-brand-700 sm:gap-3 sm:text-xs sm:tracking-[0.22em]"
-                    >
-                        <span
-                            class="hidden h-px w-14 bg-brand-600/80 sm:block"
-                            aria-hidden="true"
-                        ></span>
-                        <span
-                            class="hidden h-1 w-1 rotate-45 bg-brand-600 sm:block"
-                            aria-hidden="true"
-                        ></span>
-                        <span class="text-center">
-                            Ready to build something that lasts?
-                        </span>
-                        <span
-                            class="hidden h-1 w-1 rotate-45 bg-brand-600 sm:block"
-                            aria-hidden="true"
-                        ></span>
-                        <span
-                            class="hidden h-px w-14 bg-brand-600/80 sm:block"
-                            aria-hidden="true"
-                        ></span>
-                    </p>
-                    <h2
-                        class="mt-5 text-balance text-[2.15rem] font-bold leading-[1.12] tracking-tight text-surface-950 sm:mt-6 sm:text-[3.15rem] lg:text-[3.5rem] lg:leading-[1.1]"
+                    <SectionHeading
+                        eyebrow="Ready to build something that lasts?"
                     >
                         Start free. Pay when it earns its keep.
-                    </h2>
-                    <p
-                        class="mx-auto mt-4 max-w-xl text-[15px] leading-relaxed text-surface-500 sm:mt-5 sm:text-lg"
-                    >
-                        KraftBunk helps you build, launch, and grow—without the
-                        upfront cost.
-                    </p>
+                        <template #lede>
+                            KraftBunk helps you build, launch, and grow—without
+                            the upfront cost.
+                        </template>
+                    </SectionHeading>
                     <div class="mt-8 flex justify-center sm:mt-10">
                         <Link
                             v-if="canRegister"
@@ -637,6 +558,7 @@ import ProfileIcon, {
 import ProfileScreen from '@/Components/domain/landing/ProfileScreen.vue';
 import ProfileShowcase from '@/Components/domain/landing/ProfileShowcase.vue';
 import ReviewScreen from '@/Components/domain/landing/ReviewScreen.vue';
+import SectionHeading from '@/Components/domain/landing/SectionHeading.vue';
 import TaxMtdSection from '@/Components/domain/landing/TaxMtdSection.vue';
 import TradeStrip from '@/Components/domain/landing/TradeStrip.vue';
 import TrustDataSection from '@/Components/domain/landing/TrustDataSection.vue';

@@ -15,35 +15,24 @@
         <div
             class="relative z-10 mx-auto w-full max-w-[86rem] px-5 sm:px-8 lg:px-10"
         >
+            <SectionHeading eyebrow="Tax pot & MTD-ready records" tone="dark">
+                See what to
+                <span class="whitespace-nowrap text-accent-400">keep aside.</span>
+                <br class="hidden sm:block" />
+                Open the quarter with the file already made.
+                <template #lede>
+                    Paid invoices, expenses and mileage feed a running estimate
+                    of income tax and Class 4 NI. Categories stay in their
+                    quarters, so period-end is a look-over — not a
+                    reconstruction from van receipts.
+                </template>
+            </SectionHeading>
+
             <div
-                class="grid items-center gap-12 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-14 xl:gap-20"
+                class="mt-10 grid items-center gap-12 sm:mt-14 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-14 xl:gap-20"
             >
                 <div>
-                    <p
-                        class="text-[11px] font-semibold uppercase tracking-[0.2em] text-accent-400 sm:text-xs sm:tracking-[0.22em]"
-                    >
-                        Tax pot &amp; MTD-ready records
-                    </p>
-                    <h2
-                        class="mt-4 text-balance text-[2.15rem] font-bold leading-[1.12] tracking-tight sm:text-[3.05rem] lg:text-[3.25rem] lg:leading-[1.1]"
-                    >
-                        See what to
-                        <span class="whitespace-nowrap text-accent-400"
-                            >keep aside</span
-                        >.
-                        <br class="hidden sm:block" />
-                        Open the quarter with the file already made.
-                    </h2>
-                    <p
-                        class="mt-5 max-w-xl text-[15px] leading-relaxed text-brand-100/80 sm:text-lg sm:leading-8"
-                    >
-                        Paid invoices, expenses and mileage feed a running
-                        estimate of income tax and Class 4 NI. Categories stay
-                        in their quarters, so period-end is a look-over — not a
-                        reconstruction from van receipts.
-                    </p>
-
-                    <ul class="mt-8 space-y-5">
+                    <ul class="space-y-5">
                         <li
                             v-for="point in points"
                             :key="point.title"
@@ -268,6 +257,7 @@
 
 <script setup lang="ts">
 import PhoneFrame from '@/Components/domain/landing/PhoneFrame.vue';
+import SectionHeading from '@/Components/domain/landing/SectionHeading.vue';
 import Button from '@/Components/ui/Button.vue';
 
 defineProps<{

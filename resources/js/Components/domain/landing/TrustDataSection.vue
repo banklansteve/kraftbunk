@@ -16,29 +16,14 @@
         <div
             class="relative z-10 mx-auto w-full max-w-6xl px-5 sm:px-8 lg:px-10"
         >
-            <div class="mx-auto max-w-3xl text-center" data-reveal>
-                <p
-                    class="text-xs font-semibold uppercase tracking-[0.22em] text-brand-700"
-                >
-                    Trust &amp; data
-                </p>
-                <span
-                    class="mx-auto mt-3 block h-0.5 w-10 rounded-full bg-brand-600"
-                    aria-hidden="true"
-                ></span>
-                <h2
-                    class="mt-5 text-balance text-[2.5rem] font-bold tracking-tight text-surface-950 sm:text-[3.15rem] lg:text-[3.5rem] lg:leading-[1.12]"
-                >
-                    Your customers’ details are yours. We just keep them safe.
-                </h2>
-                <p
-                    class="mx-auto mt-5 max-w-xl text-[15px] leading-relaxed text-surface-600 sm:text-lg sm:leading-8"
-                >
+            <SectionHeading eyebrow="Trust & data" data-reveal>
+                Your customers’ details are yours. We just keep them safe.
+                <template #lede>
                     KraftBunk is built around UK data protection from day one.
                     We collect only what the app needs, and you stay in control
                     of it.
-                </p>
-            </div>
+                </template>
+            </SectionHeading>
 
             <div
                 class="mt-10 grid grid-cols-1 gap-4 sm:mt-14 md:grid-cols-2 lg:grid-cols-12 lg:gap-5"
@@ -298,6 +283,7 @@
 </template>
 
 <script setup lang="ts">
+import SectionHeading from '@/Components/domain/landing/SectionHeading.vue';
 import TrustIcon, {
     type TrustIconName,
 } from '@/Components/domain/landing/TrustIcon.vue';

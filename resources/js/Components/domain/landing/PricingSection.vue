@@ -28,25 +28,14 @@
         ></div>
 
         <div class="relative z-10 mx-auto w-full max-w-6xl px-5 sm:px-8">
-            <div class="mx-auto max-w-3xl text-center">
-                <p
-                    class="text-[11px] font-semibold uppercase tracking-[0.22em] text-accent-400 sm:text-xs"
-                >
-                    Pricing
-                </p>
-                <h2
-                    class="mt-4 text-balance text-[2.15rem] font-bold leading-[1.12] tracking-tight sm:text-[3.05rem] lg:text-[3.35rem] lg:leading-[1.1]"
-                >
-                    Start free. Upgrade when it
-                    <span class="text-accent-400">earns its keep.</span>
-                </h2>
-                <p
-                    class="mx-auto mt-4 max-w-lg text-[15px] leading-relaxed text-brand-100/75 sm:mt-5 sm:text-lg"
-                >
+            <SectionHeading eyebrow="Pricing" tone="dark">
+                Start free. Upgrade when it
+                <span class="text-accent-400">earns its keep.</span>
+                <template #lede>
                     No contracts. No setup fee. Cancel anytime and take your
                     data with you.
-                </p>
-            </div>
+                </template>
+            </SectionHeading>
 
             <div
                 class="mx-auto mt-10 grid max-w-4xl gap-5 sm:mt-14 md:grid-cols-2 md:items-stretch md:gap-6 lg:gap-8"
@@ -175,6 +164,7 @@
 </template>
 
 <script setup lang="ts">
+import SectionHeading from '@/Components/domain/landing/SectionHeading.vue';
 import Button from '@/Components/ui/Button.vue';
 import { Link } from '@inertiajs/vue3';
 

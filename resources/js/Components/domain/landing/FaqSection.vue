@@ -4,22 +4,13 @@
         class="scroll-mt-24 bg-white py-20 sm:scroll-mt-28 sm:py-28"
     >
         <div class="mx-auto w-full max-w-3xl px-5 sm:px-8">
-            <h2
-                class="text-[2.15rem] font-bold leading-[1.12] tracking-tight text-surface-950 sm:text-[3.15rem]"
-            >
+            <SectionHeading eyebrow="FAQ">
                 Straight answers.
-            </h2>
-            <span
-                class="mt-3 block h-0.5 w-10 rounded-full bg-brand-600"
-                aria-hidden="true"
-            ></span>
-            <p
-                class="mt-4 max-w-md text-[15px] leading-relaxed text-surface-500 sm:text-base"
-            >
-                We’ve collected the questions we hear most.
-                <br />
-                Clear answers so you can start with confidence.
-            </p>
+                <template #lede>
+                    We’ve collected the questions we hear most. Clear answers so
+                    you can start with confidence.
+                </template>
+            </SectionHeading>
 
             <ul class="mt-8 space-y-2.5 sm:mt-10">
                 <li
@@ -108,6 +99,7 @@
 import FaqIcon, {
     type FaqIconName,
 } from '@/Components/domain/landing/FaqIcon.vue';
+import SectionHeading from '@/Components/domain/landing/SectionHeading.vue';
 import { ref } from 'vue';
 
 const openIndex = ref(-1);
