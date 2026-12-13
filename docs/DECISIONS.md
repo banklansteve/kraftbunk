@@ -2,6 +2,14 @@
 
 Living log of choices that override or clarify `docs/PROJECT_BRIEF.md` and `docs/PROCESS_FLOW.md`. Newest entries first.
 
+## 2026-12-13 — Landing promises in the legal pages
+
+**Decision:** Privacy, Terms, Review policy and the DPA must repeat every public promise and statement of fact made on the landing page, including the six “we will never” items and the data claims. They are still not solicitor-reviewed full legal documents. Those wait until paid billing.
+
+**Why:** The Trust & data band, FAQ, pricing and tax copy are public commitments. The linked policy pages have to say the same things.
+
+**Overrides:** The 2026-12-13 “Public footer pages” note that those pages are stubs.
+
 ## 2026-12-13 — Trust & data hosting copy
 
 **Decision:** The landing Trust & data section says records sit in UK or EU data centres, matching the brief’s intent. Hosting region is not locked yet. Confirm before launch. Do not add ICO, ISO, or other certification badges until they are true.
