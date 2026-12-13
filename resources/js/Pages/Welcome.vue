@@ -522,90 +522,7 @@
 
             <FaqSection />
 
-            <section
-                id="pricing"
-                class="relative scroll-mt-24 overflow-hidden bg-[#eef7f3] py-20 sm:scroll-mt-28 sm:py-24 lg:py-28"
-            >
-                <svg
-                    class="pointer-events-none absolute -right-[18%] -top-[28%] h-[70%] w-[48%] rotate-[18deg] text-[#c5e4da]"
-                    viewBox="0 0 500 500"
-                    fill="none"
-                    aria-hidden="true"
-                >
-                    <path
-                        fill="currentColor"
-                        d="M92 186C58 102 158 28 262 46c98 17 198 86 204 186 7 112-92 214-208 228C142 474 28 396 36 286c6-62 78-62 56-100z"
-                    />
-                </svg>
-                <svg
-                    class="pointer-events-none absolute -bottom-[32%] -right-[8%] h-[72%] w-[62%] rotate-[8deg] text-[#d4eee6]"
-                    viewBox="0 0 500 500"
-                    fill="none"
-                    aria-hidden="true"
-                >
-                    <path
-                        fill="currentColor"
-                        d="M92 186C58 102 158 28 262 46c98 17 198 86 204 186 7 112-92 214-208 228C142 474 28 396 36 286c6-62 78-62 56-100z"
-                    />
-                </svg>
-                <div
-                    class="relative z-10 mx-auto max-w-4xl px-5 text-center sm:px-8"
-                >
-                    <p
-                        class="flex items-center justify-center gap-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-brand-700 sm:gap-3 sm:text-xs sm:tracking-[0.22em]"
-                    >
-                        <span
-                            class="hidden h-px w-14 bg-brand-600/80 sm:block"
-                            aria-hidden="true"
-                        ></span>
-                        <span
-                            class="hidden h-1 w-1 rotate-45 bg-brand-600 sm:block"
-                            aria-hidden="true"
-                        ></span>
-                        <span class="text-center">
-                            Ready to build something that lasts?
-                        </span>
-                        <span
-                            class="hidden h-1 w-1 rotate-45 bg-brand-600 sm:block"
-                            aria-hidden="true"
-                        ></span>
-                        <span
-                            class="hidden h-px w-14 bg-brand-600/80 sm:block"
-                            aria-hidden="true"
-                        ></span>
-                    </p>
-                    <h2
-                        class="mt-5 text-balance text-[2.15rem] font-bold leading-[1.12] tracking-tight text-surface-950 sm:mt-6 sm:text-[3.15rem] lg:text-[3.5rem] lg:leading-[1.1]"
-                    >
-                        Start free. Pay when it earns its keep.
-                    </h2>
-                    <p
-                        class="mx-auto mt-4 max-w-xl text-[15px] leading-relaxed text-surface-500 sm:mt-5 sm:text-lg"
-                    >
-                        KraftBunk helps you build, launch, and grow—without the
-                        upfront cost.
-                    </p>
-                    <div class="mt-8 flex justify-center sm:mt-10">
-                        <Link
-                            v-if="canRegister"
-                            :href="route('register')"
-                            class="inline-flex h-[4.25rem] min-h-[4.25rem] w-full max-w-md items-center justify-center gap-3 rounded-full bg-brand-700 px-12 text-xl font-semibold text-white shadow-md shadow-brand-700/20 transition duration-200 hover:bg-brand-800 hover:shadow-lg hover:shadow-brand-700/25 active:scale-[0.98] sm:h-[4.75rem] sm:min-h-[4.75rem] sm:w-auto sm:min-w-[24rem] sm:px-20 sm:text-2xl"
-                        >
-                            Start free
-                            <Glyph name="arrow-right" size="sm" />
-                        </Link>
-                    </div>
-                    <p
-                        class="mt-5 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-xs text-surface-500 sm:mt-6 sm:text-sm"
-                    >
-                        <span>No card required</span>
-                        <span aria-hidden="true">·</span>
-                        <span>Cancel anytime</span>
-                        <span aria-hidden="true">·</span>
-                        <span>Works on any phone</span>
-                    </p>
-                </div>
-            </section>
+            <PricingSection :can-register="canRegister" />
         </main>
 
         <SiteFooter />
@@ -623,6 +540,7 @@ import InvoiceScreen from '@/Components/domain/landing/InvoiceScreen.vue';
 import JobScreen from '@/Components/domain/landing/JobScreen.vue';
 import LogoMark from '@/Components/domain/landing/LogoMark.vue';
 import PhoneFrame from '@/Components/domain/landing/PhoneFrame.vue';
+import PricingSection from '@/Components/domain/landing/PricingSection.vue';
 import ProblemIcon, {
     type ProblemIconName,
 } from '@/Components/domain/landing/ProblemIcon.vue';
