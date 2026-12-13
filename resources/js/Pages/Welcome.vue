@@ -420,6 +420,8 @@
                 </div>
             </section>
 
+            <TaxMtdSection :can-register="canRegister" />
+
             <section
                 id="profile"
                 class="relative scroll-mt-24 overflow-hidden bg-[#e0efe8] py-16 sm:scroll-mt-28 sm:py-24 lg:py-28"
@@ -630,6 +632,7 @@ import ProfileIcon, {
 import ProfileScreen from '@/Components/domain/landing/ProfileScreen.vue';
 import ProfileShowcase from '@/Components/domain/landing/ProfileShowcase.vue';
 import ReviewScreen from '@/Components/domain/landing/ReviewScreen.vue';
+import TaxMtdSection from '@/Components/domain/landing/TaxMtdSection.vue';
 import TradeStrip from '@/Components/domain/landing/TradeStrip.vue';
 import SiteFooter from '@/Components/layout/SiteFooter.vue';
 import Button from '@/Components/ui/Button.vue';
