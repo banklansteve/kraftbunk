@@ -513,6 +513,8 @@
                 </div>
             </section>
 
+            <FaqSection />
+
             <section
                 id="pricing"
                 class="relative scroll-mt-24 overflow-hidden bg-[#eef7f3] py-20 sm:scroll-mt-28 sm:py-24 lg:py-28"
@@ -604,6 +606,7 @@
 </template>
 
 <script setup lang="ts">
+import FaqSection from '@/Components/domain/landing/FaqSection.vue';
 import FeatureIcon, {
     type FeatureIconName,
 } from '@/Components/domain/landing/FeatureIcon.vue';
