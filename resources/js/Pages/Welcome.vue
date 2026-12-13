@@ -232,25 +232,25 @@
                         </p>
                     </div>
                     <div
-                        class="mx-auto mt-10 grid max-w-5xl grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3"
+                        class="mx-auto mt-10 grid max-w-5xl grid-cols-2 gap-3 lg:grid-cols-3 lg:gap-4"
                     >
                         <article
                             v-for="pain in pains"
                             :key="pain.title"
-                            class="rounded-2xl border border-surface-200 bg-white px-6 py-7 text-left sm:px-7 sm:py-8"
+                            class="rounded-2xl border border-surface-200 bg-white px-4 py-5 text-left sm:px-7 sm:py-8"
                         >
                             <span
-                                class="flex h-24 w-24 items-center justify-center rounded-full bg-brand-50 text-brand-700"
+                                class="flex h-[4.75rem] w-[4.75rem] items-center justify-center rounded-full bg-brand-50 text-brand-700 sm:h-24 sm:w-24"
                             >
                                 <ProblemIcon :name="pain.icon" />
                             </span>
                             <h3
-                                class="mt-5 text-xl font-bold tracking-tight text-surface-950"
+                                class="mt-4 text-lg font-bold tracking-tight text-surface-950 sm:mt-5 sm:text-xl"
                             >
                                 {{ pain.title }}
                             </h3>
                             <p
-                                class="mt-2 text-base leading-relaxed text-surface-500"
+                                class="mt-1.5 text-sm leading-relaxed text-surface-500 sm:mt-2 sm:text-base"
                             >
                                 {{ pain.body }}
                             </p>
@@ -300,14 +300,14 @@
                                     {{ step.title }}
                                 </div>
                                 <div
-                                    class="mt-5 h-[20rem] w-[14rem] overflow-hidden"
+                                    class="mt-5 h-[26rem] w-[20rem] overflow-hidden md:h-[22.5rem] md:w-[16.5rem] xl:h-[20rem] xl:w-[14.5rem]"
                                 >
                                     <PhoneFrame size="flow">
                                         <component :is="step.screen" />
                                     </PhoneFrame>
                                 </div>
                                 <p
-                                    class="mt-4 max-w-[14rem] text-sm leading-relaxed text-surface-500"
+                                    class="mt-4 max-w-[20rem] text-sm leading-relaxed text-surface-500 md:max-w-[16.5rem] xl:max-w-[14.5rem]"
                                 >
                                     {{ step.body }}
                                 </p>

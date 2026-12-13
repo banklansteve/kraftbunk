@@ -125,7 +125,9 @@
                         class="flex flex-1 flex-col"
                         :class="[
                             padded ? 'px-4 pb-5 pt-1' : '',
-                            size === 'flow' ? 'min-h-[28rem]' : '',
+                            size === 'flow'
+                                ? 'min-h-[32rem] md:min-h-[30rem] xl:min-h-[28rem]'
+                                : '',
                         ]"
                     >
                         <slot />
@@ -154,6 +156,6 @@ const widths: Record<Size, string> = {
     md: 'w-[15.5rem]',
     lg: 'w-[16.5rem] sm:w-[18.5rem]',
     hero: 'w-[17.5rem] sm:w-[19rem] lg:w-[20.5rem]',
-    flow: 'w-[14rem]',
+    flow: 'w-[20rem] md:w-[16.5rem] xl:w-[14.5rem]',
 };
 </script>
