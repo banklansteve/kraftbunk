@@ -16,57 +16,28 @@
         <div
             class="relative z-10 mx-auto w-full max-w-6xl px-5 sm:px-8 lg:px-10"
         >
-            <div class="flex items-start justify-between gap-10" data-reveal>
-                <div class="max-w-2xl">
-                    <p
-                        class="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-brand-800 shadow-sm ring-1 ring-brand-100 sm:text-xs sm:tracking-[0.18em]"
-                    >
-                        <TrustIcon name="shield-check" size="sm" />
-                        Trust &amp; data
-                    </p>
-                    <h2
-                        class="mt-5 text-balance text-[2.15rem] font-bold leading-[1.12] tracking-tight text-brand-950 sm:text-[3.05rem] lg:text-[3.35rem] lg:leading-[1.1]"
-                    >
-                        Your customers’ details are yours. We just keep them
-                        safe.
-                    </h2>
-                    <p
-                        class="mt-4 max-w-xl text-[15px] leading-relaxed text-surface-500 sm:mt-5 sm:text-lg"
-                    >
-                        KraftBunk is built around UK data protection from day
-                        one. We collect only what the app needs, and you stay in
-                        control of it.
-                    </p>
-                </div>
-
-                <div
-                    class="relative hidden h-40 w-40 shrink-0 lg:block xl:h-44 xl:w-44"
-                    aria-hidden="true"
+            <div class="mx-auto max-w-3xl text-center" data-reveal>
+                <p
+                    class="text-xs font-semibold uppercase tracking-[0.22em] text-brand-700"
                 >
-                    <span
-                        class="absolute inset-0 rounded-full border border-dashed border-brand-200/90"
-                    ></span>
-                    <span
-                        class="absolute inset-[12%] rounded-full border border-brand-100"
-                    ></span>
-                    <span
-                        class="absolute inset-[24%] flex items-center justify-center rounded-full bg-white text-brand-700 shadow-md shadow-brand-900/5"
-                    >
-                        <svg
-                            viewBox="0 0 256 256"
-                            fill="currentColor"
-                            class="h-14 w-14 text-brand-600"
-                        >
-                            <path :d="illustrationShield" />
-                        </svg>
-                    </span>
-                    <span
-                        class="absolute right-2 top-8 h-2 w-2 rounded-full bg-brand-500"
-                    ></span>
-                    <span
-                        class="absolute bottom-10 right-0 h-2.5 w-2.5 rounded-full border-2 border-brand-300"
-                    ></span>
-                </div>
+                    Trust &amp; data
+                </p>
+                <span
+                    class="mx-auto mt-3 block h-0.5 w-10 rounded-full bg-brand-600"
+                    aria-hidden="true"
+                ></span>
+                <h2
+                    class="mt-5 text-balance text-[2.5rem] font-bold tracking-tight text-surface-950 sm:text-[3.15rem] lg:text-[3.5rem] lg:leading-[1.12]"
+                >
+                    Your customers’ details are yours. We just keep them safe.
+                </h2>
+                <p
+                    class="mx-auto mt-5 max-w-xl text-[15px] leading-relaxed text-surface-600 sm:text-lg sm:leading-8"
+                >
+                    KraftBunk is built around UK data protection from day one.
+                    We collect only what the app needs, and you stay in control
+                    of it.
+                </p>
             </div>
 
             <div
@@ -298,13 +269,6 @@
                         <p class="mt-2 text-sm text-brand-100/80 sm:text-base">
                             Six promises, in plain English.
                         </p>
-                        <Link
-                            :href="route('privacy')"
-                            class="mt-6 inline-flex min-h-11 items-center gap-2 rounded-full bg-white px-5 text-sm font-semibold text-brand-950 shadow-sm transition duration-200 hover:bg-brand-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-brand-900"
-                        >
-                            Read our privacy policy
-                            <TrustIcon name="arrow-right" size="sm" />
-                        </Link>
                     </div>
                     <ul
                         class="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-x-4 sm:gap-y-3"
@@ -329,20 +293,6 @@
                     </ul>
                 </div>
             </div>
-
-            <nav
-                class="mt-8 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 border-t border-brand-100 pt-6 text-sm text-surface-500"
-                aria-label="Legal"
-            >
-                <Link
-                    v-for="link in legalLinks"
-                    :key="link.label"
-                    :href="link.href"
-                    class="inline-flex min-h-11 items-center transition duration-200 hover:text-brand-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 focus-visible:ring-offset-2"
-                >
-                    {{ link.label }}
-                </Link>
-            </nav>
         </div>
     </section>
 </template>
@@ -356,9 +306,6 @@ import { onMounted, onUnmounted, ref } from 'vue';
 
 const root = ref<HTMLElement | null>(null);
 let observer: IntersectionObserver | null = null;
-
-const illustrationShield =
-    'M208,42H48A14,14,0,0,0,34,56v56c0,51.94,25.12,83.4,46.2,100.64,22.73,18.6,45.27,24.89,46.22,25.15a6,6,0,0,0,3.16,0c.95-.26,23.49-6.55,46.22-25.15C196.88,195.4,222,163.94,222,112V56A14,14,0,0,0,208,42Zm2,70c0,37.76-13.94,68.39-41.44,91.06A131.17,131.17,0,0,1,128,225.72a130.94,130.94,0,0,1-40.56-22.66C59.94,180.39,46,149.76,46,112V56a2,2,0,0,1,2-2H208a2,2,0,0,1,2,2ZM172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76Z';
 
 const sampleCustomers = [
     {
@@ -415,13 +362,6 @@ const promises = [
     'Let other traders see your customers',
     'Hold or touch your money',
     'Make it hard to leave',
-];
-
-const legalLinks = [
-    { label: 'Privacy policy', href: route('privacy') },
-    { label: 'Terms of service', href: route('terms') },
-    { label: 'Review policy', href: route('review-policy') },
-    { label: 'Data processing agreement', href: route('dpa') },
 ];
 
 onMounted(() => {
